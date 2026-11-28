@@ -62,5 +62,13 @@
     "ruta": "/ediciones/2026-11-21/",
     "titulo_fr": "Transparence salariale : l'Espagne décrète, la France attend le Sénat",
     "titulo_es": "Transparencia salarial: España decreta, Francia espera al Senado"
+  },
+  {
+    "numero": 9,
+    "fecha": "2026-11-28",
+    "semana": 48,
+    "ruta": "/ediciones/2026-11-28/",
+    "titulo_fr": "« Pour un an seulement » : ces impôts d'urgence que Paris et Madrid ne savent plus supprimer",
+    "titulo_es": "«Solo por un año»: los impuestos de urgencia que París y Madrid ya no saben quitar"
   }
 ]
