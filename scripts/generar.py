@@ -212,6 +212,9 @@ def normalizar(ed, idioma):
             for mal, bien in ALIAS_NOTICIA.items():
                 if mal in n and not n.get(bien):
                     n[bien] = n.pop(mal)
+    edi = ed.get("editorial")
+    if isinstance(edi, dict) and "titre" in edi and not edi.get("titulo"):
+        edi["titulo"] = edi.pop("titre")
     for c in ed.get("cifras") or []:
         if "comparaison" in c and not c.get("comparacion"):
             c["comparacion"] = c.pop("comparaison")
@@ -469,7 +472,10 @@ def main():
         ed_fr["linkedin"]["newsletter"] = "Versión en español: " + url_es + "\n\n" + nl_fr
     for idioma, ed in (("fr", ed_fr), ("es", ed_es)):
         li = ed["linkedin"]
+        titulo_li = (f"Le Bulletin Rilamax N° {numero} — " if idioma == "fr"
+                     else f"El Boletín Rilamax N.º {numero} — ") + ed["dossier"]["titulo"]
         (OUT / f"linkedin_{idioma}.txt").write_text(
+            "=== TÍTULO ===\n\n" + titulo_li + "\n\n"
             "=== NEWSLETTER ===\n\n" + li.get("newsletter", "") + "\n\n=== POST ===\n\n" + li.get("post", "") + "\n",
             encoding="utf-8")
     resumen = {"numero": numero, "fecha": fecha, "semana": semana, "modelo": MODELO,
