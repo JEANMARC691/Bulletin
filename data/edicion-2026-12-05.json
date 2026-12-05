@@ -1,0 +1,1069 @@
+{
+  "meta": {
+    "numero": 10,
+    "fecha": "2026-12-05",
+    "semana": 49
+  },
+  "fr": {
+    "editorial": {
+      "titulo": "Madrid change de majorité, Paris attend son budget",
+      "parrafos": [
+        "Le scrutin du 29 novembre donne au Parti populaire (PP, droite) et à Vox (extrême droite) 184 sièges au Congrès espagnol, pour une majorité absolue fixée à 176. Les marchés n'ont pas paniqué : l'écart entre le taux espagnol à 10 ans et celui du Bund, l'obligation allemande de référence, est tombé à 53 points de base (0,53 point de pourcentage), son plus bas niveau depuis deux mois. L'écart de l'OAT, l'obligation d'État française à 10 ans, avec le Bund atteignait 139 points de base au 30 novembre.",
+        "À Paris, le Sénat a adopté dimanche 29 novembre la partie recettes du budget 2027 par 194 voix contre 119. Le vote sur l'ensemble est fixé au 9 décembre, puis il reste huit jours pour s'accorder avec les députés avant la limite du 17 décembre. Passé ce délai, le gouvernement pourrait procéder par ordonnances, ce qui serait une première. Le 27 novembre, S&P a confirmé la note A+ de la France mais l'a assortie d'une perspective négative.",
+        "L'Espagne n'a ni gouvernement ni programme signé : les Cortes, le Parlement espagnol, se constituent le 23 décembre et l'investiture est visée entre le 15 et le 20 janvier. La France a un calendrier, mais pas de majorité. Dans les deux pays, ce sont les textes fiscaux qui diront ce que valent les promesses. Le prix que les investisseurs attachent à l'incertitude est aujourd'hui plus de deux fois et demie supérieur à Paris qu'à Madrid.",
+        "Les flux entre les deux pays ne vont pas tous dans le même sens. Ces dernières semaines, Ginger a racheté l'espagnol Euroconsult et GreenYellow a finalisé l'achat de Getting Greener, alors que les dépenses des touristes français en Espagne ont reculé de 8,4 % en octobre."
+      ],
+      "puntos_clave": [
+        "Le PP et Vox totalisent 184 sièges, mais aucun programme de gouvernement n'est signé et l'investiture est visée à la mi-janvier.",
+        "L'écart de taux avec le Bund est de 53 points de base pour l'Espagne et de 139 pour la France.",
+        "Le Sénat vote le budget français le 9 décembre ; la date butoir est le 17."
+      ]
+    },
+    "cifras": [
+      {
+        "valor": "71 153",
+        "texto": "Défaillances d'entreprises sur douze mois à fin octobre 2026, quasi identique à septembre (71 155) et supérieur de 4,5 % à octobre 2025.",
+        "fuente": "Banque de France",
+        "pais": "fr",
+        "comparacion": "Espagne : 4 529 procédures collectives de janvier à septembre 2026 (−0,2 %), selon Experian ; les périmètres ne sont pas strictement comparables."
+      },
+      {
+        "valor": "150 184",
+        "texto": "Voitures particulières neuves immatriculées en France en novembre, soit +12,98 % sur un an, dont 47 % d'électriques.",
+        "fuente": "PFA (Plateforme automobile, organisation de la filière française)",
+        "pais": "fr",
+        "comparacion": "Espagne : 103 489 turismos en novembre 2026 (+9,9 %), selon ANFAC ; les électriques et hybrides rechargeables y pèsent 31,8 %."
+      },
+      {
+        "valor": "+2,2 %",
+        "texto": "Production manufacturière française en octobre, après +0,3 % en septembre ; l'ensemble de l'industrie est stable sur un an (−0,1 %).",
+        "fuente": "Insee, 4 décembre 2026",
+        "pais": "fr",
+        "comparacion": "Espagne : la production industrielle d'octobre n'est pas encore publiée ; l'indice PMI manufacturier de novembre est à 52,3 (S&P Global), un indicateur d'enquête non comparable."
+      },
+      {
+        "valor": "22 613 129",
+        "texto": "Affiliés moyens à la Sécurité sociale espagnole en novembre 2026, soit 787 895 de plus en un an (+3,61 %).",
+        "fuente": "Ministères espagnols du Travail et de la Sécurité sociale",
+        "pais": "es",
+        "comparacion": "France : emploi salarié −0,3 % sur un an au troisième trimestre 2026 (Insee, 27 novembre)."
+      },
+      {
+        "valor": "−5,9 %",
+        "texto": "Arrivées de touristes français en Espagne en octobre (près de 1,1 million) ; leurs dépenses reculent de 8,4 %.",
+        "fuente": "INE (institut national de la statistique espagnol)",
+        "pais": "es",
+        "comparacion": "Pas de donnée mensuelle comparable côté français ; pour l'ensemble des touristes en Espagne, les arrivées progressent de 2,3 % en octobre."
+      },
+      {
+        "valor": "3,78 %",
+        "texto": "Rendement de l'obligation espagnole à 10 ans le 30 novembre, soit 52 à 53 points de base au-dessus du Bund.",
+        "fuente": "Merca2 ; Investing.com",
+        "pais": "es",
+        "comparacion": "France : 4,65 % pour l'OAT à 10 ans le 30 novembre, soit 139 points de base au-dessus du Bund (Banque de France, Bundesbank)."
+      }
+    ],
+    "dossier": {
+      "titulo": "Madrid vire à droite : ce que le programme PP-Vox changerait pour un investisseur français",
+      "intro": "Le PP et Vox disposent ensemble de 184 sièges, mais aucun programme de gouvernement n'est signé et la plupart des mesures annoncées ne sont pas chiffrées. Ce dossier sépare ce qui est écrit, ce qui est mesurable et ce que les marchés ont déjà dit. Il compare avec la France chaque fois que les données le permettent.",
+      "cifras": [
+        {
+          "valor": "184",
+          "texto": "sièges du PP (132) et de Vox (52) au Congrès, pour une majorité absolue à 176"
+        },
+        {
+          "valor": "53 pb",
+          "texto": "écart de taux entre l'Espagne et le Bund à 10 ans le 30 novembre, contre 139 pb pour la France"
+        },
+        {
+          "valor": "19 M€",
+          "texto": "recette de l'impôt espagnol de solidarité sur les grandes fortunes en 2025, contre 623 M€ la première année"
+        },
+        {
+          "valor": "300 Md€",
+          "texto": "plan d'infrastructures sur quinze ans annoncé par le PP (« plus de 300 000 M€ »)"
+        }
+      ],
+      "secciones": [
+        {
+          "titulo": "1. Une majorité arithmétique, pas encore un gouvernement",
+          "parrafos": [
+            "Le PP d'Alberto Núñez Feijóo a remporté le scrutin du 29 novembre avec 132 sièges et 32,5 % des voix, cinq de moins qu'en 2023, tandis que Vox passe de 33 à 52 sièges. Les deux partis atteignent 184 sièges, huit de plus que le seuil de 176. Feijóo et Santiago Abascal se sont rencontrés le 2 décembre et ont désigné des équipes de négociation réduites. Ils ouvrent la discussion d'un pacte de législature qui couvrirait jusqu'à cinq budgets.",
+            "Le calendrier est serré, sans être verrouillé. Les Cortes se constituent le mercredi 23 décembre à 10 heures. Le président du Sénat espagnol, Pedro Rollán, espère un débat d'investiture au Congrès entre le 15 et le 20 janvier. L'histoire récente invite à la prudence : il s'était écoulé 125 jours entre les élections de 2016 et l'investiture, et 116 jours après celles de 2023."
+          ]
+        },
+        {
+          "titulo": "2. Ce que les programmes annoncent",
+          "parrafos": [
+            "Sur l'impôt sur le revenu, l'IRPF espagnol, le PP prévoit de relever les minimums personnels et familiaux et de réduire l'impôt des revenus moyens, modestes et des familles. Vox propose une baisse générale : simplification de l'IRPF, baisse des taux de TVA et réduction directe de l'impôt sur les sociétés. Pour la banque, Capital Madrid juge que l'abrogation de l'impôt spécial sur le secteur serait une urgence ; le gouvernement sortant vient pourtant de proroger cet impôt pour 2027 par le décret-loi 43/2026, encore en attente de convalidation.",
+            "Sur les grandes fortunes, le programme du PP ne supprime pas l'impôt de solidarité, alors que Vox en réclame la suppression sur tout le territoire. Une étude de la consultante LLYC range pourtant cet impôt, avec l'impôt bancaire, parmi ceux qui pourraient disparaître. En énergie, le programme du PP prévoit la suppression de l'IVPEE, taxe de 7 % sur les recettes de production d'électricité, un tarif social unique et un plan de choc pour les réseaux ; les deux partis veulent prolonger la vie des centrales nucléaires. Les sources divergent sur le calendrier de l'IVPEE, que le gouvernement sortant avait déjà voté en juillet de supprimer progressivement.",
+            "Sur le logement, le PP annonce la suppression des zones tendues et de l'indice de référence des loyers, dans le cadre d'une abrogation de la loi de 2023. Il prévoit aussi un plan national d'infrastructures de plus de 300 000 M€ sur quinze ans et une réduction de moitié du nombre de ministères, de 22 à 12 ou 13."
+          ]
+        },
+        {
+          "titulo": "3. Ce que mesurent déjà les chiffres et les marchés",
+          "parrafos": [
+            "Le lundi 30 novembre, le taux espagnol à 10 ans est tombé à 3,778 % et son écart avec le Bund à 53 points de base, au plus bas depuis deux mois. En fin de semaine, il s'établissait à 3,757 %, soit 54 points de base. Le 30 novembre, l'OAT rendait 4,65 % contre 3,26 % pour le Bund, soit 139 points de base. S&P a invoqué la hausse de la dette publique et des perspectives de croissance modérées pour ramener la perspective de la note française à négative.",
+            "Ce calme ne prouve pas que le programme soit financé. Une note de marché distingue la réaction d'un jour du mouvement durable par la manière dont le gouvernement entrant compte financer ses promesses. Côté recettes, l'ordre de grandeur est connu pour deux impôts : l'impôt de solidarité sur les grandes fortunes n'a rapporté que 19 M€ en 2025, alors que la prorogation de l'impôt bancaire est estimée à 1 400 M€ pour 2027. Aucune des sources consultées ne chiffre le coût global de la baisse de l'IRPF ni celui du plan d'infrastructures."
+          ]
+        },
+        {
+          "titulo": "4. Le contrepoint français",
+          "parrafos": [
+            "La France se trouve dans la situation inverse : un budget en cours de vote et pas de majorité stable. Le projet de loi de finances vise un déficit de 5,0 % du PIB en 2027, pour un effort de 54 Md€ dont 43 Md€ de mesures nouvelles. L'Assemblée l'a rejeté le 4 novembre par 458 voix contre zéro. Le PIB a reculé de 0,2 % au troisième trimestre. Madrid fonctionne avec un budget reconduit et un gouvernement sortant, et son écart de taux est inférieur de 86 points de base à celui de Paris.",
+            "Sur l'immobilier, les deux pays divergent sur un point précis. La France encadre les loyers dans une soixantaine de villes, dont Paris, Lyon, Lille et Bordeaux, selon un comparatif d'octobre, alors que Madrid pourrait supprimer l'outil créé en 2023. Pour le patrimoine, l'IFI, impôt sur la fortune immobilière, a rapporté 2,3 Md€ en 2025 auprès de 193 600 foyers, contre 19 M€ pour l'impôt espagnol de solidarité, qui est complémentaire de l'impôt sur le patrimoine."
+          ]
+        },
+        {
+          "titulo": "5. Ce qu'il faudra regarder",
+          "parrafos": [
+            "Le premier test est le décret-loi 43/2026 du 24 novembre, qui proroge l'impôt bancaire et contient des mesures pour les indépendants. Il doit être convalidé dans les trente jours ; les Cortes étant dissoutes, la tâche revient à la Diputación Permanente, la commission qui siège pendant la dissolution. Le vote peut intervenir devant l'ancienne commission ou le nouveau Congrès. Même convalidé, il pourra être défait par le nouveau gouvernement.",
+            "Le second test est le financement. Le PP s'engage à indexer les pensions sur l'inflation, en plus des baisses d'impôt et du plan d'infrastructures, et Vox réclame une réduction drastique des dépenses publiques. Enfin, la dimension régionale pèse : les communautés gouvernées par le PP n'appliquent déjà pas la loi logement de 2023, et Madrid et l'Andalousie ont suspendu leurs bonifications d'impôt sur le patrimoine pour déplacer la recette vers les caisses régionales."
+          ]
+        }
+      ],
+      "graficos": [
+        {
+          "despues_de_seccion": 1,
+          "aria": "Sièges du PP, de Vox et des deux ensemble face à la majorité absolue de 176",
+          "pie": "Congrès des députés (350 sièges), élections du 29 novembre 2026. Source : franceinfo, Le Club des Juristes.",
+          "barras": [
+            {
+              "etiqueta": "PP",
+              "valor": 132,
+              "texto": "132",
+              "pct": 72
+            },
+            {
+              "etiqueta": "Vox",
+              "valor": 52,
+              "texto": "52",
+              "pct": 28
+            },
+            {
+              "etiqueta": "PP + Vox",
+              "valor": 184,
+              "texto": "184",
+              "pct": 100
+            },
+            {
+              "etiqueta": "Majorité absolue",
+              "valor": 176,
+              "texto": "176",
+              "pct": 96
+            }
+          ]
+        },
+        {
+          "despues_de_seccion": 3,
+          "aria": "Écart de taux à 10 ans avec le Bund en points de base : France en janvier et en novembre, Espagne en novembre",
+          "pie": "Écart avec le Bund à 10 ans, en points de base, 2026. Source : Admiral Markets (Trading Economics), ideal-investisseur.fr (Banque de France, Bundesbank), Investing.com.",
+          "barras": [
+            {
+              "etiqueta": "France, 30 janvier",
+              "valor": 56,
+              "texto": "≈ 56 pb",
+              "pct": 40
+            },
+            {
+              "etiqueta": "France, 30 novembre",
+              "valor": 139,
+              "texto": "≈ 139 pb",
+              "pct": 100
+            },
+            {
+              "etiqueta": "Espagne, 30 novembre",
+              "valor": 53,
+              "texto": "≈ 53 pb",
+              "pct": 38
+            }
+          ]
+        }
+      ],
+      "debate": {
+        "despues_de_seccion": 4,
+        "texto": "Pour la suppression des impôts spéciaux, la fondation FAES, proche du PP, estime que le rôle des banques dans le financement des entreprises et des ménages est essentiel en Espagne et conteste l'urgence invoquée pour proroger l'impôt par décret-loi, puisque les recettes de la prorogation n'arriveraient qu'en 2028. Sur l'impôt de solidarité, la faible recette tient surtout au déplacement de la charge vers les régions, ce qui plaide autant pour sa suppression que pour sa réforme. Contre, elDiario.es relève que les premières annonces du PP vont vers des baisses d'impôt qui profitent surtout aux revenus élevés et vers des coupes dans certaines prestations. Le même média rappelle que le patronat demande moins d'impôts mais a aussi besoin de centaines de milliers de travailleurs venus de l'immigration, alors que le programme du PP prévoit d'interdire les régularisations massives et de fixer des quotas annuels. Le gouvernement sortant, lui, destine le produit de l'impôt bancaire au logement. Les données disponibles ne permettent pas de trancher avant que le coût des promesses soit chiffré."
+      },
+      "lectura": "Un investisseur français devrait raisonner en deux scénarios : un pacte conclu avant la fin décembre et un budget présenté au premier semestre, ou une négociation longue qui laisse en place le budget reconduit. Dans les deux cas, les mesures les plus faciles à adopter sont aussi les moins coûteuses. Supprimer un impôt sur les grandes fortunes qui rapporte 19 M€ ne change pas les comptes publics, alors qu'abroger l'impôt bancaire prive l'État d'environ 1,4 Md€. Les mesures qui pèsent vraiment, la baisse générale de l'IRPF et le plan d'infrastructures, sont celles qu'il faudra financer. Notre lecture : le programme est plus avancé sur la fiscalité que sur son financement, et l'avantage de 86 points de base sur la France ne durera que si le chiffrage suit. Il faut revoir les hypothèses de loyers et d'indexation dans les projets résidentiels, ainsi que le calendrier de l'IVPEE dans les modèles de production d'électricité. Pour un patrimoine, la charge réelle dépend de la communauté autonome de résidence, pas du seul texte national. Rien de tout cela ne justifie d'anticiper des décisions qui ne sont pas encore prises.",
+      "vigilaremos": "La signature du pacte PP-Vox avant le 23 décembre et le sort du décret-loi 43/2026 feront l'objet de la prochaine édition. Nous suivrons aussi la commission mixte paritaire sur le budget français.",
+      "fuentes": [
+        {
+          "nombre": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/espagne/victoire-de-la-droite-d-alberto-nunez-feijoo-percee-de-l-extreme-droite-revers-pour-pedro-sanchez-ce-qu-il-faut-retenir-des-elections-legislatives-espagnoles_8306352.html"
+        },
+        {
+          "nombre": "Le Club des Juristes",
+          "url": "https://www.leclubdesjuristes.com/en-bref/elections-legislatives-espagnoles-victoire-de-la-droite-18749/"
+        },
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/espana/2026/12/04/el-presidente-del-senado-pone-fecha-en-el-calendario-para-la-investidura-de-feijoo-confio-que-entre-el-15-20-de-enero-es-un-timing-ambicioso/"
+        },
+        {
+          "nombre": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/12/04/feijoo-vox-pacto-legislatura-presupuestos-3481196"
+        },
+        {
+          "nombre": "Investing.com",
+          "url": "https://es.investing.com/news/forex-news/los-bonos-alemanes-se-estabilizan-antes-del-ipc-los-bonos-espanoles-suben-tras-las-elecciones-3947647"
+        },
+        {
+          "nombre": "ideal-investisseur.fr",
+          "url": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
+        },
+        {
+          "nombre": "Admiral Markets",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/oat-bund-spread-france-euro"
+        },
+        {
+          "nombre": "Capital Madrid",
+          "url": "https://www.capitalmadrid.com/2026/11/30/72858/lo-que-el-nuevo-gobierno-pp-vox-hara-en-politica-economica.html"
+        },
+        {
+          "nombre": "Ara",
+          "url": "https://en.ara.cat/opinion/pp-and-vox-how-will-the-economy-change_129_5927484.html"
+        },
+        {
+          "nombre": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/economia-llega-pp-vox-rebajas-fiscales-ricos-recortes-bajas-medicas-prorroga-nucleares_1_13705967.html"
+        },
+        {
+          "nombre": "Fundación FAES",
+          "url": "https://fundacionfaes.org/a-vueltas-con-el-impuesto-a-la-banca-de-la-excepcionalidad-a-la-arbitrariedad/"
+        },
+        {
+          "nombre": "Estrella Digital",
+          "url": "https://www.estrelladigital.es/espana/impuesto-banca-prorroga-2027-cortes-disueltas-decreto-ley-diputacion-permanente-constitucional/20261123234241453825.html"
+        },
+        {
+          "nombre": "Telecinco",
+          "url": "https://telecinco.es/noticias/economia/consumo/20261205/propuestas-pp-vox-reducir-factura-luz-gas-iva-tarifa-social-unica_18_020888986.html"
+        },
+        {
+          "nombre": "Boursorama (Reuters)",
+          "url": "https://www.boursorama.com/bourse/actualites/s-p-assortit-la-note-souveraine-de-la-france-d-une-perspective-negative-23fbb0d9efb4c77b69dce5dd6f265f93"
+        },
+        {
+          "nombre": "Legiwatch",
+          "url": "https://www.legiwatch.fr/post/decryptage-plf-2027-2026-12-01/"
+        }
+      ]
+    },
+    "francia": [
+      {
+        "rubrica": "Fiscalité",
+        "titulo": "Budget 2027 : le Sénat reconduit la surtaxe sur les grands groupes, à 5 Md€ au lieu de 7,1 Md€",
+        "contexto": "Créée en 2024 sous le gouvernement Barnier, la contribution exceptionnelle sur les grandes entreprises est prolongée pour une troisième année consécutive. L'Assemblée nationale a rejeté le budget le 4 novembre par 458 voix contre zéro, si bien que le Sénat est reparti du texte initial du gouvernement. Celui-ci vise un déficit de 5,0 % du PIB en 2027.",
+        "resumen": "Le Sénat a adopté sans modification l'article 15, qui reconduit la surtaxe sur les entreprises réalisant au moins 1,5 Md€ de chiffre d'affaires. Elle rapporterait 5 Md€ en 2027, contre 7,1 Md€ en 2026. Le ministre de l'Économie, Roland Lescure, rappelle que 99 % des entreprises ne la paient pas. Le Sénat a ensuite adopté l'ensemble de la partie recettes le 29 novembre, par 194 voix contre 119 ; le vote sur l'ensemble du budget est fixé au 9 décembre. Les sources consultées ne font état d'aucune surtaxe générale équivalente en Espagne. Le prélèvement exceptionnel le plus proche est l'impôt sur la marge d'intérêts des banques, prorogé pour 2027 par décret-loi et estimé à 1 400 M€ par le ministère espagnol des Finances, sous réserve de convalidation.",
+        "lectura": "La surtaxe baisse mais reste acquise : le texte n'est pas définitif tant que la commission mixte paritaire, réunion de députés et de sénateurs, n'a pas siégé. Un groupe présent des deux côtés des Pyrénées devrait garder dans ses prévisions de trésorerie l'hypothèse d'une charge exceptionnelle française en 2027, et suivre le sort de l'impôt bancaire espagnol, que le nouveau gouvernement pourrait supprimer.",
+        "fuentes": [
+          {
+            "nombre": "Echos Plus",
+            "url": "https://echosplus.com/2026/11/26/budget-2027-le-senat-reconduit-la-surtaxe-sur-les-grandes-entreprises/"
+          },
+          {
+            "nombre": "Public Sénat",
+            "url": "https://www.publicsenat.fr/actualites/politique/budget-que-contient-la-partie-recettes-adoptee-par-le-senat"
+          },
+          {
+            "nombre": "NosParlementaires",
+            "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+          },
+          {
+            "nombre": "ADICAE",
+            "url": "https://comunidadvalenciana.adicae.es/el-gobierno-prorroga-el-impuesto-a-la-banca-en-2027-y-destinara-la-recaudacion-a-vivienda/"
+          }
+        ]
+      },
+      {
+        "rubrica": "Immobilier",
+        "titulo": "Loueurs en meublé : le Sénat plafonne l'amortissement mais épargne les locations lancées avant le 1er octobre",
+        "contexto": "Le projet de budget 2027 limite l'amortissement déductible des loueurs en meublé non professionnels (LMNP, particuliers qui louent un logement meublé sans en faire leur activité principale) à 2,5 % par an et 7 000 € par foyer fiscal. Les amortissements non déduits ne seraient plus reportables pour les exercices clos à compter du 1er janvier 2027. Les députés avaient retiré le plafond le 30 octobre, mais ce vote est tombé avec le rejet du budget.",
+        "resumen": "Le Sénat a adopté l'article 7 le 24 novembre, après que les 18 amendements de suppression ont été rejetés ou non défendus. Il y a ajouté, contre l'avis du gouvernement, une clause : les locations commencées au plus tard le 1er octobre 2026 restent hors plafond tant que le propriétaire ne change pas. Pour un meublé de tourisme, le plafond tombe à 1,5 % et 5 000 €. Le texte adopté le 29 novembre confirme cette clause, mais la commission mixte paritaire peut encore la modifier. En Espagne, l'amortissement d'un logement loué est au maximum de 3 % par an du plus élevé du coût d'acquisition ou de la valeur cadastrale, hors terrain.",
+        "lectura": "Un propriétaire qui détient déjà un meublé a peu de raisons d'agir avant la commission mixte paritaire. Un investisseur qui compare la rentabilité d'un meublé français et d'un logement loué en Espagne devrait valoriser deux scénarios fiscaux français, avec et sans clause d'antériorité, et noter que le régime espagnol est lui aussi en discussion avec l'abrogation annoncée de la loi logement de 2023.",
+        "fuentes": [
+          {
+            "nombre": "Pierre Fiscale",
+            "url": "https://www.pierrefiscale.fr/actualite/lmnp-senat-plafond-amortissement-stock-exclu/"
+          },
+          {
+            "nombre": "idealista/news",
+            "url": "https://www.idealista.fr/news/immobilier/logement/2026/11/25/955-location-meublee-le-senat-veut-il-preserver-les-avantages-fiscaux-des-proprietaires"
+          },
+          {
+            "nombre": "TauxPremier",
+            "url": "https://www.tauxpremier.com/lmnp-le-senat-a-vote-pour-epargner-vos-amortissements-passes-du-nouveau-plafond/"
+          },
+          {
+            "nombre": "Inmobiliaria Inmohouse (Réglement de l'IRPF)",
+            "url": "https://inmobiliariainmohouse.es/amortizacion-del-alquiler/"
+          }
+        ]
+      },
+      {
+        "rubrica": "Économie",
+        "titulo": "Défaillances d'entreprises : 71 153 sur douze mois à fin octobre, un palier élevé",
+        "contexto": "Les défaillances, c'est-à-dire les ouvertures de redressement ou de liquidation judiciaire, ont connu un effet de rattrapage après la période Covid. À fin septembre, on en comptait 71 139 sur douze mois, soit 4,4 % de plus qu'un an auparavant. Le PIB a reculé de 0,2 % au troisième trimestre, et S&P a mis la note française sous perspective négative le 27 novembre.",
+        "resumen": "La Banque de France compte 71 153 défaillances sur douze mois à fin octobre, contre 71 155 en septembre après révision. Le cumul dépasse de 4,5 % celui de fin octobre 2025 et de 19,9 % la moyenne de 2010-2019. L'hébergement-restauration progresse de 9,8 % sur un an, la construction recule de 3,5 %. Près de 1,3 million d'entreprises ont été créées sur douze mois, soit 12,1 % de plus. En Espagne, Experian dénombre 4 529 procédures de concours de acreedores de janvier à septembre (−0,2 %), dont 1 308 au troisième trimestre (+17 %). Les périmètres ne sont pas strictement comparables.",
+        "lectura": "Le niveau élevé compte plus que la variation mensuelle. Une entreprise qui vend à des clients français doit continuer à provisionner le risque de crédit : la Banque de France a dégradé la cotation de 1 290 entreprises pour leurs comportements de paiement. Côté espagnol, la baisse annuelle des procédures est plus rassurante, mais le troisième trimestre repart à la hausse.",
+        "fuentes": [
+          {
+            "nombre": "Boursorama (AFP)",
+            "url": "https://www.boursorama.com/actualite-economique/actualites/france-le-nombre-de-defaillances-d-entreprises-est-reste-stable-en-octobre-selon-la-banque-de-france-8347d7899a66346b9e2fce971160efdf"
+          },
+          {
+            "nombre": "Banque de France",
+            "url": "https://www.banque-france.fr/en/statistics/compagnies/business-failures-france-2026-10"
+          },
+          {
+            "nombre": "Devizu",
+            "url": "https://www.devizu.news/defaillance-entreprise-hebergement-restauration/"
+          },
+          {
+            "nombre": "France Épargne",
+            "url": "https://www.france-epargne.fr/news/defaillances-dentreprises-palier-a-71-153-fin-octobre-les-eti-en-hausse-de-25-sur-un-an"
+          },
+          {
+            "nombre": "Crónica Económica (Experian)",
+            "url": "https://cronicaeconomica.com/crecen-un-84-las-nuevas-empresas-mientras-los-concursos-se-mantienen-estables/"
+          }
+        ]
+      },
+      {
+        "rubrica": "Politique et société",
+        "titulo": "Fonction publique : la grève du 1er décembre mobilise trois fois moins que celle du 17 novembre",
+        "contexto": "Huit syndicats de la fonction publique, qui représentent 5,8 millions d'agents, réclament le dégel du point d'indice, la valeur qui sert à calculer les traitements. Selon la presse syndicale, le gouvernement a confirmé le gel pour 2027. Une hausse de 1 % du point coûterait 2,4 Md€, selon Acteurs publics.",
+        "resumen": "Le 1er décembre, 48 000 personnes ont manifesté en France, dont 6 000 à Paris, selon le ministère de l'Intérieur, contre 146 000 le 17 novembre ; la CGT en revendique plus de 100 000. Dans la fonction publique d'État, 1,96 % des agents étaient en grève. La SNCF et la RATP prévoyaient un trafic quasi normal. Les prochains rendez-vous sont les élections professionnelles du 10 décembre et une réunion à Matignon le 11. En Espagne, les retributions publiques augmenteront de 4,5 % en 2027 par le décret-loi 37/2026, après 1,5 % en 2026.",
+        "lectura": "L'écart entre une hausse espagnole de 4,5 % et un gel français tient en partie au calendrier : l'Espagne applique un accord-cadre signé entre le gouvernement et les syndicats, la France décide budget par budget. Une faible participation ne ferme pas le dossier, puisque des préavis restent ouverts jusqu'au 31 décembre.",
+        "fuentes": [
+          {
+            "nombre": "franceinfo",
+            "url": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html"
+          },
+          {
+            "nombre": "Actu Alt Plus",
+            "url": "https://www.actu-alt-plus.com/idees-solutions/greve-1er-decembre-2026-pourquoi-revendications-syndicats/45586/"
+          },
+          {
+            "nombre": "Minute Actu",
+            "url": "https://minuteactu.fr/direct/colere-sociale-direct-mardi-1er-decembre/"
+          },
+          {
+            "nombre": "La Moncloa",
+            "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/hacienda/paginas/2023/041023-subida-salario-empleadas-empleados-publicos.aspx"
+          },
+          {
+            "nombre": "Guía Fiscal",
+            "url": "https://guiafiscal.es/laboral/subida-sueldo-funcionarios/"
+          }
+        ]
+      }
+    ],
+    "espana": [
+      {
+        "rubrica": "Fiscalité",
+        "titulo": "Grandes fortunes : l'impôt espagnol de solidarité a rapporté 19 M€ en 2025, contre 2,3 Md€ pour l'IFI français",
+        "contexto": "L'Espagne a créé fin 2022 l'impôt temporaire de solidarité sur les grandes fortunes (ITSGF), complémentaire de l'impôt sur le patrimoine. Il frappe le patrimoine net au-delà de 3 M€, avec un minimum exonéré de 700 000 €, selon un barème de 1,7 % à 3,5 %. Prévu pour deux exercices, il reste en vigueur.",
+        "resumen": "Selon l'Agence tributaire, l'ITSGF n'a rapporté que 19 M€ en 2025, contre 623 M€ la première année. Madrid et l'Andalousie ont suspendu leurs bonifications d'impôt sur le patrimoine : la charge revient alors à l'impôt régional et la cotisation d'État tombe à zéro. La recette change de caisse sans diminuer pour le contribuable. Après le scrutin du 29 novembre, le programme du PP ne supprime pas l'impôt, alors que Vox en demande la suppression sur tout le territoire. En France, l'IFI, qui ne taxe que le patrimoine immobilier net au-delà de 1,3 M€, a rapporté 2,3 Md€ en 2025 auprès de 193 600 foyers, en hausse de 8 %.",
+        "lectura": "Pour un contribuable français qui envisage de s'installer en Espagne, le texte national compte moins que la communauté de résidence, qui détermine la charge réelle sur le patrimoine. Un investisseur devrait valoriser deux cas : l'impôt d'État disparaît sans changement de la charge régionale, ou les bonifications régionales sont revues. La suppression de l'impôt d'État ne modifierait presque rien aux finances publiques espagnoles.",
+        "fuentes": [
+          {
+            "nombre": "elEconomista",
+            "url": "https://www.eleconomista.es/economia/noticias/14027811/11/26/el-psoe-plantea-endurecer-el-gravamen-a-las-fortunas-y-subir-el-irpf-a-los-ricos.html"
+          },
+          {
+            "nombre": "Metricson",
+            "url": "https://metricson.com/impuesto-grandes-fortunas/"
+          },
+          {
+            "nombre": "Club Patrimoine (DGFiP)",
+            "url": "https://www.clubpatrimoine.com/contenus/ifi-le-nombre-dassujettis-augmente"
+          },
+          {
+            "nombre": "Ara",
+            "url": "https://en.ara.cat/opinion/pp-and-vox-how-will-the-economy-change_129_5927484.html"
+          }
+        ]
+      },
+      {
+        "rubrica": "Économie",
+        "titulo": "Emploi espagnol : 22,6 millions d'affiliés, mais novembre perd 11 036 cotisants",
+        "contexto": "Le marché du travail espagnol est soutenu en 2026 par le processus de régularisation des étrangers, qui explique une part de la hausse des affiliations à la Sécurité sociale et des inscriptions au chômage. Un dossier précédent de ce bulletin a mesuré cet effet ; les chiffres de novembre indiquent qu'il s'atténue.",
+        "resumen": "La Sécurité sociale espagnole a compté 22 613 129 affiliés en novembre, soit 11 036 de moins qu'en octobre, à cause de l'hôtellerie, mais 787 895 de plus en un an (+3,61 %). Le chômage enregistré recule de 4 234 personnes, à 2 418 399, son plus bas niveau pour un mois de novembre depuis 2007 ; sur un an, la baisse n'est que de 6 562 personnes (−0,3 %). Funcas relève que le chômage corrigé des variations saisonnières augmente pour le septième mois consécutif. En France, l'emploi salarié est stable au troisième trimestre (−12 200 postes) et recule de 0,3 % sur un an ; le taux de chômage est de 8,2 %.",
+        "lectura": "L'écart de rythme est net : +3,6 % d'affiliés sur un an en Espagne, −0,3 % d'emplois salariés en France. Une partie de la hausse espagnole provient de la régularisation administrative, ce qui en relativise la portée, et le chômage désaisonnalisé remonte. Un employeur français implanté en Espagne devrait lire les chiffres d'affiliation avec prudence avant d'en tirer des conclusions sur le recrutement.",
+        "fuentes": [
+          {
+            "nombre": "Economía y Finanzas",
+            "url": "https://www.economiafinanzas.com/el-paro-baja-en-4-234-personas-en-noviembre-pero-la-hosteleria-arrastra-a-la-seguridad-social-a-perder-11-036-afiliados/"
+          },
+          {
+            "nombre": "CCOO, Gabinete Económico",
+            "url": "https://www.ccoo.es/6ad67a1d0dbb4cf5575a535098813cd9000001.pdf"
+          },
+          {
+            "nombre": "Funcas",
+            "url": "https://www.funcas.es/textointegro/afiliados-a-la-seguridad-social-y-paro-registrado-noviembre-2026/"
+          },
+          {
+            "nombre": "Insee",
+            "url": "https://www.insee.fr/fr/statistiques/9164251"
+          },
+          {
+            "nombre": "Actualidad.es",
+            "url": "https://www.actualidad.es/economia/2026/12/02/noviembre-de-2026-pierden-11036-afiliados-y-baja-el-paro-en-4234-personas/"
+          }
+        ]
+      },
+      {
+        "rubrica": "Énergie",
+        "titulo": "Interconnexions électriques : l'UE réserve jusqu'à 30 % des rentes de congestion aux lignes transfrontalières",
+        "contexto": "La connexion avec la France représente environ 3 % de la capacité installée en Espagne, loin des 10 % fixés par le Conseil européen en 2014 et des 15 % prévus pour 2030. Le câble du golfe de Gascogne doit porter la capacité d'échange de 2 800 à 5 000 MW ; son budget est passé de 1,75 Md€ à 3,1 Md€ et sa mise en service est attendue fin 2027 ou début 2028.",
+        "resumen": "Le 2 décembre, les négociateurs du Conseil de l'UE et du Parlement européen ont conclu un accord provisoire sur le règlement TEN-E (réseaux transeuropéens d'énergie). La part des rentes de congestion, c'est-à-dire des recettes tirées de la saturation des lignes, à réinvestir dans des liaisons entre pays passera de 10 % en 2028 à 30 % en 2032. La Commission proposait 25 %. Red Eléctrica, gestionnaire du réseau espagnol, a encaissé 379 M€ de rentes de congestion en 2025, presque toutes à la frontière française. Selon Moncloa.com, la France est la principale concernée par la nouvelle répartition des coûts. L'adoption formelle est prévue début 2027. Côté français, la CRE conditionne de nouvelles liaisons avec l'Espagne aux résultats du câble de Gascogne.",
+        "lectura": "Pour un industriel ou un producteur d'énergie qui compare les deux marchés, la frontière restera saturée au moins jusqu'à la mise en service du câble de Gascogne, attendue fin 2027 ou début 2028. L'accord européen ne produit d'effet qu'à partir de 2028 : les contrats de long terme devraient garder une hypothèse de congestion.",
+        "fuentes": [
+          {
+            "nombre": "Estrella Digital",
+            "url": "https://www.estrelladigital.es/mundo/ue-acuerdo-redes-30-por-ciento-rentas-congestion-interconexiones-espana-francia/20261203070000454532.html"
+          },
+          {
+            "nombre": "Moncloa.com",
+            "url": "https://www.moncloa.com/2026/12/02/redes-electricas-ue-interconexiones-3479541/"
+          },
+          {
+            "nombre": "elEconomista",
+            "url": "https://www.eleconomista.es/energia/noticias/14012038/09/26/francia-supedita-las-nuevas-interconexiones-con-espana-a-la-rentabilidad-del-cable-de-vizcaya.html"
+          },
+          {
+            "nombre": "El Periódico de la Energía",
+            "url": "https://elperiodicodelaenergia.com/la-interconexion-electrica-con-francia-por-el-golfo-de-vizcaya-ejecutada-al-70"
+          }
+        ]
+      },
+      {
+        "rubrica": "Entreprises et investissement",
+        "titulo": "Ginger rachète Euroconsult et GreenYellow Getting Greener : l'Espagne reste une cible pour les ETI françaises",
+        "contexto": "Les groupes français sont solidement implantés en Espagne : le stock d'investissements français y atteignait 82 467 M€ en 2024, en hausse de 15 % par rapport à 2020, d'après la Banque de France. À l'inverse, le stock d'investissements espagnols en France s'élevait à 31 890 M€ fin 2024, en hausse de 33 % depuis 2020. Orange a finalisé en juin le rachat de 100 % de MásOrange.",
+        "resumen": "L'ingénierie française Ginger a acheté 100 % d'Euroconsult, entreprise technologique espagnole spécialisée dans la supervision des infrastructures routières et ferroviaires, à un moment où l'état du réseau de transport fait l'objet d'un audit approfondi, selon Expansión. GreenYellow, spécialiste français de la décarbonation énergétique, a finalisé l'acquisition de 100 % de Getting Greener. En sens inverse, Crédit Agricole réduit sa participation dans Exolum, ex-CLH, avec l'arrivée d'Ithaka au capital. Les montants ne figurent pas dans les sources consultées. Le stock français en Espagne reste donc plus de deux fois et demie supérieur au stock espagnol en France.",
+        "lectura": "Ces rachats portent sur des sociétés de taille moyenne dont le carnet de commandes dépend de la commande publique. Un groupe d'ingénierie qui regarde l'Espagne devrait valoriser deux scénarios : le plan du PP de plus de 300 Md€ d'infrastructures sur quinze ans se met en place vite, ou le calendrier glisse avec la négociation de la coalition. Le stock de 82 Md€ montre que le pays n'est pas un terrain nouveau pour les groupes français.",
+        "fuentes": [
+          {
+            "nombre": "Expansión (via Headtopics)",
+            "url": "https://es.headtopics.com/news/la-gala-ginger-crece-en-espana-con-la-compra-de-euroconsult-90433636"
+          },
+          {
+            "nombre": "pv magazine España",
+            "url": "http://www.pv-magazine.es/2026/12/03/listado-de-las-nuevas-ma-energeticas-anunciadas-en-noviembre-en-espana/"
+          },
+          {
+            "nombre": "Diplomatie.gouv.fr, fiche pays Espagne",
+            "url": "https://www.diplomatie.gouv.fr/IMG/pdf/fichepays_espagne_20251107_1648_cle4b698f.pdf"
+          },
+          {
+            "nombre": "Data Center Dynamics",
+            "url": "https://www.datacenterdynamics.com/es/noticias/orange-completa-la-adquisicion-total-de-masorange-en-espana/"
+          }
+        ]
+      }
+    ],
+    "agenda": [
+      {
+        "cuando": "9 décembre",
+        "que": "France : vote du Sénat sur l'ensemble du projet de loi de finances 2027, à 16 h 30"
+      },
+      {
+        "cuando": "17 décembre",
+        "que": "France : date butoir du budget à minuit ; au-delà, le gouvernement pourrait recourir aux ordonnances"
+      },
+      {
+        "cuando": "23 décembre",
+        "que": "Espagne : constitution des Cortes à 10 heures, premier test du pacte PP-Vox"
+      },
+      {
+        "cuando": "Décembre",
+        "que": "Espagne : convalidation du décret-loi 43/2026 (impôt bancaire 2027, mesures pour les indépendants), délai de trente jours"
+      },
+      {
+        "cuando": "Mi-janvier",
+        "que": "Espagne : débat d'investiture de Feijóo, visé entre le 15 et le 20 janvier"
+      }
+    ],
+    "glosario": [
+      {
+        "sigla": "Bund",
+        "definicion": "Obligation d'État allemande à 10 ans, référence de taux sans risque de la zone euro. L'écart des autres pays avec le Bund mesure la prime de risque qu'exigent les investisseurs."
+      },
+      {
+        "sigla": "CMP",
+        "definicion": "Commission mixte paritaire : réunion de sept députés et sept sénateurs chargée de trouver un texte commun sur un projet de loi, ici le budget 2027."
+      },
+      {
+        "sigla": "IFI",
+        "definicion": "Impôt sur la fortune immobilière : impôt français sur le patrimoine immobilier net supérieur à 1,3 M€, créé en 2018 en remplacement de l'ISF."
+      },
+      {
+        "sigla": "IRPF",
+        "definicion": "Impuesto sobre la Renta de las Personas Físicas : impôt sur le revenu espagnol. Son barème comporte une part nationale et une part fixée par chaque communauté autonome."
+      },
+      {
+        "sigla": "ITSGF",
+        "definicion": "Impuesto Temporal de Solidaridad de las Grandes Fortunas : impôt espagnol créé fin 2022 sur les patrimoines nets supérieurs à 3 M€, complémentaire de l'impôt sur le patrimoine géré par les régions."
+      },
+      {
+        "sigla": "LMNP",
+        "definicion": "Loueur en meublé non professionnel : particulier qui loue un logement meublé sans en faire son activité principale. Il peut amortir le bien, déduction que le budget 2027 veut plafonner."
+      },
+      {
+        "sigla": "OAT",
+        "definicion": "Obligation assimilable du Trésor : titre de dette de l'État français. Son rendement à 10 ans sert de référence au coût d'emprunt de la France."
+      },
+      {
+        "sigla": "PLF",
+        "definicion": "Projet de loi de finances : texte annuel qui fixe les recettes et les dépenses de l'État français. Celui de 2027 est en cours d'examen au Parlement."
+      },
+      {
+        "sigla": "PP",
+        "definicion": "Partido Popular : parti espagnol de droite conservatrice dirigé par Alberto Núñez Feijóo, arrivé en tête des élections du 29 novembre."
+      },
+      {
+        "sigla": "TEN-E",
+        "definicion": "Règlement européen sur les réseaux transeuropéens d'énergie, qui encadre la planification et le financement des liaisons entre États membres."
+      }
+    ],
+    "linkedin": {
+      "newsletter": "Le PP et Vox disposent de 184 sièges au Congrès espagnol, mais le marché a à peine bougé : l'écart de taux avec le Bund est de 53 points de base pour l'Espagne, contre 139 pour la France.\n\nLire l'édition complète, avec les graphiques et le dossier intégral : https://bulletin.rilamax.com\n\nÉdito. Le scrutin du 29 novembre donne au Parti populaire et à Vox 184 sièges, pour une majorité absolue à 176. Les Cortes se constituent le 23 décembre et l'investiture est visée entre le 15 et le 20 janvier. À Paris, le Sénat vote le budget 2027 le 9 décembre ; la date butoir est le 17, après quoi le gouvernement pourrait recourir aux ordonnances.\n\nÀ retenir. Aucun programme de gouvernement n'est signé en Espagne. L'écart de taux avec le Bund est de 53 points de base côté espagnol et de 139 côté français. Le budget français doit être voté avant le 17 décembre.\n\nDossier : Madrid vire à droite. Le programme annoncé comprend une baisse de l'IRPF pour les revenus moyens, l'abrogation de l'impôt bancaire, une réforme énergétique avec prolongation du nucléaire, l'abrogation de la loi logement de 2023 et un plan d'infrastructures de plus de 300 Md€ sur quinze ans. Les ordres de grandeur sont inégaux : l'impôt de solidarité sur les grandes fortunes n'a rapporté que 19 M€ en 2025, alors que la prorogation de l'impôt bancaire est estimée à 1,4 Md€ pour 2027. Aucune source ne chiffre le coût de la baisse générale de l'IRPF. En France, le budget vise un déficit de 5,0 % du PIB, l'IFI rapporte 2,3 Md€ et S&P a mis la note A+ sous perspective négative. La lecture Rilamax : le programme espagnol est plus avancé sur la fiscalité que sur son financement, et l'avantage de 86 points de base sur la France ne durera que si le chiffrage suit. Un investisseur devrait raisonner en deux scénarios, pacte rapide ou négociation longue, et revoir ses hypothèses de loyers, d'indexation et de fiscalité régionale du patrimoine.\n\nLire l'édition complète, avec les graphiques et le dossier intégral : https://bulletin.rilamax.com\n\nSelon vous, le financement des promesses sera-t-il le vrai test du futur gouvernement espagnol ?",
+      "post": "Le PP et Vox totalisent 184 sièges au Congrès espagnol, et l'écart de taux de l'Espagne avec le Bund n'est que de 53 points de base, contre 139 pour la France.\nÉdition complète et dossier à lire ici : https://bulletin.rilamax.com\nÀ Madrid, le programme annonce la fin de l'impôt bancaire et de la loi logement de 2023, mais personne n'a chiffré la baisse générale de l'IRPF. À Paris, le Sénat vote le budget le 9 décembre et la date butoir est le 17. Les deux pays n'ont pas encore de majorité claire, mais les marchés ne les traitent pas de la même façon.\nQuelle mesure du programme espagnol vous semble la plus structurante pour un investisseur français ?\n#Espagne #Fiscalité #Investissement"
+    },
+    "minutos": 21
+  },
+  "es": {
+    "editorial": {
+      "titulo": "Madrid cambia de mayoría, París espera su presupuesto",
+      "parrafos": [
+        "Las elecciones del 29 de noviembre dan al Partido Popular (PP, derecha) y a Vox (extrema derecha) 184 escaños en el Congreso, con una mayoría absoluta fijada en 176. Los mercados no se asustaron: la diferencia entre el tipo español a 10 años y el del Bund, el bono alemán de referencia, bajó a 53 puntos básicos (0,53 puntos porcentuales), su nivel más bajo en dos meses. La diferencia de la OAT, la obligación del Estado francés a 10 años (obligation assimilable du Trésor), con el Bund alcanzaba 139 puntos básicos el 30 de noviembre.",
+        "En París, el Senado aprobó el domingo 29 de noviembre la parte de ingresos del presupuesto de 2027 por 194 votos contra 119. La votación del conjunto está fijada para el 9 de diciembre y después quedan ocho días para pactar con los diputados antes del límite del 17 de diciembre. Pasado ese plazo, el Gobierno podría actuar por ordenanzas (decisiones del Gobierno con fuerza de ley, sin voto del Parlamento), lo que sería la primera vez. El 27 de noviembre, la agencia S&P confirmó la nota A+ de Francia, pero con perspectiva negativa.",
+        "España no tiene Gobierno ni programa firmado: las Cortes se constituyen el 23 de diciembre y la investidura se fija entre el 15 y el 20 de enero. Francia tiene un calendario, pero no una mayoría. En los dos países serán los textos fiscales los que digan cuánto valen las promesas. El precio que los inversores atribuyen a la incertidumbre es hoy más de dos veces y media superior en París que en Madrid.",
+        "Los flujos entre ambos países no van todos en el mismo sentido. En las últimas semanas, la ingeniería francesa Ginger ha comprado la española Euroconsult y GreenYellow, especialista francés en descarbonización energética, ha cerrado la compra de Getting Greener, mientras que el gasto de los turistas franceses en España cayó un 8,4 % en octubre."
+      ],
+      "puntos_clave": [
+        "PP y Vox suman 184 escaños, pero no hay programa de Gobierno firmado y la investidura se prevé a mediados de enero.",
+        "El diferencial de tipos con el Bund es de 53 puntos básicos para España y de 139 para Francia.",
+        "El Senado francés vota su presupuesto el 9 de diciembre; el plazo límite es el 17."
+      ]
+    },
+    "cifras": [
+      {
+        "valor": "71.153",
+        "texto": "Insolvencias de empresas en Francia en doce meses hasta finales de octubre de 2026, prácticamente igual que en septiembre (71.155) y un 4,5 % más que en octubre de 2025.",
+        "fuente": "Banco de Francia",
+        "pais": "fr",
+        "comparacion": "España: 4.529 procedimientos concursales de enero a septiembre de 2026 (−0,2 %), según Experian; los perímetros no son estrictamente comparables."
+      },
+      {
+        "valor": "150.184",
+        "texto": "Turismos nuevos matriculados en Francia en noviembre, un +12,98 % interanual, de ellos el 47 % eléctricos.",
+        "fuente": "PFA (Plataforma Automovilística, organización del sector del automóvil francés)",
+        "pais": "fr",
+        "comparacion": "España: 103.489 turismos en noviembre de 2026 (+9,9 %), según ANFAC; los eléctricos e híbridos enchufables pesan un 31,8 %."
+      },
+      {
+        "valor": "+2,2 %",
+        "texto": "Producción manufacturera francesa en octubre, tras el +0,3 % de septiembre; el conjunto de la industria se mantiene estable en un año (−0,1 %).",
+        "fuente": "Insee (instituto nacional de estadística francés), 4 de diciembre de 2026",
+        "pais": "fr",
+        "comparacion": "España: la producción industrial de octubre aún no se ha publicado; el índice PMI manufacturero de noviembre se sitúa en 52,3 (S&P Global), un indicador de encuesta no comparable."
+      },
+      {
+        "valor": "22.613.129",
+        "texto": "Afiliados medios a la Seguridad Social española en noviembre de 2026, 787.895 más en un año (+3,61 %).",
+        "fuente": "Ministerios de Trabajo y de Seguridad Social",
+        "pais": "es",
+        "comparacion": "Francia: empleo asalariado −0,3 % interanual en el tercer trimestre de 2026 (Insee, 27 de noviembre)."
+      },
+      {
+        "valor": "−5,9 %",
+        "texto": "Llegadas de turistas franceses a España en octubre (cerca de 1,1 millones); su gasto cae un 8,4 %.",
+        "fuente": "INE",
+        "pais": "es",
+        "comparacion": "No hay dato mensual comparable del lado francés; para el conjunto de turistas en España, las llegadas suben un 2,3 % en octubre."
+      },
+      {
+        "valor": "3,78 %",
+        "texto": "Rentabilidad del bono español a 10 años el 30 de noviembre, entre 52 y 53 puntos básicos por encima del Bund.",
+        "fuente": "Merca2; Investing.com",
+        "pais": "es",
+        "comparacion": "Francia: 4,65 % la OAT a 10 años el 30 de noviembre, 139 puntos básicos por encima del Bund (Banco de Francia, Bundesbank)."
+      }
+    ],
+    "dossier": {
+      "titulo": "Madrid gira a la derecha: qué cambiaría el programa PP-Vox y cómo se compara con Francia",
+      "intro": "PP y Vox suman 184 escaños, pero no hay programa de Gobierno firmado y la mayoría de las medidas anunciadas no están cuantificadas. Este dossier separa lo que está escrito, lo que es medible y lo que los mercados ya han dicho. Compara con Francia siempre que los datos lo permiten.",
+      "cifras": [
+        {
+          "valor": "184",
+          "texto": "escaños del PP (132) y de Vox (52) en el Congreso, para una mayoría absoluta de 176"
+        },
+        {
+          "valor": "53 pb",
+          "texto": "diferencial de tipos entre España y el Bund a 10 años el 30 de noviembre, frente a 139 pb para Francia"
+        },
+        {
+          "valor": "19 M€",
+          "texto": "recaudación del impuesto español de solidaridad sobre las grandes fortunas en 2025, frente a 623 M€ el primer año"
+        },
+        {
+          "valor": "300.000 M€",
+          "texto": "plan de infraestructuras a quince años anunciado por el PP («más de 300.000 M€»)"
+        }
+      ],
+      "secciones": [
+        {
+          "titulo": "1. Una mayoría aritmética, todavía no un Gobierno",
+          "parrafos": [
+            "El PP de Alberto Núñez Feijóo ganó los comicios del 29 de noviembre con 132 escaños y el 32,5 % de los votos, cinco escaños menos que en 2023, mientras que Vox pasa de 33 a 52. Entre los dos partidos suman 184, ocho más que el umbral de 176. Feijóo y Santiago Abascal se reunieron el 2 de diciembre y designaron equipos de negociación reducidos. Abren así la discusión de un pacto de legislatura que cubriría hasta cinco presupuestos.",
+            "El calendario es ajustado, sin estar cerrado. Las Cortes se constituyen el miércoles 23 de diciembre a las 10.00 h. El presidente del Senado, Pedro Rollán, espera un debate de investidura en el Congreso entre el 15 y el 20 de enero. La historia reciente invita a la prudencia: pasaron 125 días entre las elecciones de 2016 y la investidura, y 116 días tras las de 2023."
+          ]
+        },
+        {
+          "titulo": "2. Lo que anuncian los programas",
+          "parrafos": [
+            "En el impuesto sobre la renta, el IRPF, el PP prevé subir los mínimos personales y familiares y reducir el impuesto a las rentas medias, modestas y a las familias. Vox propone una rebaja general: simplificación del IRPF, bajada de los tipos de IVA y reducción directa del impuesto sobre sociedades. Para la banca, Capital Madrid considera que derogar el impuesto especial al sector sería una urgencia; el Gobierno en funciones acaba, sin embargo, de prorrogar ese impuesto para 2027 mediante el real decreto-ley 43/2026, aún pendiente de convalidación.",
+            "Sobre las grandes fortunas, el programa del PP no suprime el impuesto de solidaridad, mientras que Vox reclama su supresión en todo el territorio. Un estudio de la consultora LLYC sitúa, sin embargo, ese impuesto, junto con el de la banca, entre los que podrían desaparecer. En energía, el programa del PP prevé suprimir el IVPEE, el impuesto del 7 % sobre los ingresos de producción eléctrica, una tarifa social única y un plan de choque para las redes; los dos partidos quieren prolongar la vida de las centrales nucleares. Las fuentes discrepan sobre el calendario del IVPEE, que el Gobierno en funciones ya había aprobado en julio suprimir de forma progresiva.",
+            "En vivienda, el PP anuncia la supresión de las zonas tensionadas y del índice de referencia de los alquileres, en el marco de la derogación de la ley de 2023. Prevé también un plan nacional de infraestructuras de más de 300.000 M€ a quince años y una reducción a la mitad del número de ministerios, de 22 a 12 o 13."
+          ]
+        },
+        {
+          "titulo": "3. Lo que ya miden las cifras y los mercados",
+          "parrafos": [
+            "El lunes 30 de noviembre, el tipo español a 10 años bajó a 3,778 % y su diferencial con el Bund a 53 puntos básicos, el nivel más bajo en dos meses. A finales de semana se situaba en 3,757 %, es decir, 54 puntos básicos. El 30 de noviembre, la OAT rendía un 4,65 % frente al 3,26 % del Bund, es decir, 139 puntos básicos. S&P invocó el aumento de la deuda pública y unas perspectivas de crecimiento moderadas para poner en negativa la perspectiva de la nota francesa.",
+            "Esta calma no prueba que el programa esté financiado. Una nota de mercado distingue la reacción de un día del movimiento duradero por la manera en que el Gobierno entrante piensa financiar sus promesas. En ingresos, el orden de magnitud se conoce para dos impuestos: el impuesto de solidaridad sobre las grandes fortunas solo recaudó 19 M€ en 2025, mientras que la prórroga del impuesto a la banca se estima en 1.400 M€ para 2027. Ninguna de las fuentes consultadas cuantifica el coste global de la rebaja del IRPF ni el del plan de infraestructuras."
+          ]
+        },
+        {
+          "titulo": "4. El contrapunto francés",
+          "parrafos": [
+            "Francia se encuentra en la situación inversa: un presupuesto en votación y ninguna mayoría estable. El proyecto de ley de finanzas (PLF, el presupuesto del Estado francés) apunta a un déficit del 5,0 % del PIB en 2027, con un esfuerzo de 54.000 M€, de los que 43.000 M€ son medidas nuevas. La Asamblea Nacional, la cámara baja francesa, lo rechazó el 4 de noviembre por 458 votos contra cero. El PIB retrocedió un 0,2 % en el tercer trimestre. Madrid funciona con un presupuesto prorrogado y un Gobierno en funciones, y su diferencial de tipos es 86 puntos básicos inferior al de París.",
+            "En inmobiliario, los dos países divergen en un punto concreto. Francia limita los alquileres en unas sesenta ciudades, entre ellas París, Lyon, Lille y Burdeos, según una comparativa de octubre, mientras que Madrid podría suprimir la herramienta creada en 2023. En patrimonio, el IFI (impuesto sobre la fortuna inmobiliaria, que solo grava el patrimonio inmobiliario neto) recaudó 2.300 M€ en 2025 entre 193.600 hogares, frente a 19 M€ del impuesto español de solidaridad, que es complementario del Impuesto sobre el Patrimonio."
+          ]
+        },
+        {
+          "titulo": "5. Qué habrá que mirar",
+          "parrafos": [
+            "La primera prueba es el real decreto-ley 43/2026, del 24 de noviembre, que prorroga el impuesto a la banca y contiene medidas para los autónomos. Debe convalidarse en treinta días; al estar disueltas las Cortes, la tarea recae en la Diputación Permanente, la comisión que actúa durante la disolución. La votación puede producirse ante la antigua comisión o ante el nuevo Congreso. Aun convalidado, el nuevo Gobierno podrá derogarlo.",
+            "La segunda prueba es la financiación. El PP se compromete a indexar las pensiones con la inflación, además de las rebajas de impuestos y el plan de infraestructuras, y Vox reclama una reducción drástica del gasto público. Pesa, por último, la dimensión regional: las comunidades gobernadas por el PP no aplican ya la ley de vivienda de 2023, y Madrid y Andalucía han suspendido sus bonificaciones del Impuesto sobre el Patrimonio para trasladar la recaudación a las arcas autonómicas."
+          ]
+        }
+      ],
+      "graficos": [
+        {
+          "despues_de_seccion": 1,
+          "aria": "Escaños del PP, de Vox y de ambos juntos frente a la mayoría absoluta de 176",
+          "pie": "Congreso de los Diputados (350 escaños), elecciones del 29 de noviembre de 2026. Fuente: franceinfo, Le Club des Juristes.",
+          "barras": [
+            {
+              "etiqueta": "PP",
+              "valor": 132,
+              "texto": "132",
+              "pct": 72
+            },
+            {
+              "etiqueta": "Vox",
+              "valor": 52,
+              "texto": "52",
+              "pct": 28
+            },
+            {
+              "etiqueta": "PP + Vox",
+              "valor": 184,
+              "texto": "184",
+              "pct": 100
+            },
+            {
+              "etiqueta": "Mayoría absoluta",
+              "valor": 176,
+              "texto": "176",
+              "pct": 96
+            }
+          ]
+        },
+        {
+          "despues_de_seccion": 3,
+          "aria": "Diferencial de tipos a 10 años con el Bund en puntos básicos: Francia en enero y en noviembre, España en noviembre",
+          "pie": "Diferencial con el Bund a 10 años, en puntos básicos, 2026. Fuente: Admiral Markets (Trading Economics), ideal-investisseur.fr (Banco de Francia, Bundesbank), Investing.com.",
+          "barras": [
+            {
+              "etiqueta": "Francia, 30 de enero",
+              "valor": 56,
+              "texto": "≈ 56 pb",
+              "pct": 40
+            },
+            {
+              "etiqueta": "Francia, 30 de noviembre",
+              "valor": 139,
+              "texto": "≈ 139 pb",
+              "pct": 100
+            },
+            {
+              "etiqueta": "España, 30 de noviembre",
+              "valor": 53,
+              "texto": "≈ 53 pb",
+              "pct": 38
+            }
+          ]
+        }
+      ],
+      "debate": {
+        "despues_de_seccion": 4,
+        "texto": "A favor de suprimir los impuestos especiales, la Fundación FAES, cercana al PP, considera que el papel de los bancos en la financiación de empresas y hogares es esencial en España y discute la urgencia invocada para prorrogar el impuesto por real decreto-ley, ya que los ingresos de la prórroga no llegarían hasta 2028. Sobre el impuesto de solidaridad, la escasa recaudación se debe sobre todo al traslado de la carga hacia las comunidades autónomas, lo que argumenta tanto a favor de su supresión como de su reforma. En contra, elDiario.es señala que los primeros anuncios del PP van hacia rebajas de impuestos que benefician sobre todo a las rentas altas y hacia recortes en algunas prestaciones. El mismo medio recuerda que la patronal pide menos impuestos pero también necesita cientos de miles de trabajadores procedentes de la inmigración, mientras que el programa del PP prevé prohibir las regularizaciones masivas y fijar cupos anuales. El Gobierno en funciones, por su parte, destina lo recaudado con el impuesto a la banca a vivienda. Los datos disponibles no permiten zanjar el debate mientras no se cuantifique el coste de las promesas."
+      },
+      "lectura": "Quien invierte o trabaja entre España y Francia debería razonar en dos escenarios: un pacto cerrado antes de fin de diciembre y un presupuesto presentado en el primer semestre, o una negociación larga que deje en pie el presupuesto prorrogado. En ambos casos, las medidas más fáciles de aprobar son también las menos costosas. Suprimir un impuesto sobre las grandes fortunas que recauda 19 M€ no cambia las cuentas públicas, mientras que derogar el impuesto a la banca priva al Estado de unos 1.400 M€. Las medidas que de verdad pesan, la rebaja general del IRPF y el plan de infraestructuras, son las que habrá que financiar. Nuestra lectura: el programa está más avanzado en fiscalidad que en financiación, y la ventaja de 86 puntos básicos sobre Francia solo durará si la cuantificación acompaña. Conviene revisar las hipótesis de alquileres e indexación en los proyectos residenciales y el calendario del IVPEE en los modelos de generación eléctrica. Para un patrimonio, la carga real depende de la comunidad autónoma de residencia, no solo del texto nacional. Nada de esto justifica anticipar decisiones que aún no se han tomado.",
+      "vigilaremos": "La firma del pacto PP-Vox antes del 23 de diciembre y la suerte del real decreto-ley 43/2026 serán objeto de la próxima edición. Seguiremos también la comisión mixta paritaria (CMP, reunión de diputados y senadores que busca un texto común) sobre el presupuesto francés.",
+      "fuentes": [
+        {
+          "nombre": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/espagne/victoire-de-la-droite-d-alberto-nunez-feijoo-percee-de-l-extreme-droite-revers-pour-pedro-sanchez-ce-qu-il-faut-retenir-des-elections-legislatives-espagnoles_8306352.html"
+        },
+        {
+          "nombre": "Le Club des Juristes",
+          "url": "https://www.leclubdesjuristes.com/en-bref/elections-legislatives-espagnoles-victoire-de-la-droite-18749/"
+        },
+        {
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/espana/2026/12/04/el-presidente-del-senado-pone-fecha-en-el-calendario-para-la-investidura-de-feijoo-confio-que-entre-el-15-20-de-enero-es-un-timing-ambicioso/"
+        },
+        {
+          "nombre": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/12/04/feijoo-vox-pacto-legislatura-presupuestos-3481196"
+        },
+        {
+          "nombre": "Investing.com",
+          "url": "https://es.investing.com/news/forex-news/los-bonos-alemanes-se-estabilizan-antes-del-ipc-los-bonos-espanoles-suben-tras-las-elecciones-3947647"
+        },
+        {
+          "nombre": "ideal-investisseur.fr",
+          "url": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
+        },
+        {
+          "nombre": "Admiral Markets",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/oat-bund-spread-france-euro"
+        },
+        {
+          "nombre": "Capital Madrid",
+          "url": "https://www.capitalmadrid.com/2026/11/30/72858/lo-que-el-nuevo-gobierno-pp-vox-hara-en-politica-economica.html"
+        },
+        {
+          "nombre": "Ara",
+          "url": "https://en.ara.cat/opinion/pp-and-vox-how-will-the-economy-change_129_5927484.html"
+        },
+        {
+          "nombre": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/economia-llega-pp-vox-rebajas-fiscales-ricos-recortes-bajas-medicas-prorroga-nucleares_1_13705967.html"
+        },
+        {
+          "nombre": "Fundación FAES",
+          "url": "https://fundacionfaes.org/a-vueltas-con-el-impuesto-a-la-banca-de-la-excepcionalidad-a-la-arbitrariedad/"
+        },
+        {
+          "nombre": "Estrella Digital",
+          "url": "https://www.estrelladigital.es/espana/impuesto-banca-prorroga-2027-cortes-disueltas-decreto-ley-diputacion-permanente-constitucional/20261123234241453825.html"
+        },
+        {
+          "nombre": "Telecinco",
+          "url": "https://telecinco.es/noticias/economia/consumo/20261205/propuestas-pp-vox-reducir-factura-luz-gas-iva-tarifa-social-unica_18_020888986.html"
+        },
+        {
+          "nombre": "Boursorama (Reuters)",
+          "url": "https://www.boursorama.com/bourse/actualites/s-p-assortit-la-note-souveraine-de-la-france-d-une-perspective-negative-23fbb0d9efb4c77b69dce5dd6f265f93"
+        },
+        {
+          "nombre": "Legiwatch",
+          "url": "https://www.legiwatch.fr/post/decryptage-plf-2027-2026-12-01/"
+        }
+      ]
+    },
+    "francia": [
+      {
+        "rubrica": "Fiscalidad",
+        "titulo": "Presupuesto 2027: el Senado prorroga el recargo a los grandes grupos, en 5.000 M€ en lugar de 7.100 M€",
+        "contexto": "Creada en 2024 bajo el Gobierno Barnier, la contribución excepcional sobre las grandes empresas se prorroga por tercer año consecutivo. La Asamblea Nacional rechazó el presupuesto el 4 de noviembre por 458 votos contra cero, de modo que el Senado partió del texto inicial del Gobierno. Este prevé un déficit del 5,0 % del PIB en 2027.",
+        "resumen": "El Senado aprobó sin cambios el artículo 15, que prorroga el recargo sobre las empresas con una facturación de al menos 1.500 M€. Recaudaría 5.000 M€ en 2027, frente a 7.100 M€ en 2026. El ministro de Economía, Roland Lescure, recuerda que el 99 % de las empresas no lo paga. A continuación, el Senado aprobó el 29 de noviembre el conjunto de la parte de ingresos, por 194 votos contra 119; la votación del conjunto del presupuesto está fijada para el 9 de diciembre. Las fuentes consultadas no mencionan ningún recargo general equivalente en España. La exacción excepcional más próxima es el impuesto sobre el margen de intereses de los bancos, prorrogado para 2027 por real decreto-ley y estimado en 1.400 M€ por el Ministerio de Hacienda, a la espera de convalidación.",
+        "lectura": "El recargo baja, pero sigue vigente: el texto no es definitivo hasta que se reúna la CMP. Un grupo español con actividad en Francia debería mantener en sus previsiones de tesorería la hipótesis de una carga excepcional francesa en 2027, y seguir la suerte del impuesto a la banca español, que el nuevo Gobierno podría suprimir.",
+        "fuentes": [
+          {
+            "nombre": "Echos Plus",
+            "url": "https://echosplus.com/2026/11/26/budget-2027-le-senat-reconduit-la-surtaxe-sur-les-grandes-entreprises/"
+          },
+          {
+            "nombre": "Public Sénat",
+            "url": "https://www.publicsenat.fr/actualites/politique/budget-que-contient-la-partie-recettes-adoptee-par-le-senat"
+          },
+          {
+            "nombre": "NosParlementaires",
+            "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+          },
+          {
+            "nombre": "ADICAE",
+            "url": "https://comunidadvalenciana.adicae.es/el-gobierno-prorroga-el-impuesto-a-la-banca-en-2027-y-destinara-la-recaudacion-a-vivienda/"
+          }
+        ]
+      },
+      {
+        "rubrica": "Inmobiliario",
+        "titulo": "Alquiler amueblado: el Senado limita la amortización pero salva los alquileres iniciados antes del 1 de octubre",
+        "contexto": "El proyecto de presupuesto de 2027 limita la amortización deducible de los LMNP (loueurs en meublé non professionnels, particulares que alquilan una vivienda amueblada sin que sea su actividad principal) al 2,5 % anual y a 7.000 € por hogar fiscal. Las amortizaciones no deducidas dejarían de poder trasladarse a ejercicios futuros en los ejercicios cerrados a partir del 1 de enero de 2027. Los diputados habían retirado el límite el 30 de octubre, pero esa votación decayó con el rechazo del presupuesto.",
+        "resumen": "El Senado aprobó el artículo 7 el 24 de noviembre, tras rechazarse o no defenderse las 18 enmiendas de supresión. Añadió, contra el criterio del Gobierno, una cláusula: los alquileres iniciados a más tardar el 1 de octubre de 2026 quedan fuera del límite mientras no cambie el propietario. Para un alojamiento amueblado turístico, el límite baja al 1,5 % y a 5.000 €. El texto aprobado el 29 de noviembre confirma esa cláusula, pero la CMP aún puede modificarla. En España, la amortización de una vivienda alquilada es como máximo del 3 % anual del mayor valor entre el coste de adquisición y el valor catastral, sin contar el suelo.",
+        "lectura": "Un propietario que ya tiene un inmueble amueblado tiene pocas razones para actuar antes de la CMP. Un inversor español que compare la rentabilidad de un alquiler amueblado en Francia con la de una vivienda alquilada en España debería valorar dos escenarios fiscales franceses, con y sin cláusula de anterioridad, y tener presente que el régimen español también está en discusión con la derogación anunciada de la ley de vivienda de 2023.",
+        "fuentes": [
+          {
+            "nombre": "Pierre Fiscale",
+            "url": "https://www.pierrefiscale.fr/actualite/lmnp-senat-plafond-amortissement-stock-exclu/"
+          },
+          {
+            "nombre": "idealista/news",
+            "url": "https://www.idealista.fr/news/immobilier/logement/2026/11/25/955-location-meublee-le-senat-veut-il-preserver-les-avantages-fiscaux-des-proprietaires"
+          },
+          {
+            "nombre": "TauxPremier",
+            "url": "https://www.tauxpremier.com/lmnp-le-senat-a-vote-pour-epargner-vos-amortissements-passes-du-nouveau-plafond/"
+          },
+          {
+            "nombre": "Inmobiliaria Inmohouse (reglamento del IRPF)",
+            "url": "https://inmobiliariainmohouse.es/amortizacion-del-alquiler/"
+          }
+        ]
+      },
+      {
+        "rubrica": "Economía",
+        "titulo": "Insolvencias de empresas: 71.153 en doce meses hasta finales de octubre, una meseta elevada",
+        "contexto": "Las insolvencias, es decir, las aperturas de procedimientos de redressement (reestructuración judicial) o de liquidación judicial, han vivido un efecto de recuperación del retraso tras la etapa de la covid. A finales de septiembre se contaban 71.139 en doce meses, un 4,4 % más que un año antes. El PIB retrocedió un 0,2 % en el tercer trimestre y S&P puso la nota francesa en perspectiva negativa el 27 de noviembre.",
+        "resumen": "El Banco de Francia contabiliza 71.153 insolvencias en doce meses hasta finales de octubre, frente a 71.155 en septiembre tras la revisión. El acumulado supera en un 4,5 % el de finales de octubre de 2025 y en un 19,9 % la media de 2010-2019. Hostelería y restauración sube un 9,8 % interanual; la construcción baja un 3,5 %. Se crearon cerca de 1,3 millones de empresas en doce meses, un 12,1 % más. En España, Experian cuenta 4.529 concursos de acreedores de enero a septiembre (−0,2 %), de ellos 1.308 en el tercer trimestre (+17 %). Los perímetros no son estrictamente comparables.",
+        "lectura": "El nivel elevado importa más que la variación mensual. Una empresa que vende a clientes franceses debe seguir provisionando el riesgo de crédito: el Banco de Francia ha rebajado la calificación de 1.290 empresas por su comportamiento de pago. En el lado español, el descenso anual de los procedimientos es más tranquilizador, pero el tercer trimestre vuelve a subir.",
+        "fuentes": [
+          {
+            "nombre": "Boursorama (AFP)",
+            "url": "https://www.boursorama.com/actualite-economique/actualites/france-le-nombre-de-defaillances-d-entreprises-est-reste-stable-en-octobre-selon-la-banque-de-france-8347d7899a66346b9e2fce971160efdf"
+          },
+          {
+            "nombre": "Banco de Francia",
+            "url": "https://www.banque-france.fr/en/statistics/compagnies/business-failures-france-2026-10"
+          },
+          {
+            "nombre": "Devizu",
+            "url": "https://www.devizu.news/defaillance-entreprise-hebergement-restauration/"
+          },
+          {
+            "nombre": "France Épargne",
+            "url": "https://www.france-epargne.fr/news/defaillances-dentreprises-palier-a-71-153-fin-octobre-les-eti-en-hausse-de-25-sur-un-an"
+          },
+          {
+            "nombre": "Crónica Económica (Experian)",
+            "url": "https://cronicaeconomica.com/crecen-un-84-las-nuevas-empresas-mientras-los-concursos-se-mantienen-estables/"
+          }
+        ]
+      },
+      {
+        "rubrica": "Política y sociedad",
+        "titulo": "Función pública: la huelga del 1 de diciembre moviliza tres veces menos que la del 17 de noviembre",
+        "contexto": "Ocho sindicatos de la función pública, que representan a 5,8 millones de empleados, reclaman descongelar el punto de índice, el valor que sirve para calcular los sueldos. Según la prensa sindical, el Gobierno ha confirmado la congelación para 2027. Una subida del 1 % del punto costaría 2.400 M€, según Acteurs publics.",
+        "resumen": "El 1 de diciembre se manifestaron 48.000 personas en Francia, 6.000 de ellas en París, según el Ministerio del Interior, frente a 146.000 el 17 de noviembre; la CGT (central sindical) reivindica más de 100.000. En la función pública del Estado, el 1,96 % de los empleados estaba en huelga. La SNCF (ferrocarriles franceses) y la RATP (transporte público de París) preveían un tráfico casi normal. Las próximas citas son las elecciones profesionales del 10 de diciembre y una reunión en Matignon, sede del primer ministro, el 11. En España, las retribuciones públicas subirán un 4,5 % en 2027 por el real decreto-ley 37/2026, tras el 1,5 % de 2026.",
+        "lectura": "La diferencia entre una subida española del 4,5 % y una congelación francesa se explica en parte por el calendario: España aplica un acuerdo marco firmado entre el Gobierno y los sindicatos, mientras que Francia decide presupuesto a presupuesto. Una participación baja no cierra el asunto, ya que quedan preavisos abiertos hasta el 31 de diciembre.",
+        "fuentes": [
+          {
+            "nombre": "franceinfo",
+            "url": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html"
+          },
+          {
+            "nombre": "Actu Alt Plus",
+            "url": "https://www.actu-alt-plus.com/idees-solutions/greve-1er-decembre-2026-pourquoi-revendications-syndicats/45586/"
+          },
+          {
+            "nombre": "Minute Actu",
+            "url": "https://minuteactu.fr/direct/colere-sociale-direct-mardi-1er-decembre/"
+          },
+          {
+            "nombre": "La Moncloa",
+            "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/hacienda/paginas/2023/041023-subida-salario-empleadas-empleados-publicos.aspx"
+          },
+          {
+            "nombre": "Guía Fiscal",
+            "url": "https://guiafiscal.es/laboral/subida-sueldo-funcionarios/"
+          }
+        ]
+      }
+    ],
+    "espana": [
+      {
+        "rubrica": "Fiscalidad",
+        "titulo": "Grandes fortunas: el impuesto español de solidaridad recaudó 19 M€ en 2025, frente a 2.300 M€ del IFI francés",
+        "contexto": "España creó a finales de 2022 el Impuesto Temporal de Solidaridad de las Grandes Fortunas (ITSGF), complementario del Impuesto sobre el Patrimonio. Grava el patrimonio neto por encima de 3 M€, con un mínimo exento de 700.000 €, según una escala del 1,7 % al 3,5 %. Previsto para dos ejercicios, sigue en vigor.",
+        "resumen": "Según la Agencia Tributaria, el ITSGF solo recaudó 19 M€ en 2025, frente a 623 M€ el primer año. Madrid y Andalucía han suspendido sus bonificaciones del Impuesto sobre el Patrimonio: la carga recae entonces en el impuesto autonómico y la cuota estatal cae a cero. La recaudación cambia de caja sin disminuir para el contribuyente. Tras las elecciones del 29 de noviembre, el programa del PP no suprime el impuesto, mientras que Vox pide su supresión en todo el territorio. En Francia, el IFI, que solo grava el patrimonio inmobiliario neto por encima de 1,3 M€, recaudó 2.300 M€ en 2025 entre 193.600 hogares, un 8 % más.",
+        "lectura": "Un inversor español que compare la carga patrimonial de ambos países debería recordar que, en España, el texto nacional pesa menos que la comunidad de residencia, que determina la carga real. Conviene valorar dos casos: el impuesto estatal desaparece sin cambio en la carga autonómica, o se revisan las bonificaciones regionales. Suprimir el impuesto estatal apenas modificaría las finanzas públicas españolas.",
+        "fuentes": [
+          {
+            "nombre": "elEconomista",
+            "url": "https://www.eleconomista.es/economia/noticias/14027811/11/26/el-psoe-plantea-endurecer-el-gravamen-a-las-fortunas-y-subir-el-irpf-a-los-ricos.html"
+          },
+          {
+            "nombre": "Metricson",
+            "url": "https://metricson.com/impuesto-grandes-fortunas/"
+          },
+          {
+            "nombre": "Club Patrimoine (DGFiP)",
+            "url": "https://www.clubpatrimoine.com/contenus/ifi-le-nombre-dassujettis-augmente"
+          },
+          {
+            "nombre": "Ara",
+            "url": "https://en.ara.cat/opinion/pp-and-vox-how-will-the-economy-change_129_5927484.html"
+          }
+        ]
+      },
+      {
+        "rubrica": "Economía",
+        "titulo": "Empleo español: 22,6 millones de afiliados, pero noviembre pierde 11.036 cotizantes",
+        "contexto": "El mercado laboral español se sostiene en 2026 por el proceso de regularización de extranjeros, que explica parte del aumento de las afiliaciones a la Seguridad Social y de las inscripciones en el paro. Un dossier anterior de este boletín midió ese efecto; las cifras de noviembre indican que se atenúa.",
+        "resumen": "La Seguridad Social española contó 22.613.129 afiliados en noviembre, 11.036 menos que en octubre por la hostelería, pero 787.895 más en un año (+3,61 %). El paro registrado baja en 4.234 personas, hasta 2.418.399, su nivel más bajo en un mes de noviembre desde 2007; en un año, la bajada es de solo 6.562 personas (−0,3 %). Funcas señala que el paro corregido de variaciones estacionales aumenta por séptimo mes consecutivo. En Francia, el empleo asalariado es estable en el tercer trimestre (−12.200 puestos) y baja un 0,3 % interanual; la tasa de paro es del 8,2 %.",
+        "lectura": "La diferencia de ritmo es nítida: +3,6 % de afiliados en un año en España, −0,3 % de empleo asalariado en Francia. Parte del aumento español procede de la regularización administrativa, lo que relativiza su alcance, y el paro desestacionalizado repunta. Una empresa que compare ambos mercados laborales para decidir contrataciones debería leer las cifras de afiliación con cautela.",
+        "fuentes": [
+          {
+            "nombre": "Economía y Finanzas",
+            "url": "https://www.economiafinanzas.com/el-paro-baja-en-4-234-personas-en-noviembre-pero-la-hosteleria-arrastra-a-la-seguridad-social-a-perder-11-036-afiliados/"
+          },
+          {
+            "nombre": "CCOO, Gabinete Económico",
+            "url": "https://www.ccoo.es/6ad67a1d0dbb4cf5575a535098813cd9000001.pdf"
+          },
+          {
+            "nombre": "Funcas",
+            "url": "https://www.funcas.es/textointegro/afiliados-a-la-seguridad-social-y-paro-registrado-noviembre-2026/"
+          },
+          {
+            "nombre": "Insee",
+            "url": "https://www.insee.fr/fr/statistiques/9164251"
+          },
+          {
+            "nombre": "Actualidad.es",
+            "url": "https://www.actualidad.es/economia/2026/12/02/noviembre-de-2026-pierden-11036-afiliados-y-baja-el-paro-en-4234-personas/"
+          }
+        ]
+      },
+      {
+        "rubrica": "Energía",
+        "titulo": "Interconexiones eléctricas: la UE reserva hasta un 30 % de las rentas de congestión a las líneas transfronterizas",
+        "contexto": "La conexión con Francia representa en torno al 3 % de la capacidad instalada en España, lejos del 10 % fijado por el Consejo Europeo en 2014 y del 15 % previsto para 2030. El cable del golfo de Vizcaya debe elevar la capacidad de intercambio de 2.800 a 5.000 MW; su presupuesto ha pasado de 1.750 M€ a 3.100 M€ y su puesta en servicio se espera a finales de 2027 o principios de 2028.",
+        "resumen": "El 2 de diciembre, los negociadores del Consejo de la UE y del Parlamento Europeo alcanzaron un acuerdo provisional sobre el reglamento TEN-E (redes transeuropeas de energía). La parte de las rentas de congestión, es decir, los ingresos derivados de la saturación de las líneas, que debe reinvertirse en enlaces entre países pasará del 10 % en 2028 al 30 % en 2032. La Comisión proponía el 25 %. Red Eléctrica, gestor de la red española, ingresó 379 M€ en rentas de congestión en 2025, casi todas en la frontera francesa. Según Moncloa.com, Francia es la principal afectada por el nuevo reparto de costes. La adopción formal está prevista a principios de 2027. Por el lado francés, la CRE (Comisión de Regulación de la Energía, el regulador francés) condiciona nuevos enlaces con España a los resultados del cable del golfo de Vizcaya.",
+        "lectura": "Para un industrial o un productor de energía que compare ambos mercados, la frontera seguirá saturada al menos hasta la puesta en servicio del cable del golfo de Vizcaya, prevista a finales de 2027 o principios de 2028. El acuerdo europeo solo surte efecto a partir de 2028: los contratos a largo plazo deberían mantener una hipótesis de congestión.",
+        "fuentes": [
+          {
+            "nombre": "Estrella Digital",
+            "url": "https://www.estrelladigital.es/mundo/ue-acuerdo-redes-30-por-ciento-rentas-congestion-interconexiones-espana-francia/20261203070000454532.html"
+          },
+          {
+            "nombre": "Moncloa.com",
+            "url": "https://www.moncloa.com/2026/12/02/redes-electricas-ue-interconexiones-3479541/"
+          },
+          {
+            "nombre": "elEconomista",
+            "url": "https://www.eleconomista.es/energia/noticias/14012038/09/26/francia-supedita-las-nuevas-interconexiones-con-espana-a-la-rentabilidad-del-cable-de-vizcaya.html"
+          },
+          {
+            "nombre": "El Periódico de la Energía",
+            "url": "https://elperiodicodelaenergia.com/la-interconexion-electrica-con-francia-por-el-golfo-de-vizcaya-ejecutada-al-70"
+          }
+        ]
+      },
+      {
+        "rubrica": "Empresas e inversión",
+        "titulo": "Ginger compra Euroconsult y GreenYellow, Getting Greener: España sigue siendo objetivo de las empresas medianas francesas",
+        "contexto": "Los grupos franceses están sólidamente implantados en España: el stock de inversiones francesas alcanzaba 82.467 M€ en 2024, un 15 % más que en 2020, según el Banco de Francia. A la inversa, el stock de inversiones españolas en Francia era de 31.890 M€ a finales de 2024, un 33 % más desde 2020. El operador francés Orange cerró en junio la compra del 100 % de MásOrange.",
+        "resumen": "La ingeniería francesa Ginger compró el 100 % de Euroconsult, empresa tecnológica española especializada en la supervisión de infraestructuras viarias y ferroviarias, en un momento en que el estado de la red de transporte es objeto de una auditoría a fondo, según Expansión. GreenYellow, especialista francés en descarbonización energética, cerró la adquisición del 100 % de Getting Greener. En sentido inverso, el banco francés Crédit Agricole reduce su participación en Exolum, antes CLH, con la entrada de Ithaka en el capital. Los importes no figuran en las fuentes consultadas. El stock francés en España sigue siendo, por tanto, más de dos veces y media superior al stock español en Francia.",
+        "lectura": "Estas compras se refieren a sociedades de tamaño medio cuya cartera de pedidos depende de la contratación pública. Una empresa española de ingeniería debería valorar dos escenarios: el plan del PP de más de 300.000 M€ en infraestructuras a quince años se pone en marcha pronto, o el calendario se retrasa con la negociación de la coalición. El stock de 82.000 M€ muestra que España no es terreno nuevo para los grupos franceses.",
+        "fuentes": [
+          {
+            "nombre": "Expansión (vía Headtopics)",
+            "url": "https://es.headtopics.com/news/la-gala-ginger-crece-en-espana-con-la-compra-de-euroconsult-90433636"
+          },
+          {
+            "nombre": "pv magazine España",
+            "url": "http://www.pv-magazine.es/2026/12/03/listado-de-las-nuevas-ma-energeticas-anunciadas-en-noviembre-en-espana/"
+          },
+          {
+            "nombre": "Diplomatie.gouv.fr, ficha país España",
+            "url": "https://www.diplomatie.gouv.fr/IMG/pdf/fichepays_espagne_20251107_1648_cle4b698f.pdf"
+          },
+          {
+            "nombre": "Data Center Dynamics",
+            "url": "https://www.datacenterdynamics.com/es/noticias/orange-completa-la-adquisicion-total-de-masorange-en-espana/"
+          }
+        ]
+      }
+    ],
+    "agenda": [
+      {
+        "cuando": "9 de diciembre",
+        "que": "Francia: votación del Senado sobre el conjunto del proyecto de ley de finanzas de 2027, a las 16.30 h"
+      },
+      {
+        "cuando": "17 de diciembre",
+        "que": "Francia: fecha límite del presupuesto a medianoche; después, el Gobierno podría recurrir a las ordenanzas"
+      },
+      {
+        "cuando": "23 de diciembre",
+        "que": "España: constitución de las Cortes a las 10.00 h, primera prueba del pacto PP-Vox"
+      },
+      {
+        "cuando": "Diciembre",
+        "que": "España: convalidación del real decreto-ley 43/2026 (impuesto a la banca en 2027, medidas para autónomos), plazo de treinta días"
+      },
+      {
+        "cuando": "Mediados de enero",
+        "que": "España: debate de investidura de Feijóo, previsto entre el 15 y el 20 de enero"
+      }
+    ],
+    "glosario": [
+      {
+        "sigla": "Bund",
+        "definicion": "Bono del Estado alemán a 10 años, referencia de tipo sin riesgo en la zona euro. La diferencia de los demás países con el Bund mide la prima de riesgo que exigen los inversores."
+      },
+      {
+        "sigla": "CMP",
+        "definicion": "Comisión mixta paritaria (commission mixte paritaire): reunión de siete diputados y siete senadores franceses encargada de buscar un texto común sobre un proyecto de ley, aquí el presupuesto de 2027."
+      },
+      {
+        "sigla": "IFI",
+        "definicion": "Impôt sur la fortune immobilière: impuesto francés sobre el patrimonio inmobiliario neto superior a 1,3 M€, creado en 2018 en sustitución del antiguo impuesto sobre la fortuna (ISF)."
+      },
+      {
+        "sigla": "IRPF",
+        "definicion": "Impuesto sobre la Renta de las Personas Físicas: el impuesto sobre la renta español, con una escala estatal y otra fijada por cada comunidad autónoma."
+      },
+      {
+        "sigla": "ITSGF",
+        "definicion": "Impuesto Temporal de Solidaridad de las Grandes Fortunas: impuesto creado a finales de 2022 sobre patrimonios netos superiores a 3 M€, complementario del Impuesto sobre el Patrimonio gestionado por las comunidades autónomas."
+      },
+      {
+        "sigla": "LMNP",
+        "definicion": "Loueur en meublé non professionnel (arrendador amueblado no profesional): particular que alquila una vivienda amueblada sin que sea su actividad principal. Puede amortizar el inmueble, una deducción que el presupuesto de 2027 quiere limitar."
+      },
+      {
+        "sigla": "OAT",
+        "definicion": "Obligation assimilable du Trésor: título de deuda del Estado francés. Su rentabilidad a 10 años sirve de referencia del coste de endeudamiento de Francia, como el bono a 10 años en España."
+      },
+      {
+        "sigla": "PLF",
+        "definicion": "Projet de loi de finances: texto anual que fija los ingresos y los gastos del Estado francés, equivalente a los Presupuestos Generales del Estado. El de 2027 está en examen en el Parlamento."
+      },
+      {
+        "sigla": "PP",
+        "definicion": "Partido Popular: partido español de derecha conservadora dirigido por Alberto Núñez Feijóo, el más votado en las elecciones del 29 de noviembre."
+      },
+      {
+        "sigla": "TEN-E",
+        "definicion": "Reglamento europeo sobre las redes transeuropeas de energía, que regula la planificación y la financiación de los enlaces entre Estados miembros."
+      }
+    ],
+    "linkedin": {
+      "newsletter": "PP y Vox suman 184 escaños en el Congreso, pero el mercado apenas se ha movido: el diferencial de tipos con el Bund es de 53 puntos básicos para España, frente a 139 para Francia.\n\nLee la edición completa, con los gráficos y el dossier íntegro: https://bulletin.rilamax.com\n\nEditorial. Las elecciones del 29 de noviembre dan al Partido Popular y a Vox 184 escaños, para una mayoría absoluta de 176. Las Cortes se constituyen el 23 de diciembre y la investidura se prevé entre el 15 y el 20 de enero. En París, el Senado vota el presupuesto de 2027 el 9 de diciembre; el plazo límite es el 17, después del cual el Gobierno podría recurrir a las ordenanzas.\n\nPara retener. No hay programa de Gobierno firmado en España. El diferencial de tipos con el Bund es de 53 puntos básicos en el lado español y de 139 en el francés. El presupuesto francés debe votarse antes del 17 de diciembre.\n\nDossier: Madrid gira a la derecha. El programa anunciado incluye una rebaja del IRPF para las rentas medias, la derogación del impuesto a la banca, una reforma energética con prórroga de la nuclear, la derogación de la ley de vivienda de 2023 y un plan de infraestructuras de más de 300.000 M€ a quince años. Los órdenes de magnitud son desiguales: el impuesto de solidaridad sobre las grandes fortunas solo recaudó 19 M€ en 2025, mientras que la prórroga del impuesto a la banca se estima en 1.400 M€ para 2027. Ninguna fuente cuantifica el coste de la rebaja general del IRPF. En Francia, el presupuesto apunta a un déficit del 5,0 % del PIB, el IFI recauda 2.300 M€ y S&P ha puesto la nota A+ en perspectiva negativa. La lectura Rilamax: el programa español está más avanzado en fiscalidad que en financiación, y la ventaja de 86 puntos básicos sobre Francia solo durará si la cuantificación acompaña. Quien invierte o trabaja entre España y Francia debería razonar en dos escenarios, pacto rápido o negociación larga, y revisar sus hipótesis de alquileres, indexación y fiscalidad autonómica del patrimonio.\n\nLee la edición completa, con los gráficos y el dossier íntegro: https://bulletin.rilamax.com\n\n¿Crees que la financiación de las promesas será la verdadera prueba del próximo Gobierno español?",
+      "post": "PP y Vox suman 184 escaños en el Congreso, y el diferencial de tipos de España con el Bund es de solo 53 puntos básicos, frente a 139 para Francia.\nEdición completa y dossier aquí: https://bulletin.rilamax.com\nEn Madrid, el programa anuncia el fin del impuesto a la banca y de la ley de vivienda de 2023, pero nadie ha cuantificado la rebaja general del IRPF. En París, el Senado vota el presupuesto el 9 de diciembre y la fecha límite es el 17. Ninguno de los dos países tiene todavía una mayoría clara, pero los mercados no los tratan igual.\n¿Qué medida del programa español te parece más estructurante para quien invierte entre España y Francia?\n#España #Fiscalidad #Inversión"
+    },
+    "minutos": 21
+  }
+}
