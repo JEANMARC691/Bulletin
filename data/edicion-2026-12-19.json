@@ -1,0 +1,1068 @@
+{
+  "meta": {
+    "numero": 11,
+    "fecha": "2026-12-19",
+    "semana": 51
+  },
+  "fr": {
+    "editorial": {
+      "titre": "Budget adopté à Paris, reconduit à Madrid : deux méthodes",
+      "titulo": "Budget adopté à Paris, reconduit à Madrid : deux méthodes",
+      "parrafos": [
+        "Paris a fini par se doter d'un budget pour 2027, au prix de trois recours à l'article 49.3 de la Constitution (procédure qui fait adopter un texte sans vote, sauf motion de censure) et d'un texte que le Conseil constitutionnel doit encore examiner. La Banque de France table sur 0,5 % de croissance l'an prochain et sur un déficit public de 5,4 % du PIB, au-dessus de la cible gouvernementale de 5 %. Les entreprises savent ce qu'elles paieront en janvier. Elles ignorent encore si la croissance suivra.",
+        "L'Espagne fait l'inverse : pas de budget du tout. Les crédits de 2023 sont reconduits et le gouvernement sortant a revalorisé les pensions par décret-loi le 15 décembre. Les Cortes (le Parlement espagnol) se constituent le 23 décembre avec 184 sièges pour le Parti populaire (PP, droite) et Vox (droite radicale), soit huit de plus que la majorité absolue. L'investiture du chef du PP, Alberto Núñez Feijóo, est attendue en janvier. L'économie, elle, continue d'avancer : la Banque d'Espagne maintient 2,2 % de croissance pour 2027.",
+        "Le même choc pétrolier de mars a produit deux politiques opposées. Au 14 décembre, un litre de gazole coûtait 1,96 € en France et 1,66 € en Espagne. Paris aide les gros rouleurs, Madrid baisse la fiscalité pour tous, avec un paquet anticrise complet que son gouvernement chiffre à plus de 12 milliards d'euros. Notre dossier compare les deux méthodes et leurs coûts. Le 17 décembre, la Banque centrale européenne (BCE) a par ailleurs relevé ses taux de 25 points de base, à 2,75 % pour le taux de dépôt.",
+        "Notre lecture : les deux pays attendent une décision politique avant d'investir. À Paris, le Conseil constitutionnel peut encore retoucher le texte fiscal. À Madrid, personne ne connaît le budget que présentera la nouvelle majorité. Une entreprise active des deux côtés des Pyrénées fait bien de bâtir ses prévisions 2027 sur deux scénarios fiscaux plutôt que sur un seul."
+      ],
+      "puntos_clave": [
+        "Budget français 2027 adopté le 18 décembre ; le Conseil constitutionnel doit se prononcer avant le 31 décembre.",
+        "Espagne sans budget : crédits de 2023 reconduits, Cortes constituées le 23 décembre, investiture en janvier.",
+        "Gazole au 14 décembre : 1,96 € en France, 1,66 € en Espagne ; décision espagnole sur les rabais le 21 décembre."
+      ]
+    },
+    "cifras": [
+      {
+        "valor": "1,96 €/L",
+        "texto": "Prix moyen du gazole en France au 14 décembre, toutes taxes comprises, selon le bulletin pétrolier hebdomadaire de la Commission européenne ; la moyenne de l'Union européenne est de 1,90 €.",
+        "fuente": "Commission européenne, Weekly Oil Bulletin",
+        "pais": "fr",
+        "comparacion": "Espagne : 1,66 €/L (même bulletin, 14 décembre)."
+      },
+      {
+        "valor": "5,7 Md€",
+        "texto": "Rendement attendu en 2027 de la contribution exceptionnelle sur les bénéfices des très grandes entreprises, reconduite dans le budget adopté le 18 décembre (franceinfo parle de près de 6 Md€).",
+        "fuente": "LégiFiscal ; FranceTransactions",
+        "pais": "fr",
+        "comparacion": "Espagne : 1 400 M€ attendus en 2027 de la prorogation de l'impôt sur les banques (décret-loi du 24 novembre) ; assiettes différentes, comparaison partielle."
+      },
+      {
+        "valor": "0,5 %",
+        "texto": "Croissance du PIB français prévue pour 2027 par la Banque de France (projections du 18 décembre), après 0,2 % en 2026 ; la prévision précédente était de 0,9 %.",
+        "fuente": "Banque de France",
+        "pais": "fr",
+        "comparacion": "Espagne : 2,2 % en 2027 (Banque d'Espagne, 18 décembre)."
+      },
+      {
+        "valor": "52 172",
+        "texto": "Ventes de logements inscrites en Espagne en octobre, soit 22,4 % de moins en un an, la plus forte baisse depuis septembre 2023, avec un recul à deux chiffres dans toutes les communautés autonomes.",
+        "fuente": "INE (publication du 16 décembre)",
+        "pais": "es",
+        "comparacion": "France : pas de donnée mensuelle comparable fiable publiée cette semaine."
+      },
+      {
+        "valor": "5 340,9 €",
+        "texto": "Base maximale de cotisation mensuelle (plafond de salaire servant d'assiette aux cotisations) à la Sécurité sociale espagnole en 2027, en hausse de 4,7 % sur les 5 101,2 € de 2026.",
+        "fuente": "BOE, décret-loi 46/2026",
+        "pais": "es",
+        "comparacion": "France : le PASS (plafond annuel de la Sécurité sociale) sera de 48 900 € au 1er janvier 2027, soit 4 075 € par mois ; les deux plafonds ne jouent pas de la même façon, car une partie des cotisations françaises n'est pas plafonnée."
+      },
+      {
+        "valor": "4,0 %",
+        "texto": "Inflation espagnole de novembre (indice des prix à la consommation, chiffre définitif), contre 4,9 % en octobre ; l'inflation sous-jacente, hors énergie et produits frais, tombe à 2,6 %.",
+        "fuente": "INE (publication du 15 décembre)",
+        "pais": "es",
+        "comparacion": "France : 2,8 % en novembre (Insee, institut national de la statistique)."
+      }
+    ],
+    "dossier": {
+      "titulo": "Carburants : la France cible les aides, l'Espagne baisse la taxe pour tous",
+      "intro": "Au 14 décembre, un litre de gazole coûtait 30 centimes de moins en Espagne qu'en France. Les deux pays ont répondu au même choc pétrolier avec deux outils opposés : une aide ciblée à Paris, un rabais fiscal général à Madrid. Les chiffres disponibles permettent de mesurer le coût de chacun, pas de trancher définitivement.",
+      "cifras": [
+        {
+          "valor": "30 centimes",
+          "texto": "écart du prix du gazole entre la France (1,962 €) et l'Espagne (1,660 €), semaine du 14 décembre"
+        },
+        {
+          "valor": "> 12 Md€",
+          "texto": "coût des trois paquets anticrise espagnols, tous dispositifs confondus, selon le gouvernement"
+        },
+        {
+          "valor": "100 €",
+          "texto": "indemnité française « grands rouleurs » pour octobre à décembre, soit environ 40 centimes par litre"
+        },
+        {
+          "valor": "1 sur 8",
+          "texto": "part des ménages français (échantillon Insee) dont la facture de carburant a pesé au moins 1 % du revenu malgré l'aide"
+        }
+      ],
+      "secciones": [
+        {
+          "titulo": "1. Un choc commun, des écarts anciens",
+          "parrafos": [
+            "La guerre au Proche-Orient, déclenchée le 28 février 2026, et le blocage du détroit d'Ormuz ont fait flamber les carburants. Selon l'Insee (institut national de la statistique français), les prix dans les stations françaises ont dépassé de 24,4 % entre le 1er mars et le 30 septembre ceux de la même période un an plus tôt. Le gazole a atteint un record de 2,237 € le litre en moyenne dans l'Union européenne le 28 septembre. Depuis, le pétrole est repassé sous 90 dollars le baril et les prix reculent : en France, le gazole a perdu 39 centimes entre le 26 octobre et le 14 décembre, contre 24,5 centimes dans l'Union.",
+            "L'écart entre les deux pays n'a rien de nouveau. La France applique en 2026 une accise (taxe fixe par litre) de 0,61 € sur le gazole, contre une moyenne de 0,39 € dans l'Union. L'Espagne prélevait, avant tout rabais, 0,38 € par litre de gazole au printemps, selon Funcas (centre d'analyse économique espagnol). La fiscalité permanente explique donc à elle seule environ 23 centimes de l'écart actuel de 30 centimes, avant même le rabais de crise."
+          ]
+        },
+        {
+          "titulo": "2. La réponse française : cibler les gros rouleurs",
+          "parrafos": [
+            "Paris n'a pas touché à la fiscalité des carburants. Le gouvernement a créé une indemnité forfaitaire pour les travailleurs qui parcourent de longues distances : 100 € par période, soit environ 0,20 € par litre sur six mois à l'origine. Pour octobre à décembre, l'aide a été reconduite avec un plafond de ressources relevé ; le ministère de l'Économie l'évalue à 40 centimes par litre pour la consommation moyenne de trois mois.",
+            "Le nombre de bénéficiaires potentiels est passé de 3 à 5,5 millions de personnes. S'y ajoutent des aides pour la pêche, l'agriculture et le bâtiment, valables jusqu'au 31 décembre. Le coût budgétaire annoncé restait modeste : 150 M€ en avril et 180 M€ en mai, selon le ministre des Comptes publics. Aucune des sources consultées ne précise si l'aide sera reconduite en 2027."
+          ]
+        },
+        {
+          "titulo": "3. La réponse espagnole : un rabais pour tous",
+          "parrafos": [
+            "Madrid a choisi l'inverse. Depuis mars, le gouvernement a adopté trois paquets de mesures dont il chiffre le coût à plus de 12 milliards d'euros, tous dispositifs confondus : carburants, tarif du gaz, tarif social de l'électricité, aides au transport. Le cœur du dispositif est un rabais de 20 centimes par litre sur l'impôt sur les hydrocarbures, ouvert à tous les consommateurs. Le décret du 29 septembre prévoyait un retrait progressif (20, 13 puis 6 centimes d'octobre à décembre), avec un retour automatique à 20 centimes si les prix montaient de plus de 15 % en un mois. Le gouvernement affirme toutefois que 20 centimes restent applicables jusqu'au 31 décembre : les sources divergent sur le niveau exact en décembre.",
+            "Le paquet expire le 31 décembre. Le gouvernement sortant décide le 21 décembre s'il le prolonge d'un mois ou de trois. La prorogation devra être validée par les nouvelles Cortes, où le PP et Vox ont la majorité, et le PP a demandé de ne pas engager de dépenses nouvelles. Les entreprises qui reçoivent ces aides restent soumises à l'interdiction de licencier pour des causes liées à la guerre."
+          ]
+        },
+        {
+          "titulo": "4. Ce que mesurent les chiffres",
+          "parrafos": [
+            "Côté français, l'Insee estime que le surcoût moyen des carburants entre mars et septembre a été de 89 € par ménage de son échantillon, contre 97 € sans l'aide aux gros rouleurs : l'aide n'a retranché que 8 € en moyenne. Pour le quart des ménages qui consomment le plus, le surcoût atteint 227 €, et près d'un ménage sur huit a perdu au moins 1 % de son revenu. La consommation de carburant en volume reculerait de 5,6 % en 2026. Les chocs extérieurs (taux, hydrocarbures, change) coûteraient 0,2 point de croissance cette année et 0,4 point en 2027.",
+            "Côté espagnol, les évaluations portent surtout sur le précédent de 2022, où le même rabais de 20 centimes avait coûté entre 3,1 et 4,25 milliards d'euros selon la Banque d'Espagne et des économistes. L'AIReF (autorité budgétaire indépendante espagnole) avait établi que le tiers des ménages les plus riches avait capté près de 40 % de l'argent, contre 20 % pour le tiers le plus modeste. Une étude a relevé une hausse du prix du diesel de plus de 5 centimes pendant la mesure : moins de 15 des 20 centimes sont arrivés au consommateur.",
+            "En 2026, la Banque d'Espagne a salué la rapidité et la durée limitée du paquet, tout en jugeant qu'il n'était pas bien ciblé. Elle attend un déficit public de 2,7 % du PIB en 2026, puis de 2,3 % en 2027, surtout grâce au retrait de ces mesures temporaires. Côté prix, le gazole espagnol est passé de 1,90 € le 2 novembre à 1,66 € le 14 décembre ; le gazole français, de 2,37 € à 1,96 €."
+          ]
+        },
+        {
+          "titulo": "5. Ce qu'il faut surveiller",
+          "parrafos": [
+            "Deux décisions fixeront la suite. En Espagne, la prorogation se joue le 21 décembre, puis devant les Cortes. Un retrait brutal du rabais ajouterait jusqu'à 20 centimes au litre le 1er janvier, toutes choses égales par ailleurs ; une prolongation pèserait sur un déficit que la Banque d'Espagne chiffre déjà à 2,7 %. En France, les aides arrivent à échéance le 31 décembre. La baisse du baril sous 90 dollars facilite la sortie des dispositifs, tandis que la hausse des taux de la BCE alourdit le coût de financement des deux États."
+          ]
+        }
+      ],
+      "graficos": [
+        {
+          "despues_de_seccion": 2,
+          "aria": "Barres comparant le prix du gazole en Espagne, dans l'Union européenne et en France au 14 décembre 2026",
+          "pie": "Prix moyen du gazole, toutes taxes comprises, semaine du 14 décembre 2026 (€/L). Source : Commission européenne, Weekly Oil Bulletin.",
+          "barras": [
+            {
+              "etiqueta": "Espagne",
+              "valor": 1.66,
+              "texto": "1,66 €",
+              "pct": 85
+            },
+            {
+              "etiqueta": "Union européenne",
+              "valor": 1.901,
+              "texto": "1,90 €",
+              "pct": 97
+            },
+            {
+              "etiqueta": "France",
+              "valor": 1.962,
+              "texto": "1,96 €",
+              "pct": 100
+            }
+          ]
+        },
+        {
+          "despues_de_seccion": 4,
+          "aria": "Barres du prix du gazole en France et en Espagne le 2 novembre et le 14 décembre 2026",
+          "pie": "Prix moyen du gazole, 2 novembre et 14 décembre 2026 (€/L). Source : Commission européenne, Weekly Oil Bulletin.",
+          "barras": [
+            {
+              "etiqueta": "France, 2 nov.",
+              "valor": 2.37,
+              "texto": "2,37 €",
+              "pct": 100
+            },
+            {
+              "etiqueta": "Espagne, 2 nov.",
+              "valor": 1.9,
+              "texto": "1,90 €",
+              "pct": 80
+            },
+            {
+              "etiqueta": "France, 14 déc.",
+              "valor": 1.962,
+              "texto": "1,96 €",
+              "pct": 83
+            },
+            {
+              "etiqueta": "Espagne, 14 déc.",
+              "valor": 1.66,
+              "texto": "1,66 €",
+              "pct": 70
+            }
+          ]
+        }
+      ],
+      "debate": {
+        "despues_de_seccion": 4,
+        "texto": "Pour une aide générale : elle se déploie vite, sans formulaire, et protège aussi les petites entreprises et les ménages juste au-dessus des seuils, que l'aide ciblée laisse de côté (près d'un ménage français sur huit subit encore un surcoût d'au moins 1 % de son revenu malgré l'aide). Pour une aide ciblée : un rabais uniforme coûte cher, profite surtout aux gros consommateurs aisés et efface le signal-prix ; le précédent de 2022 montre qu'il n'arrive pas entièrement à la pompe. L'évidence n'est pas concluante pour 2026 : aucune évaluation chiffrée de la mesure actuelle n'a été publiée dans les sources consultées, et l'Insee ne mesure que la facture française."
+      },
+      "lectura": "Le rabais espagnol est une dépense publique qui prend la forme d'un prix. Les données de 2022 le montrent coûteux et mal ciblé, et la Banque d'Espagne compte sur son retrait pour ramener le déficit à 2,3 % en 2027. L'aide française, plus étroite, laisse un ménage sur huit en difficulté mais coûte beaucoup moins cher. Sur le plan budgétaire, nous jugeons la méthode française plus défendable ; la méthode espagnole est plus simple et plus rapide. Les deux ont une date d'expiration. Pour une entreprise française implantée en Espagne, le 1er janvier compte davantage que l'écart actuel : il faudrait valoriser deux scénarios, fin des rabais avec un litre jusqu'à 20 centimes plus cher, ou prolongation par la nouvelle majorité. Conviendrait aussi de revoir les clauses d'indexation des contrats de transport et de livraison, et de vérifier si les aides reçues imposent des engagements sur l'emploi. Enfin, l'écart de prix avec la France tient pour l'essentiel à la fiscalité permanente, comme le montre la différence d'accise, et non au seul rabais de crise.",
+      "vigilaremos": "Nous suivrons la décision espagnole du 21 décembre sur les rabais, le vote des nouvelles Cortes sur leur validation, et la décision française, attendue d'ici fin décembre, sur toute aide carburant en 2027.",
+      "fuentes": [
+        {
+          "nombre": "Prix des carburants en Europe, semaine du 14 décembre 2026 (Commission européenne, via prix-carburant.eu)",
+          "url": "https://prix-carburant.eu/article/prix-carburants-europe-variations-semaine-14-decembre-2026"
+        },
+        {
+          "nombre": "EU Weekly Oil Bulletin, 14 décembre 2026",
+          "url": "https://www.fuel-prices.eu/weekly/"
+        },
+        {
+          "nombre": "Toute l'Europe, prix des carburants dans l'UE",
+          "url": "https://www.touteleurope.eu/economie-et-social/le-prix-des-carburants-en-europe/"
+        },
+        {
+          "nombre": "Insee, éclairage carburants, Note de conjoncture de décembre 2026",
+          "url": "https://www.insee.fr/fr/statistiques/9204405?sommaire=9204521"
+        },
+        {
+          "nombre": "L'Automobiliste, surcoût mesuré par l'Insee",
+          "url": "https://lautomobiliste.fr/17/12/2026/carburant-surcout-mesure-insee-menages-gros-consommateurs-2026/"
+        },
+        {
+          "nombre": "Ministère de l'Économie, aide grands rouleurs",
+          "url": "https://www.economie.gouv.fr/actualites/carburant-laide-pour-les-travailleurs-grands-rouleurs"
+        },
+        {
+          "nombre": "La finance pour tous, aide carburant prolongée",
+          "url": "https://www.lafinancepourtous.com/2026/09/23/aide-carburant-le-dispositif-prolonge-et-etendu/"
+        },
+        {
+          "nombre": "Connaissance des Énergies / AFP, coût des aides",
+          "url": "https://www.connaissancedesenergies.org/afp/carburants-les-aides-couteront-180-millions-deuros-en-mai-estime-le-gouvernement-260422"
+        },
+        {
+          "nombre": "Artículo 14, tercer paquete de medidas",
+          "url": "https://www.articulo14.es/economia/el-gobierno-rebaja-20-centimos-la-gasolina-y-el-diesel-en-octubre-y-prolonga-las-ayudas-hasta-final-de-ano-20260929.html"
+        },
+        {
+          "nombre": "The Objective, escudo social y Congreso",
+          "url": "https://theobjective.com/espana/politica/2026-12-16/gobierno-pp-vox-escudo-social/"
+        },
+        {
+          "nombre": "Que.es, prórroga del escudo social",
+          "url": "https://www.que.es/2026/12/18/prorroga-bono-social-electrico-invierno/"
+        },
+        {
+          "nombre": "Vozpópuli, Banco de España y ayudas generalizadas",
+          "url": "https://www.vozpopuli.com/economia/el-banco-de-espana-carga-tambien-contra-las-ayudas-generalizadas-del-gobierno-por-la-guerra-de-iran.html"
+        },
+        {
+          "nombre": "elDiario.es, estudio sobre el descuento de 20 céntimos",
+          "url": "https://www.eldiario.es/economia/estudio-senala-descuento-20-centimos-diesel-subio-precios-engordo-beneficios-petroleras_1_11966830.html"
+        },
+        {
+          "nombre": "Funcas, escalada del precio de los carburantes",
+          "url": "https://blog.funcas.es/escalada-en-el-precio-de-los-carburantes-impacto-en-hogares-y-en-recaudacion/"
+        },
+        {
+          "nombre": "Press Digital, Boletín Petrolero de la UE",
+          "url": "https://www.pressdigital.es/articulo/economia/2026-12-17/6136005-gasolina-encadena-undecima-semana-caidas-acumula-abaratamiento-25"
+        },
+        {
+          "nombre": "Banco de España, proyecciones del 18 de diciembre (Press Digital)",
+          "url": "https://www.pressdigital.es/articulo/economia/2026-12-18/6137765-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion"
+        }
+      ]
+    },
+    "francia": [
+      {
+        "rubrica": "Fiscalité",
+        "titulo": "Budget 2027 : dons d'argent taxés à 6 %, amortissement des meublés plafonné à 10 000 €",
+        "contexto": "La loi de finances 2027 a été adoptée sans vote par l'article 49.3, après l'échec le 9 décembre de la commission mixte paritaire (CMP, réunion de sept députés et sept sénateurs). Le Sénat avait voté en novembre un abattement de 50 000 € et un taux de 6 % sur les dons d'argent, ainsi qu'un plafond d'amortissement de 7 000 € pour le LMNP (loueurs en meublé non professionnels, particuliers qui louent des logements meublés). Notre édition du 5 décembre avait rendu compte du volet meublé.",
+        "resumen": "Le texte retenu par le gouvernement relève les plafonds. Un don d'argent à un descendant de moins de 50 ans est exonéré jusqu'à 70 000 € en 2027, puis taxé à 6 % jusqu'à 150 000 €, sans condition d'âge du donateur. Pour la location meublée classique, l'amortissement déductible est plafonné à 10 000 € par an et par foyer, dans la limite de 2,5 % de la valeur du bien ; l'exception votée par le Sénat pour les logements déjà loués disparaît, mais les amortissements accumulés avant 2027 restent déductibles jusqu'à fin 2036. En Espagne, l'ISD (impuesto sobre sucesiones y donaciones, impôt sur les successions et donations cédé aux régions) est bonifié à 99 % à Madrid, y compris pour les donations ; la Catalogne limite davantage l'avantage pour les donations.",
+        "lectura": "Pour un patrimoine familial franco-espagnol, la comparaison change : 6 % au-delà de 70 000 € en France, contre une cotisation quasi nulle dans les régions espagnoles qui bonifient à 99 %. Un contribuable devrait d'abord vérifier les règles de rattachement (résidence, situation des biens) avant de comparer les taux. Les mesures ne sont pas encore promulguées.",
+        "fuentes": [
+          {
+            "nombre": "NosParlementaires, donation 2027",
+            "url": "https://nosparlementaires.fr/actualites/donation-2027-senat-dons-6-pourcent-enfants"
+          },
+          {
+            "nombre": "NosParlementaires, budget 2027 et épargnants",
+            "url": "https://nosparlementaires.fr/actualites/budget-2027-epargnants-ce-qui-change"
+          },
+          {
+            "nombre": "Immover, LMNP après le 49.3",
+            "url": "https://immover.fr/journal/actualites/budget-2027-49-3-lmnp-jeanbrun-ptz-ce-qui-est-retenu/"
+          },
+          {
+            "nombre": "Guía Fiscal, sucesiones y donaciones por comunidades",
+            "url": "https://guiafiscal.es/patrimonio/modelo-651-sucesiones-donaciones/"
+          }
+        ]
+      },
+      {
+        "rubrica": "Entreprises et investissement",
+        "titulo": "Surtaxe sur les grands groupes reconduite, Vinci menace d'aller en justice",
+        "contexto": "La contribution exceptionnelle sur les bénéfices des très grandes entreprises existe depuis 2025. Le Sénat l'avait prolongée début décembre à 5 Md€ au lieu de 7,1 Md€ (édition du 5 décembre). Les sociétés d'autoroutes sont par ailleurs soumises à une taxe sur leur chiffre d'affaires, que Vinci juge contraire à ses contrats de concession.",
+        "resumen": "Le budget définitif prolonge la surtaxe d'un an, avec un rendement attendu de 5,7 Md€ selon LégiFiscal (près de 6 Md€ pour franceinfo), moins lourde que les années précédentes d'environ 3,5 Md€ pour les entreprises. Il alourdit aussi la taxe sur les sociétés d'autoroutes et relève la TVA sur la télévision payante, dite « taxe Canal+ ». Le 14 décembre, le patron de Vinci Autoroutes a déclaré que le groupe appliquerait les hausses de péages décidées par l'État, de 2,5 % en moyenne en 2027, mais irait en justice si la taxe augmentait fortement. En Espagne, rien de comparable cette semaine : la prorogation de l'impôt sur les banques (1 400 M€ attendus en 2027) date du 24 novembre.",
+        "lectura": "Une surtaxe qualifiée d'exceptionnelle et reconduite d'année en année devient une donnée de prévision. Un investisseur exposé aux concessions autoroutières devrait valoriser deux scénarios : compensation par l'État, comme le réclame Vinci, ou contentieux de plusieurs années. En Espagne comme en France, la fiscalité s'alourdit d'abord là où l'assiette est visible.",
+        "fuentes": [
+          {
+            "nombre": "Franceinfo, ce qui change pour les entreprises",
+            "url": "https://www.franceinfo.fr/economie/budget/ce-qui-change-pour-les-entreprises-dans-le-budget-2027_8335800.html"
+          },
+          {
+            "nombre": "France 24 / AFP, grandes mesures des budgets 2027",
+            "url": "https://www.france24.com/fr/info-en-continu/20261218-budgets-2027-les-grandes-mesures-des-textes-adopt%C3%A9s"
+          },
+          {
+            "nombre": "FranceTransactions, budget 2027 et entreprises",
+            "url": "https://www.francetransactions.com/actus/actualites-fiscales/budget-2027-impots-cotisations-sociales-investissements-transmission.html"
+          },
+          {
+            "nombre": "Franceinfo, Vinci et le tarif des autoroutes",
+            "url": "https://www.franceinfo.fr/economie/budget/l-entreprise-vinci-se-dit-pret-a-batailler-en-justice-contre-l-etat-sur-le-tarif-des-autoroutes_8328621.html"
+          }
+        ]
+      },
+      {
+        "rubrica": "Politique et société",
+        "titulo": "Budget 2027 adopté par trois 49.3 : le Conseil constitutionnel doit encore trancher",
+        "contexto": "La France n'avait pas de budget voté au 1er octobre. L'Assemblée avait rejeté la première partie du texte le 4 novembre par 458 voix contre 0, le Sénat avait adopté sa version le 9 décembre par 188 voix contre 123, et la commission mixte paritaire a échoué le soir même.",
+        "resumen": "Le Premier ministre Sébastien Lecornu a engagé la responsabilité de son gouvernement à trois reprises entre le 11 et le 18 décembre. Les motions de censure ont été rejetées, la dernière série le 18 décembre, loin des 288 voix requises. Les budgets de l'État et de la Sécurité sociale sont donc adoptés, sous réserve du Conseil constitutionnel. Les députés d'Ensemble pour la République ont annoncé le 15 décembre une saisine, notamment contre l'imposition rétroactive des indemnités de rupture au-delà de 48 060 €, mesure estimée à 800 M€ en 2027 par le gouvernement. La loi doit être publiée avant le 31 décembre. À Madrid, c'est l'inverse : la loi de budget de 2023 est reconduite automatiquement.",
+        "lectura": "Les entreprises disposent d'un texte, mais sa stabilité reste à vérifier. L'imposition rétroactive des indemnités de rupture est le point juridiquement le plus exposé : un employeur qui négocie des départs devrait prévoir deux scénarios de coût fiscal pour les salariés. En Espagne, l'absence de budget crée une autre incertitude, sur les impôts à venir.",
+        "fuentes": [
+          {
+            "nombre": "LégiFiscal, budget 2027 définitivement adopté",
+            "url": "https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html"
+          },
+          {
+            "nombre": "Le JDD, saisine du Conseil constitutionnel",
+            "url": "https://www.lejdd.fr/economie/budget-2027-les-deputes-macronistes-saisiront-le-conseil-constitutionnel-191479"
+          },
+          {
+            "nombre": "NosParlementaires, impôt rétroactif sur les indemnités",
+            "url": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites"
+          },
+          {
+            "nombre": "Public Sénat, échec de la CMP",
+            "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee"
+          }
+        ]
+      },
+      {
+        "rubrica": "Économie",
+        "titulo": "Croissance de 0,2 % en 2026, 0,5 % en 2027 : la Banque de France assombrit ses prévisions",
+        "contexto": "Le PIB français a reculé de 0,2 % au troisième trimestre 2026, après une stabilité au deuxième. L'inflation a culminé à 3,4 % en octobre avant de redescendre à 2,8 % en novembre. La guerre au Proche-Orient pèse sur les prix de l'énergie depuis mars.",
+        "resumen": "La Banque de France (18 décembre) ramène sa prévision de croissance à 0,2 % en 2026 et à 0,5 % en 2027, contre 0,9 % dans sa prévision précédente. Elle voit l'inflation remonter à 2,9 % en 2027 et le déficit public à 5,4 % du PIB, au-dessus de la cible de 5 % du gouvernement. L'Insee (16 décembre) prévoit un rebond de 0,3 % au quatrième trimestre, puis 0,1 % par trimestre au premier semestre 2027, et un chômage de 8,5 % en juin, contre 8,2 % au troisième trimestre. À titre de comparaison, la Banque d'Espagne maintient 2,6 % pour 2026 et 2,2 % pour 2027, avec un chômage de 10,2 % puis 10,1 % et un déficit de 2,7 % puis 2,3 %.",
+        "lectura": "L'écart de croissance atteint 1,7 point en 2027 en faveur de l'Espagne, mais avec un chômage plus élevé de deux points et une inflation de 4,0 % en novembre contre 2,8 % en France. Pour un groupe français, le marché espagnol offre davantage de demande ; il faut toutefois revoir ses hypothèses de prix et de coûts, pas seulement de volumes.",
+        "fuentes": [
+          {
+            "nombre": "Banque de France, projections de décembre 2026",
+            "url": "https://www.banque-france.fr/fr/actualites/projections-macroeconomiques-decembre-2026"
+          },
+          {
+            "nombre": "Insee, Note de conjoncture de décembre 2026",
+            "url": "https://www.insee.fr/fr/statistiques/9204385?sommaire=9204521"
+          },
+          {
+            "nombre": "DAF Magazine, prévisions de l'Insee",
+            "url": "https://www.daf-mag.fr/reglementation-1243/conjoncture-l-insee-prevoit-une-croissance-de-0-2-en-2026-28745"
+          },
+          {
+            "nombre": "Boursorama, projections de la Banque de France",
+            "url": "https://www.boursorama.com/actualite-economique/actualites/avec-une-croissance-de-0-5-et-un-deficit-de-5-4-la-banque-de-france-revoit-ses-previsions-pour-l-annee-2027-02350ef282be09d8e760b727660670f7"
+          },
+          {
+            "nombre": "Press Digital, Banque d'Espagne",
+            "url": "https://www.pressdigital.es/articulo/economia/2026-12-18/6137765-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion"
+          }
+        ]
+      }
+    ],
+    "espana": [
+      {
+        "rubrica": "Fiscalité",
+        "titulo": "Cotisations 2027 en Espagne : plafond relevé de 4,7 % et cotisation de solidarité en hausse",
+        "contexto": "L'Espagne n'a pas adopté de budget pour 2027 : la loi de 2023 est reconduite automatiquement. Les pensions et les bases de cotisation sont donc fixées par décret-loi. Ce texte s'inscrit dans les réformes des retraites récentes, qui ont créé le MEI (mécanisme d'équité intergénérationnelle, surcotisation de financement des retraites) et une cotisation de solidarité sur les salaires supérieurs au plafond.",
+        "resumen": "Le décret-loi 46/2026, publié au BOE (Journal officiel espagnol) le 16 décembre, relève les pensions de 3,5 % en 2027 et la base maximale de cotisation de 4,7 %, à 5 340,9 € par mois contre 5 101,2 € en 2026. Le taux du MEI passe de 0,9 % à 1 %. La cotisation de solidarité sur la part des salaires qui dépasse le plafond monte à 1,38 %, 1,50 % et 1,75 % selon les tranches. Les indépendants restent sur le barème applicable depuis 2025. En France, le plafond annuel de la Sécurité sociale sera de 48 900 € au 1er janvier 2027, soit 4 075 € par mois. Le texte doit être validé par le Parlement ; la Diputación Permanente (commission permanente du Congrès) l'examinerait le 22 décembre.",
+        "lectura": "Pour un employeur français qui embauche ou détache des cadres en Espagne, le plafond relevé augmente le coût des rémunérations les plus élevées, et la cotisation de solidarité, qui ne joue qu'au-delà du plafond, monte aussi. Il faut revoir les budgets de rémunération 2027 de ces profils. Le plafond espagnol, soit 64 091 € par an, dépasse de 31 % le PASS français, mais les deux assiettes ne sont pas comparables.",
+        "fuentes": [
+          {
+            "nombre": "BOE, Real Decreto-ley 46/2026",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373"
+          },
+          {
+            "nombre": "Iberley, revalorización de pensiones y cotizaciones 2027",
+            "url": "https://www.iberley.es/noticias/publicado-real-decreto-revalorizacion-pensiones-2027-37385"
+          },
+          {
+            "nombre": "Noticias de Álava, pensiones 2027",
+            "url": "https://www.noticiasdealava.eus/economia/2026/12/16/subiran-pensiones-2027-tipo-prestacion-11861443.html"
+          },
+          {
+            "nombre": "FranceTransactions, PASS 2027",
+            "url": "https://www.francetransactions.com/actus/actualites-fiscales/budget-2027-impots-cotisations-sociales-investissements-transmission.html"
+          }
+        ]
+      },
+      {
+        "rubrica": "Immobilier",
+        "titulo": "Immobilier espagnol : les ventes de logements chutent de 22,4 % en octobre, la BCE relève ses taux",
+        "contexto": "Le marché espagnol du logement battait des records : 46 469 hypothèques inscrites en septembre, le meilleur mois de septembre depuis 2010 (notre édition du 28 novembre), avec un taux moyen de 3,05 %. Les statistiques d'octobre marquent un retournement.",
+        "resumen": "L'INE (institut national de la statistique espagnol) a enregistré 52 172 ventes de logements en octobre, soit 22,4 % de moins qu'un an plus tôt, la plus forte baisse depuis septembre 2023, avec un recul à deux chiffres dans toutes les communautés autonomes. Les hypothèques sur logement tombent à 41 626 (−19,6 %), avec un taux moyen de 3,03 %. Sur dix mois, les ventes cumulent −5,7 % et les hypothèques +1,7 %. Le 17 décembre, la BCE a relevé ses trois taux directeurs de 25 points de base (dépôt à 2,75 %, applicable le 23 décembre), ce qui renchérit les crédits à taux variable. En France, aucune série mensuelle équivalente n'a été publiée cette semaine.",
+        "lectura": "Un recul de cette ampleur peut en partie refléter le décalage entre signature et inscription. Deux mois consécutifs de baisse à deux chiffres invitent toutefois à ne pas extrapoler les hausses de prix récentes. Un investisseur devrait valoriser un scénario où des taux plus élevés pèsent sur la demande en 2027, surtout via le crédit à taux variable.",
+        "fuentes": [
+          {
+            "nombre": "The Objective, compraventa de viviendas en octubre",
+            "url": "https://theobjective.com/economia/2026-12-16/compra-viviendas-hunde-octubre/"
+          },
+          {
+            "nombre": "Deia, compraventa de viviendas (INE)",
+            "url": "https://www.deia.eus/economia/2026/12/16/compraventa-viviendas-cae-22-4-11861731.html"
+          },
+          {
+            "nombre": "El Inmobiliario Mes a Mes, hipotecas en octubre (INE)",
+            "url": "https://elinmobiliariomesames.com/actualidad-inmobiliaria/la-firma-de-hipotecas-sobre-viviendas-cae-un-196-en-octubre-hasta-las-41-626-operaciones-segun-el-ine/"
+          },
+          {
+            "nombre": "BCE, décisions de politique monétaire du 17 décembre 2026",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.es.html"
+          }
+        ]
+      },
+      {
+        "rubrica": "Entreprises et investissement",
+        "titulo": "Eiffage rachète Suris à Barcelone, Derichebourg s'étend dans les Asturies",
+        "contexto": "Les entreprises françaises continuent de voir l'Espagne comme un marché de croissance. Selon le baromètre de la Chambre de commerce franco-espagnole de Madrid publié en mars, 60,5 % des entreprises françaises implantées en Espagne prévoyaient d'augmenter leur investissement en 2026. Notre édition du 5 décembre signalait déjà plusieurs rachats de PME espagnoles.",
+        "resumen": "Le 14 décembre, Eiffage a annoncé, par sa filiale Eiffage Énergie Systèmes, l'acquisition de 100 % de Suris, société barcelonaise centenaire d'installations électriques, climatiques et mécaniques : 85,8 M€ de chiffre d'affaires en 2025 et plus de 300 salariés. L'opération vise la Catalogne et les data centers, et reste soumise à l'accord des autorités européennes de la concurrence ; le prix n'est pas communiqué. Le 11 décembre, Derichebourg España a racheté Daniel González Riestra, recycleur de métaux ferreux installé à Gijón. Dans l'autre sens, le groupe valencien Fermax, soutenu par le fonds Ardian, avait annoncé le 27 novembre l'achat de la française Noralsy.",
+        "lectura": "Les deux achats français portent sur des entreprises de services et de recyclage à fort ancrage local, peu exposées au commerce extérieur. Un dirigeant qui étudie une acquisition en Espagne devrait confronter les prix demandés à des marges de PME dont les coûts salariaux montent, avec un plafond de cotisation relevé de 4,7 %. L'opération de Fermax rappelle que le flux existe dans les deux sens.",
+        "fuentes": [
+          {
+            "nombre": "Ideal Investisseur, rachat de Suris par Eiffage",
+            "url": "https://www.ideal-investisseur.fr/actions-b/eiffage-annonce-le-rachat-de-suris-858-m-de-chiffre-daffaires-pour-se-renforcer-en-catalogne/31657.html"
+          },
+          {
+            "nombre": "Eiffage, communiqué (WebDisclosure)",
+            "url": "https://www.webdisclosure.com/press-release/eiffage-epa-fgr-eiffage-renforce-sa-presence-en-espagne-avec-lacquisition-de-la-societe-suris-ofMvjVaNMy2"
+          },
+          {
+            "nombre": "Boursorama, Derichebourg España",
+            "url": "https://www.boursorama.com/bourse/actualites/derichebourg-espana-filiale-du-groupe-derichebourg-poursuit-son-developpement-en-espagne-avec-l-acquisition-de-la-societe-daniel-gonzalez-riestra-dans-les-asturies-fdfd110340992421037360db11707a1c"
+          },
+          {
+            "nombre": "Baker Tilly, M&A technologique en Espagne (Fermax)",
+            "url": "https://techma.bakertilly.es/en/operaciones-de-ma-tecnologico-destacadas-en-espana-analisis-noviembre-2026/"
+          },
+          {
+            "nombre": "EFE / Investing, baromètre de la Chambre de commerce franco-espagnole",
+            "url": "https://es.investing.com/news/stock-market-news/mas-del-60--de-las-empresas-francesas-en-espana-preve-aumentar-su-inversion-durante-2026-3581781"
+          }
+        ]
+      },
+      {
+        "rubrica": "Politique et société",
+        "titulo": "Espagne : les Cortes se constituent le 23 décembre, l'investiture de Feijóo attendue en janvier",
+        "contexto": "Les élections générales du 29 novembre ont donné au PP et à Vox, ensemble, la majorité absolue, ce que le centre droit n'avait pas atteint seul depuis 2011. Le gouvernement de Pedro Sánchez expédie les affaires courantes et le pays fonctionne avec un budget reconduit.",
+        "resumen": "Le PP (132 sièges) et Vox (52) totalisent 184 sièges, contre 176 requis pour la majorité absolue. Les deux chambres se constituent le 23 décembre ; le roi consultera ensuite les groupes, la semaine du 28 décembre selon le PP, et le débat d'investiture est attendu en janvier, sans date fixée. Entre-temps, le gouvernement sortant se réunit le 21 décembre pour décider de la prorogation du bouclier anticrise (rabais de 20 centimes sur les carburants, tarif social de l'électricité), dont le coût cumulé dépasse 12 Md€ selon lui ; le PP lui a demandé de ne pas engager de dépenses nouvelles. Le PP prévoit un budget 2027 au printemps et un budget 2028 à l'automne. En France, la loi de finances est adoptée mais pas encore promulguée.",
+        "lectura": "Le calendrier fiscal espagnol de 2027 dépend d'un accord de gouvernement qui n'est pas écrit. Les entreprises travailleront avec les règles de 2026 au moins jusqu'au printemps. Un investisseur devrait valoriser deux scénarios : maintien ou retrait des décrets anticrise, avec un effet direct sur les coûts d'énergie et de transport. Le contenu fiscal de l'accord PP-Vox reste à confirmer par le texte lui-même.",
+        "fuentes": [
+          {
+            "nombre": "Estrella Digital, PP et Vox à huit jours des Cortes",
+            "url": "https://www.estrelladigital.es/espana/pp-vox-ocho-dias-pactar-programa-cortes-23-diciembre-tellado-garriga-ppe/20261215071500455157.html"
+          },
+          {
+            "nombre": "El Boletín, calendrier d'investiture de Feijóo",
+            "url": "https://www.elboletin.com/feijoo-situa-su-investidura-despues-de-reyes-y-acelera-el-pacto-de-gobierno-con-vox/"
+          },
+          {
+            "nombre": "El Folio, budgets 2027 et 2028 du PP",
+            "url": "https://elfolio.es/pp-acelera-el-pacto-con-vox/"
+          },
+          {
+            "nombre": "Que.es, prorogation du bouclier social",
+            "url": "https://www.que.es/2026/12/18/prorroga-bono-social-electrico-invierno/"
+          },
+          {
+            "nombre": "Estrella Digital, Conseil des ministres du 15 décembre",
+            "url": "https://www.estrelladigital.es/espana/sanchez-consejo-ministros-funciones-pensiones-decretos-diputacion-permanente-22-diciembre/20261215063000455155.html"
+          }
+        ]
+      }
+    ],
+    "agenda": [
+      {
+        "cuando": "21 décembre 2026",
+        "que": "Espagne : dernier Conseil des ministres du gouvernement sortant ; décision sur la prorogation du bouclier anticrise (rabais carburants, tarif social de l'électricité)."
+      },
+      {
+        "cuando": "22 décembre 2026",
+        "que": "Espagne : réunion de la Diputación Permanente, qui doit examiner plusieurs décrets-lois, dont la revalorisation des pensions."
+      },
+      {
+        "cuando": "23 décembre 2026",
+        "que": "Espagne : constitution des Cortes et élection des bureaux des deux chambres ; entrée en vigueur de la hausse des taux directeurs de la BCE."
+      },
+      {
+        "cuando": "D'ici au 31 décembre 2026",
+        "que": "France : décision du Conseil constitutionnel puis publication au Journal officiel de la loi de finances 2027."
+      },
+      {
+        "cuando": "Janvier 2027",
+        "que": "Espagne : débat d'investiture d'Alberto Núñez Feijóo, date non fixée à ce jour."
+      }
+    ],
+    "glosario": [
+      {
+        "sigla": "49.3",
+        "definicion": "Article 49, alinéa 3 de la Constitution française : le gouvernement engage sa responsabilité et le texte est considéré comme adopté sans vote, sauf adoption d'une motion de censure."
+      },
+      {
+        "sigla": "AIReF",
+        "definicion": "Autoridad Independiente de Responsabilidad Fiscal : institution budgétaire indépendante espagnole qui évalue les prévisions et les mesures de dépense publique."
+      },
+      {
+        "sigla": "Base maximale de cotisation",
+        "definicion": "Plafond de salaire au-delà duquel on ne cotise plus à la Sécurité sociale espagnole pour les cotisations de base ; les salaires supérieurs relèvent d'une cotisation de solidarité distincte."
+      },
+      {
+        "sigla": "CMP",
+        "definicion": "Commission mixte paritaire : réunion de sept députés et sept sénateurs chargée de trouver un texte commun sur un projet de loi."
+      },
+      {
+        "sigla": "Diputación Permanente",
+        "definicion": "Commission qui exerce les pouvoirs du Congrès des députés espagnol entre deux sessions ou lorsque les Cortes sont dissoutes ; elle peut valider les décrets-lois."
+      },
+      {
+        "sigla": "ISD",
+        "definicion": "Impuesto sobre sucesiones y donaciones : impôt espagnol sur les successions et donations, dont les régions fixent largement les réductions et les bonifications."
+      },
+      {
+        "sigla": "LMNP",
+        "definicion": "Loueur en meublé non professionnel : particulier qui loue un logement meublé et peut, au régime réel, amortir le bien ; le budget 2027 plafonne cet amortissement."
+      },
+      {
+        "sigla": "MEI",
+        "definicion": "Mecanismo de Equidad Intergeneracional : surcotisation de financement des retraites en Espagne, dont le taux passe de 0,9 % à 1 % en 2027."
+      },
+      {
+        "sigla": "PASS",
+        "definicion": "Plafond annuel de la Sécurité sociale français (48 900 € en 2027), seuil qui sert de référence à plusieurs cotisations et prestations."
+      },
+      {
+        "sigla": "Weekly Oil Bulletin",
+        "definicion": "Bulletin pétrolier hebdomadaire de la Commission européenne : prix moyens des carburants toutes taxes comprises dans chaque État membre."
+      }
+    ],
+    "linkedin": {
+      "newsletter": "Au 14 décembre, un litre de gazole coûtait 1,96 € en France et 1,66 € en Espagne : deux politiques opposées face au même choc pétrolier.\n\nLire l'édition complète, avec les graphiques et le dossier intégral : https://bulletin.rilamax.com\n\nÉditorial. La France a adopté son budget 2027 le 18 décembre, au prix de trois recours à l'article 49.3, et le Conseil constitutionnel doit encore se prononcer avant le 31 décembre. La Banque de France table sur 0,5 % de croissance en 2027 et sur un déficit de 5,4 % du PIB. L'Espagne n'a pas de budget : les crédits de 2023 sont reconduits, les Cortes se constituent le 23 décembre avec 184 sièges pour le PP et Vox, et l'investiture de Feijóo est attendue en janvier. La Banque d'Espagne maintient 2,2 % de croissance pour 2027. Les deux pays attendent une décision politique avant d'investir.\n\nTrois idées à retenir.\n1. Budget français 2027 adopté, décision du Conseil constitutionnel attendue avant le 31 décembre.\n2. Espagne sans budget, mais avec une majorité PP-Vox qui se met en place.\n3. Gazole : 1,96 € en France, 1,66 € en Espagne ; décision espagnole sur les rabais le 21 décembre.\n\nDossier : la France cible, l'Espagne baisse la taxe pour tous. Paris a créé une indemnité de 100 € par trimestre pour les gros rouleurs, élargie à 5,5 millions de personnes pour octobre à décembre. Madrid a choisi un rabais de 20 centimes par litre ouvert à tous, au sein de paquets anticrise que le gouvernement chiffre à plus de 12 milliards d'euros. L'Insee estime que le surcoût moyen des ménages français a été de 89 € entre mars et septembre, et près d'un ménage sur huit a perdu au moins 1 % de son revenu. En Espagne, le précédent de 2022 montre un rabais coûteux et peu ciblé, mais l'évidence reste incomplète pour 2026. Une part de l'écart de prix, environ 23 centimes, vient de l'accise permanente, plus élevée en France. Notre lecture : pour une entreprise active en Espagne, la date du 1er janvier compte plus que l'écart actuel, et deux scénarios doivent figurer dans le budget 2027.\n\nLire l'édition complète, avec les graphiques et le dossier intégral : https://bulletin.rilamax.com\n\nSelon vous, une aide ciblée ou un rabais général protège-t-il mieux les entreprises qui dépendent du transport routier ?",
+      "post": "Le gazole coûtait 30 centimes de moins en Espagne qu'en France au 14 décembre : 1,66 € contre 1,96 € le litre.\nÉdition complète du Bulletin Rilamax : https://bulletin.rilamax.com\nLes deux pays ont répondu au même choc pétrolier avec des outils opposés. Paris verse une indemnité de 100 € par trimestre aux gros rouleurs, Madrid baisse la fiscalité pour tous, dans des paquets anticrise chiffrés à plus de 12 milliards d'euros. Environ 23 centimes de l'écart viennent de l'accise permanente, plus élevée en France. La décision espagnole sur la prorogation des rabais tombe le 21 décembre.\nÀ votre avis, quelle méthode protège le mieux les entreprises exposées au transport routier ?\n#Espagne #Fiscalité #Énergie"
+    },
+    "minutos": 21
+  },
+  "es": {
+    "editorial": {
+      "titulo": "Presupuesto aprobado en París, prorrogado en Madrid: dos métodos",
+      "parrafos": [
+        "París ha acabado por dotarse de un presupuesto para 2027, a costa de tres recursos al artículo 49.3 de la Constitución (procedimiento que da por aprobado un texto sin votarlo, salvo que prospere una moción de censura). Además, el Consejo Constitucional, órgano que controla la conformidad de las leyes con la Constitución, debe examinar todavía el texto. El Banco de Francia (el banco central francés) prevé un crecimiento del 0,5 % el año próximo y un déficit público del 5,4 % del PIB, por encima del objetivo gubernamental del 5 %. Las empresas con negocio en Francia saben ya qué pagarán en enero. Ignoran si el crecimiento acompañará.",
+        "España hace lo contrario: no hay presupuesto. Se prorrogan los créditos de 2023 y el Gobierno en funciones revalorizó las pensiones por real decreto-ley el 15 de diciembre. Las Cortes se constituyen el 23 de diciembre con 184 escaños para el PP y Vox, ocho más que la mayoría absoluta. La investidura de Alberto Núñez Feijóo se espera en enero. La economía, mientras tanto, sigue avanzando: el Banco de España mantiene un 2,2 % de crecimiento para 2027.",
+        "El mismo choque petrolero de marzo ha producido dos políticas opuestas. Al 14 de diciembre, un litro de gasóleo costaba 1,96 € en Francia y 1,66 € en España. París ayuda a quienes recorren muchos kilómetros; Madrid baja la fiscalidad para todos, con un paquete anticrisis completo que su Gobierno cifra en más de 12.000 millones de euros. Nuestro dossier compara los dos métodos y sus costes. El 17 de diciembre, además, el Banco Central Europeo (BCE) subió sus tipos 25 puntos básicos, hasta el 2,75 % en el tipo de depósito.",
+        "Nuestra lectura: los dos países esperan una decisión política antes de invertir. En París, el Consejo Constitucional puede aún retocar el texto fiscal. En Madrid, nadie conoce el presupuesto que presentará la nueva mayoría. Una empresa española con actividad en Francia hace bien en construir sus previsiones de 2027 sobre dos escenarios fiscales y no sobre uno solo."
+      ],
+      "puntos_clave": [
+        "Presupuesto francés de 2027 aprobado el 18 de diciembre; el Consejo Constitucional debe pronunciarse antes del 31 de diciembre.",
+        "España sin presupuesto: créditos de 2023 prorrogados, Cortes constituidas el 23 de diciembre e investidura en enero.",
+        "Gasóleo al 14 de diciembre: 1,96 € en Francia y 1,66 € en España; el Gobierno español decide sobre las bonificaciones el 21 de diciembre."
+      ]
+    },
+    "cifras": [
+      {
+        "valor": "1,96 €/L",
+        "texto": "Precio medio del gasóleo en Francia al 14 de diciembre, impuestos incluidos, según el boletín petrolero semanal de la Comisión Europea; la media de la Unión Europea es de 1,90 €.",
+        "fuente": "Comisión Europea, Weekly Oil Bulletin",
+        "pais": "fr",
+        "comparacion": "España: 1,66 €/L (mismo boletín, 14 de diciembre)."
+      },
+      {
+        "valor": "5.700 M€",
+        "texto": "Recaudación prevista en 2027 de la contribución excepcional sobre los beneficios de las grandes empresas, prorrogada en el presupuesto aprobado el 18 de diciembre (franceinfo habla de cerca de 6.000 M€).",
+        "fuente": "LégiFiscal; FranceTransactions",
+        "pais": "fr",
+        "comparacion": "España: 1.400 M€ previstos en 2027 por la prórroga del impuesto a la banca (real decreto-ley del 24 de noviembre); bases distintas, comparación parcial."
+      },
+      {
+        "valor": "0,5 %",
+        "texto": "Crecimiento del PIB francés previsto para 2027 por el Banco de Francia (proyecciones del 18 de diciembre), tras un 0,2 % en 2026; la previsión anterior era del 0,9 %.",
+        "fuente": "Banque de France",
+        "pais": "fr",
+        "comparacion": "España: 2,2 % en 2027 (Banco de España, 18 de diciembre)."
+      },
+      {
+        "valor": "52.172",
+        "texto": "Compraventas de vivienda inscritas en España en octubre, un 22,4 % menos que un año antes, la mayor caída desde septiembre de 2023, con descensos de dos dígitos en todas las comunidades autónomas.",
+        "fuente": "INE (publicación del 16 de diciembre)",
+        "pais": "es",
+        "comparacion": "Francia: no hay dato mensual comparable fiable publicado esta semana."
+      },
+      {
+        "valor": "5.340,9 €",
+        "texto": "Base máxima de cotización mensual a la Seguridad Social española en 2027, un 4,7 % más que los 5.101,2 € de 2026.",
+        "fuente": "BOE, Real Decreto-ley 46/2026",
+        "pais": "es",
+        "comparacion": "Francia: el PASS (plafond annuel de la Sécurité sociale, techo anual de la Seguridad Social francesa) será de 48.900 € el 1 de enero de 2027, es decir, 4.075 € al mes; los dos topes no funcionan igual, porque una parte de las cotizaciones francesas no tiene techo."
+      },
+      {
+        "valor": "4,0 %",
+        "texto": "Inflación española de noviembre (índice de precios de consumo, dato definitivo), frente al 4,9 % de octubre; la inflación subyacente, sin energía ni alimentos frescos, baja al 2,6 %.",
+        "fuente": "INE (publicación del 15 de diciembre)",
+        "pais": "es",
+        "comparacion": "Francia: 2,8 % en noviembre (Insee, instituto nacional de estadística francés)."
+      }
+    ],
+    "dossier": {
+      "titulo": "Carburantes: Francia focaliza las ayudas, España baja el impuesto a todos",
+      "intro": "Al 14 de diciembre, un litro de gasóleo costaba 30 céntimos menos en España que en Francia. Los dos países respondieron al mismo choque petrolero con herramientas opuestas: una ayuda focalizada en París, una bonificación fiscal general en Madrid. Las cifras disponibles permiten medir el coste de cada una, pero no zanjar el debate de forma definitiva.",
+      "cifras": [
+        {
+          "valor": "30 céntimos",
+          "texto": "diferencia en el precio del gasóleo entre Francia (1,962 €) y España (1,660 €), semana del 14 de diciembre"
+        },
+        {
+          "valor": "> 12.000 M€",
+          "texto": "coste de los tres paquetes anticrisis españoles, todos los dispositivos incluidos, según el Gobierno"
+        },
+        {
+          "valor": "100 €",
+          "texto": "indemnización francesa para los «grandes rodadores» (trabajadores que recorren muchos kilómetros) de octubre a diciembre, unos 40 céntimos por litro"
+        },
+        {
+          "valor": "1 de cada 8",
+          "texto": "proporción de hogares franceses (muestra del Insee) cuya factura de carburante pesó al menos un 1 % de su renta pese a la ayuda"
+        }
+      ],
+      "secciones": [
+        {
+          "titulo": "1. Un choque común, diferencias antiguas",
+          "parrafos": [
+            "La guerra en Oriente Próximo, desencadenada el 28 de febrero de 2026, y el bloqueo del estrecho de Ormuz dispararon los carburantes. Según el Insee (el instituto nacional de estadística francés), los precios en las gasolineras francesas superaron en un 24,4 % entre el 1 de marzo y el 30 de septiembre los del mismo periodo del año anterior. El gasóleo alcanzó un récord de 2,237 € el litro de media en la Unión Europea el 28 de septiembre. Desde entonces, el petróleo ha vuelto a situarse por debajo de 90 dólares el barril y los precios retroceden: en Francia, el gasóleo ha perdido 39 céntimos entre el 26 de octubre y el 14 de diciembre, frente a 24,5 céntimos en la Unión.",
+            "La diferencia entre los dos países no es nueva. Francia aplica en 2026 un impuesto especial por litro (la accise) de 0,61 € sobre el gasóleo, frente a una media de 0,39 € en la Unión. España gravaba, antes de cualquier bonificación, 0,38 € por litro de gasóleo en primavera, según Funcas. La fiscalidad permanente explica así por sí sola unos 23 céntimos de la diferencia actual de 30 céntimos, incluso antes de la bonificación de crisis."
+          ]
+        },
+        {
+          "titulo": "2. La respuesta francesa: apuntar a los grandes rodadores",
+          "parrafos": [
+            "París no ha tocado la fiscalidad de los carburantes. El Gobierno creó una indemnización a tanto alzado para los trabajadores que recorren largas distancias: 100 € por periodo, unos 0,20 € por litro en seis meses en su diseño original. Para octubre a diciembre la ayuda se prorrogó con un tope de ingresos más alto; el Ministerio de Economía la evalúa en 40 céntimos por litro para el consumo medio de tres meses.",
+            "El número de beneficiarios potenciales ha pasado de 3 a 5,5 millones de personas. Se suman ayudas a la pesca, la agricultura y la construcción, válidas hasta el 31 de diciembre. El coste presupuestario anunciado era modesto: 150 M€ en abril y 180 M€ en mayo, según el ministro de Cuentas Públicas. Ninguna de las fuentes consultadas precisa si la ayuda se prorrogará en 2027."
+          ]
+        },
+        {
+          "titulo": "3. La respuesta española: una bonificación para todos",
+          "parrafos": [
+            "Madrid eligió lo contrario. Desde marzo, el Gobierno ha adoptado tres paquetes de medidas cuyo coste cifra en más de 12.000 millones de euros, todos los dispositivos incluidos: carburantes, tarifa del gas, bono social eléctrico y ayudas al transporte. El núcleo es una bonificación de 20 céntimos por litro en el impuesto sobre hidrocarburos, abierta a todos los consumidores. El decreto del 29 de septiembre preveía una retirada gradual (20, 13 y luego 6 céntimos de octubre a diciembre), con vuelta automática a 20 céntimos si los precios subían más de un 15 % en un mes. El Gobierno sostiene, sin embargo, que los 20 céntimos siguen vigentes hasta el 31 de diciembre: las fuentes divergen sobre el nivel exacto en diciembre.",
+            "El paquete expira el 31 de diciembre. El Gobierno en funciones decide el 21 de diciembre si lo prorroga uno o tres meses. La prórroga deberá ser convalidada por las nuevas Cortes, donde el PP y Vox tienen mayoría, y el PP ha pedido que no se comprometa gasto nuevo. Las empresas que reciben estas ayudas siguen sujetas a la prohibición de despedir por causas ligadas a la guerra."
+          ]
+        },
+        {
+          "titulo": "4. Lo que miden las cifras",
+          "parrafos": [
+            "Del lado francés, el Insee estima que el sobrecoste medio de los carburantes entre marzo y septiembre fue de 89 € por hogar de su muestra, frente a 97 € sin la ayuda a los grandes rodadores: la ayuda solo restó 8 € de media. Para el cuarto de hogares que más consume, el sobrecoste alcanza 227 €, y cerca de uno de cada ocho hogares ha perdido al menos un 1 % de su renta. El consumo de carburante en volumen caería un 5,6 % en 2026. Los choques exteriores (tipos, hidrocarburos, tipo de cambio) costarían 0,2 puntos de crecimiento este año y 0,4 puntos en 2027.",
+            "Del lado español, las evaluaciones se refieren sobre todo al precedente de 2022, cuando la misma bonificación de 20 céntimos costó entre 3.100 y 4.250 millones de euros según el Banco de España y varios economistas. La AIReF (la autoridad fiscal independiente) había establecido que el tercio de hogares más ricos captó cerca del 40 % del dinero, frente al 20 % del tercio más modesto. Un estudio constató una subida del precio del diésel de más de 5 céntimos durante la medida: menos de 15 de los 20 céntimos llegaron al consumidor.",
+            "En 2026, el Banco de España ha elogiado la rapidez y la duración limitada del paquete, aunque considera que no estaba bien focalizado. Prevé un déficit público del 2,7 % del PIB en 2026 y del 2,3 % en 2027, sobre todo gracias a la retirada de estas medidas temporales. En precios, el gasóleo español pasó de 1,90 € el 2 de noviembre a 1,66 € el 14 de diciembre; el francés, de 2,37 € a 1,96 €."
+          ]
+        },
+        {
+          "titulo": "5. Qué hay que vigilar",
+          "parrafos": [
+            "Dos decisiones marcarán lo que viene. En España, la prórroga se decide el 21 de diciembre y después ante las Cortes. Una retirada brusca de la bonificación añadiría hasta 20 céntimos al litro el 1 de enero, a igualdad de otros factores; una prórroga pesaría sobre un déficit que el Banco de España ya cifra en el 2,7 %. En Francia, las ayudas vencen el 31 de diciembre. La bajada del barril por debajo de 90 dólares facilita la salida de los dispositivos, mientras que la subida de tipos del BCE encarece la financiación de los dos Estados."
+          ]
+        }
+      ],
+      "graficos": [
+        {
+          "despues_de_seccion": 2,
+          "aria": "Barras que comparan el precio del gasóleo en España, en la Unión Europea y en Francia al 14 de diciembre de 2026",
+          "pie": "Precio medio del gasóleo, impuestos incluidos, semana del 14 de diciembre de 2026 (€/L). Fuente: Comisión Europea, Weekly Oil Bulletin.",
+          "barras": [
+            {
+              "etiqueta": "España",
+              "valor": 1.66,
+              "texto": "1,66 €",
+              "pct": 85
+            },
+            {
+              "etiqueta": "Unión Europea",
+              "valor": 1.901,
+              "texto": "1,90 €",
+              "pct": 97
+            },
+            {
+              "etiqueta": "Francia",
+              "valor": 1.962,
+              "texto": "1,96 €",
+              "pct": 100
+            }
+          ]
+        },
+        {
+          "despues_de_seccion": 4,
+          "aria": "Barras del precio del gasóleo en Francia y en España el 2 de noviembre y el 14 de diciembre de 2026",
+          "pie": "Precio medio del gasóleo, 2 de noviembre y 14 de diciembre de 2026 (€/L). Fuente: Comisión Europea, Weekly Oil Bulletin.",
+          "barras": [
+            {
+              "etiqueta": "Francia, 2 nov.",
+              "valor": 2.37,
+              "texto": "2,37 €",
+              "pct": 100
+            },
+            {
+              "etiqueta": "España, 2 nov.",
+              "valor": 1.9,
+              "texto": "1,90 €",
+              "pct": 80
+            },
+            {
+              "etiqueta": "Francia, 14 dic.",
+              "valor": 1.962,
+              "texto": "1,96 €",
+              "pct": 83
+            },
+            {
+              "etiqueta": "España, 14 dic.",
+              "valor": 1.66,
+              "texto": "1,66 €",
+              "pct": 70
+            }
+          ]
+        }
+      ],
+      "debate": {
+        "despues_de_seccion": 4,
+        "texto": "A favor de una ayuda general: se despliega rápido, sin formularios, y protege también a las pequeñas empresas y a los hogares que quedan justo por encima de los umbrales, a los que la ayuda focalizada deja fuera (cerca de uno de cada ocho hogares franceses soporta todavía un sobrecoste de al menos el 1 % de su renta pese a la ayuda). A favor de una ayuda focalizada: una bonificación uniforme es cara, beneficia sobre todo a los grandes consumidores acomodados y borra la señal de precio; el precedente de 2022 muestra que no llega entera al surtidor. La evidencia no es concluyente para 2026: en las fuentes consultadas no se ha publicado ninguna evaluación cuantificada de la medida actual, y el Insee solo mide la factura francesa."
+      },
+      "lectura": "La bonificación española es gasto público con forma de precio. Los datos de 2022 la muestran cara y mal focalizada, y el Banco de España cuenta con su retirada para llevar el déficit al 2,3 % en 2027. La ayuda francesa, más estrecha, deja a uno de cada ocho hogares con dificultades, pero cuesta mucho menos. En lo presupuestario, nuestro juicio es que el método francés es más defendible; el español es más sencillo y más rápido. Los dos tienen fecha de caducidad. Para una empresa española con actividad en Francia, la fiscalidad permanente explica unos 23 céntimos de la diferencia de 30 céntimos en el gasóleo, de modo que una parte del sobrecoste persistirá aunque se retiren las ayudas de crisis. Conviene revisar los costes de transporte y las cláusulas de indexación de los contratos en Francia, y comprobar si las ayudas francesas, que vencen el 31 de diciembre, alcanzan a su actividad. Para la matriz en España, el 1 de enero pesa más que el diferencial actual: debería valorar dos escenarios, fin de las bonificaciones con un litro hasta 20 céntimos más caro, o prórroga por la nueva mayoría.",
+      "vigilaremos": "Seguiremos la decisión española del 21 de diciembre sobre las bonificaciones, la votación de las nuevas Cortes para convalidarlas y la decisión francesa, esperada antes de finales de diciembre, sobre cualquier ayuda a los carburantes en 2027.",
+      "fuentes": [
+        {
+          "nombre": "Precios de los carburantes en Europa, semana del 14 de diciembre de 2026 (Comisión Europea, vía prix-carburant.eu)",
+          "url": "https://prix-carburant.eu/article/prix-carburants-europe-variations-semaine-14-decembre-2026"
+        },
+        {
+          "nombre": "EU Weekly Oil Bulletin, 14 de diciembre de 2026",
+          "url": "https://www.fuel-prices.eu/weekly/"
+        },
+        {
+          "nombre": "Toute l'Europe, precios de los carburantes en la UE",
+          "url": "https://www.touteleurope.eu/economie-et-social/le-prix-des-carburants-en-europe/"
+        },
+        {
+          "nombre": "Insee, análisis sobre carburantes, Note de conjoncture de diciembre de 2026",
+          "url": "https://www.insee.fr/fr/statistiques/9204405?sommaire=9204521"
+        },
+        {
+          "nombre": "L'Automobiliste, sobrecoste medido por el Insee",
+          "url": "https://lautomobiliste.fr/17/12/2026/carburant-surcout-mesure-insee-menages-gros-consommateurs-2026/"
+        },
+        {
+          "nombre": "Ministerio de Economía francés, ayuda a los grandes rodadores",
+          "url": "https://www.economie.gouv.fr/actualites/carburant-laide-pour-les-travailleurs-grands-rouleurs"
+        },
+        {
+          "nombre": "La finance pour tous, ayuda al carburante prorrogada",
+          "url": "https://www.lafinancepourtous.com/2026/09/23/aide-carburant-le-dispositif-prolonge-et-etendu/"
+        },
+        {
+          "nombre": "Connaissance des Énergies / AFP, coste de las ayudas",
+          "url": "https://www.connaissancedesenergies.org/afp/carburants-les-aides-couteront-180-millions-deuros-en-mai-estime-le-gouvernement-260422"
+        },
+        {
+          "nombre": "Artículo 14, tercer paquete de medidas",
+          "url": "https://www.articulo14.es/economia/el-gobierno-rebaja-20-centimos-la-gasolina-y-el-diesel-en-octubre-y-prolonga-las-ayudas-hasta-final-de-ano-20260929.html"
+        },
+        {
+          "nombre": "The Objective, escudo social y Congreso",
+          "url": "https://theobjective.com/espana/politica/2026-12-16/gobierno-pp-vox-escudo-social/"
+        },
+        {
+          "nombre": "Que.es, prórroga del escudo social",
+          "url": "https://www.que.es/2026/12/18/prorroga-bono-social-electrico-invierno/"
+        },
+        {
+          "nombre": "Vozpópuli, Banco de España y ayudas generalizadas",
+          "url": "https://www.vozpopuli.com/economia/el-banco-de-espana-carga-tambien-contra-las-ayudas-generalizadas-del-gobierno-por-la-guerra-de-iran.html"
+        },
+        {
+          "nombre": "elDiario.es, estudio sobre el descuento de 20 céntimos",
+          "url": "https://www.eldiario.es/economia/estudio-senala-descuento-20-centimos-diesel-subio-precios-engordo-beneficios-petroleras_1_11966830.html"
+        },
+        {
+          "nombre": "Funcas, escalada del precio de los carburantes",
+          "url": "https://blog.funcas.es/escalada-en-el-precio-de-los-carburantes-impacto-en-hogares-y-en-recaudacion/"
+        },
+        {
+          "nombre": "Press Digital, Boletín Petrolero de la UE",
+          "url": "https://www.pressdigital.es/articulo/economia/2026-12-17/6136005-gasolina-encadena-undecima-semana-caidas-acumula-abaratamiento-25"
+        },
+        {
+          "nombre": "Banco de España, proyecciones del 18 de diciembre (Press Digital)",
+          "url": "https://www.pressdigital.es/articulo/economia/2026-12-18/6137765-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion"
+        }
+      ]
+    },
+    "francia": [
+      {
+        "rubrica": "Fiscalidad",
+        "titulo": "Presupuesto 2027: donaciones de dinero gravadas al 6 % y amortización del alquiler amueblado limitada a 10.000 €",
+        "contexto": "La ley de finanzas de 2027 (el presupuesto francés) se aprobó sin votación mediante el artículo 49.3, tras el fracaso, el 9 de diciembre, de la comisión mixta paritaria (CMP, reunión de siete diputados y siete senadores que busca un texto común). El Senado había votado en noviembre una reducción de 50.000 € y un tipo del 6 % sobre las donaciones de dinero, además de un límite de amortización de 7.000 € para el LMNP (loueur en meublé non professionnel, régimen del particular que alquila viviendas amuebladas). Nuestra edición del 5 de diciembre ya recogió el apartado de los amueblados.",
+        "resumen": "El texto que mantiene el Gobierno eleva esos límites. Una donación de dinero a un descendiente menor de 50 años queda exenta hasta 70.000 € en 2027 y tributa al 6 % hasta 150.000 €, sin condición de edad para el donante. En el alquiler amueblado clásico, la amortización deducible se limita a 10.000 € al año por hogar fiscal, con un máximo del 2,5 % del valor del inmueble; desaparece la excepción votada por el Senado para las viviendas ya alquiladas, pero las amortizaciones acumuladas antes de 2027 siguen siendo deducibles hasta finales de 2036. En España, el ISD (impuesto sobre sucesiones y donaciones, cedido a las comunidades autónomas) está bonificado al 99 % en Madrid, también en las donaciones; Cataluña limita más la ventaja en las donaciones.",
+        "lectura": "Para un patrimonio familiar hispanofrancés, la comparación cambia: un 6 % por encima de 70.000 € en Francia, frente a una cuota casi nula en las comunidades españolas que bonifican al 99 %. Antes de comparar tipos, conviene revisar las reglas de conexión (residencia, ubicación de los bienes). Quien alquile inmuebles amueblados en Francia debería recalcular su rentabilidad con el nuevo tope. Las medidas aún no están promulgadas.",
+        "fuentes": [
+          {
+            "nombre": "NosParlementaires, donaciones 2027",
+            "url": "https://nosparlementaires.fr/actualites/donation-2027-senat-dons-6-pourcent-enfants"
+          },
+          {
+            "nombre": "NosParlementaires, presupuesto 2027 y ahorradores",
+            "url": "https://nosparlementaires.fr/actualites/budget-2027-epargnants-ce-qui-change"
+          },
+          {
+            "nombre": "Immover, LMNP tras el 49.3",
+            "url": "https://immover.fr/journal/actualites/budget-2027-49-3-lmnp-jeanbrun-ptz-ce-qui-est-retenu/"
+          },
+          {
+            "nombre": "Guía Fiscal, sucesiones y donaciones por comunidades",
+            "url": "https://guiafiscal.es/patrimonio/modelo-651-sucesiones-donaciones/"
+          }
+        ]
+      },
+      {
+        "rubrica": "Empresas e inversión",
+        "titulo": "Recargo sobre los grandes grupos prorrogado y Vinci amenaza con ir a los tribunales",
+        "contexto": "La contribución excepcional sobre los beneficios de las grandes empresas existe desde 2025. El Senado la había prorrogado a principios de diciembre con 5.000 M€ en lugar de 7.100 M€ (edición del 5 de diciembre). Las concesionarias de autopistas están además sujetas a un impuesto sobre su cifra de negocios, que Vinci (grupo francés de concesiones y construcción) considera contrario a sus contratos de concesión.",
+        "resumen": "El presupuesto definitivo prorroga el recargo un año, con una recaudación prevista de 5.700 M€ según LégiFiscal (cerca de 6.000 M€ para franceinfo), unos 3.500 M€ menos gravosa para las empresas que en los años anteriores. También endurece el impuesto sobre las concesionarias de autopistas y sube el IVA de la televisión de pago, la llamada «tasa Canal+». El 14 de diciembre, el responsable de Vinci Autoroutes declaró que el grupo aplicaría las subidas de peajes decididas por el Estado, del 2,5 % de media en 2027, pero acudiría a los tribunales si el impuesto aumentara con fuerza. En España, nada comparable esta semana: la prórroga del impuesto a la banca (1.400 M€ previstos en 2027) data del 24 de noviembre.",
+        "lectura": "Un recargo calificado de excepcional y prorrogado año tras año pasa a ser un dato de previsión. Una empresa española con filiales o contratos en Francia debería tratarlo como un coste recurrente. Un inversor expuesto a concesiones de autopistas francesas debería valorar dos escenarios: compensación por el Estado, como reclama Vinci, o un litigio de varios años.",
+        "fuentes": [
+          {
+            "nombre": "Franceinfo, qué cambia para las empresas",
+            "url": "https://www.franceinfo.fr/economie/budget/ce-qui-change-pour-les-entreprises-dans-le-budget-2027_8335800.html"
+          },
+          {
+            "nombre": "France 24 / AFP, grandes medidas de los presupuestos 2027",
+            "url": "https://www.france24.com/fr/info-en-continu/20261218-budgets-2027-les-grandes-mesures-des-textes-adopt%C3%A9s"
+          },
+          {
+            "nombre": "FranceTransactions, presupuesto 2027 y empresas",
+            "url": "https://www.francetransactions.com/actus/actualites-fiscales/budget-2027-impots-cotisations-sociales-investissements-transmission.html"
+          },
+          {
+            "nombre": "Franceinfo, Vinci y la tarifa de las autopistas",
+            "url": "https://www.franceinfo.fr/economie/budget/l-entreprise-vinci-se-dit-pret-a-batailler-en-justice-contre-l-etat-sur-le-tarif-des-autoroutes_8328621.html"
+          }
+        ]
+      },
+      {
+        "rubrica": "Política y sociedad",
+        "titulo": "Presupuesto 2027 aprobado con tres 49.3: el Consejo Constitucional debe aún decidir",
+        "contexto": "Francia no tenía presupuesto votado el 1 de octubre. La Asamblea Nacional (cámara baja) rechazó la primera parte del texto el 4 de noviembre por 458 votos a 0, el Senado aprobó su versión el 9 de diciembre por 188 votos a 123, y la comisión mixta paritaria fracasó esa misma noche.",
+        "resumen": "El primer ministro Sébastien Lecornu comprometió la responsabilidad de su Gobierno en tres ocasiones entre el 11 y el 18 de diciembre. Las mociones de censura fueron rechazadas, la última serie el 18 de diciembre, muy lejos de los 288 votos exigidos. Los presupuestos del Estado y de la Seguridad Social quedan así aprobados, a reserva del Consejo Constitucional (órgano que verifica la conformidad de las leyes con la Constitución antes de su promulgación). Los diputados de Ensemble pour la République, el grupo macronista, anunciaron el 15 de diciembre un recurso, en particular contra la imposición retroactiva de las indemnizaciones por ruptura del contrato de trabajo superiores a 48.060 €, medida que el Gobierno estima en 800 M€ en 2027. La ley debe publicarse antes del 31 de diciembre. En Madrid ocurre lo contrario: la ley de presupuestos de 2023 se prorroga automáticamente.",
+        "lectura": "Las empresas disponen de un texto, pero su estabilidad está por verificar. La imposición retroactiva de las indemnizaciones es el punto jurídicamente más expuesto: una filial francesa de un grupo español que negocie salidas debería prever dos escenarios de coste fiscal para los trabajadores. En España, la falta de presupuesto crea otra incertidumbre, la de los impuestos futuros.",
+        "fuentes": [
+          {
+            "nombre": "LégiFiscal, presupuesto 2027 definitivamente adoptado",
+            "url": "https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html"
+          },
+          {
+            "nombre": "Le JDD, recurso ante el Consejo Constitucional",
+            "url": "https://www.lejdd.fr/economie/budget-2027-les-deputes-macronistes-saisiront-le-conseil-constitutionnel-191479"
+          },
+          {
+            "nombre": "NosParlementaires, impuesto retroactivo sobre las indemnizaciones",
+            "url": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites"
+          },
+          {
+            "nombre": "Public Sénat, fracaso de la CMP",
+            "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee"
+          }
+        ]
+      },
+      {
+        "rubrica": "Economía",
+        "titulo": "Crecimiento del 0,2 % en 2026 y del 0,5 % en 2027: el Banco de Francia rebaja sus previsiones",
+        "contexto": "El PIB francés retrocedió un 0,2 % en el tercer trimestre de 2026, tras estancarse en el segundo. La inflación alcanzó un máximo del 3,4 % en octubre antes de bajar al 2,8 % en noviembre. La guerra en Oriente Próximo pesa sobre los precios de la energía desde marzo.",
+        "resumen": "El Banco de Francia (18 de diciembre) rebaja su previsión de crecimiento al 0,2 % en 2026 y al 0,5 % en 2027, frente al 0,9 % de su previsión anterior. Ve la inflación subiendo al 2,9 % en 2027 y el déficit público en el 5,4 % del PIB, por encima del objetivo del 5 % del Gobierno. El Insee (16 de diciembre) prevé un rebote del 0,3 % en el cuarto trimestre, luego un 0,1 % por trimestre en el primer semestre de 2027, y un paro del 8,5 % en junio, frente al 8,2 % del tercer trimestre. Como referencia, el Banco de España mantiene un 2,6 % para 2026 y un 2,2 % para 2027, con un paro del 10,2 % y luego del 10,1 % y un déficit del 2,7 % y luego del 2,3 %.",
+        "lectura": "La brecha de crecimiento alcanza 1,7 puntos en 2027 a favor de España, pero con un paro dos puntos más alto y una inflación del 4,0 % en noviembre frente al 2,8 % de Francia. Para una empresa española que mira a Francia, el mercado francés crecerá bastante menos que el propio, aunque con menos inflación. Conviene calibrar los planes de ventas con una demanda débil y revisar las hipótesis de precios y costes, no solo las de volumen.",
+        "fuentes": [
+          {
+            "nombre": "Banque de France, proyecciones de diciembre de 2026",
+            "url": "https://www.banque-france.fr/fr/actualites/projections-macroeconomiques-decembre-2026"
+          },
+          {
+            "nombre": "Insee, Note de conjoncture de diciembre de 2026",
+            "url": "https://www.insee.fr/fr/statistiques/9204385?sommaire=9204521"
+          },
+          {
+            "nombre": "DAF Magazine, previsiones del Insee",
+            "url": "https://www.daf-mag.fr/reglementation-1243/conjoncture-l-insee-prevoit-une-croissance-de-0-2-en-2026-28745"
+          },
+          {
+            "nombre": "Boursorama, proyecciones del Banco de Francia",
+            "url": "https://www.boursorama.com/actualite-economique/actualites/avec-une-croissance-de-0-5-et-un-deficit-de-5-4-la-banque-de-france-revoit-ses-previsions-pour-l-annee-2027-02350ef282be09d8e760b727660670f7"
+          },
+          {
+            "nombre": "Press Digital, Banco de España",
+            "url": "https://www.pressdigital.es/articulo/economia/2026-12-18/6137765-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion"
+          }
+        ]
+      }
+    ],
+    "espana": [
+      {
+        "rubrica": "Fiscalidad",
+        "titulo": "Cotizaciones 2027 en España: la base máxima sube un 4,7 % y la cotización de solidaridad aumenta",
+        "contexto": "España no ha aprobado presupuesto para 2027: se prorroga automáticamente el de 2023. Las pensiones y las bases de cotización se fijan, por tanto, mediante real decreto-ley. El texto se inscribe en las recientes reformas de las pensiones, que crearon el MEI (mecanismo de equidad intergeneracional, cotización adicional para financiar las pensiones) y una cotización de solidaridad sobre los salarios que superan la base máxima.",
+        "resumen": "El Real Decreto-ley 46/2026, publicado en el BOE el 16 de diciembre, revaloriza las pensiones un 3,5 % en 2027 y la base máxima de cotización un 4,7 %, hasta 5.340,9 € al mes frente a 5.101,2 € en 2026. El tipo del MEI pasa del 0,9 % al 1 %. La cotización de solidaridad sobre la parte del salario que excede la base máxima sube al 1,38 %, 1,50 % y 1,75 % según los tramos. Los autónomos se mantienen en el baremo vigente desde 2025. En Francia, el PASS (plafond annuel de la Sécurité sociale, techo anual de la Seguridad Social francesa, que sirve de referencia a varias cotizaciones y prestaciones) será de 48.900 € el 1 de enero de 2027, es decir, 4.075 € al mes. El texto debe ser convalidado por el Congreso; la Diputación Permanente lo examinaría el 22 de diciembre.",
+        "lectura": "Para una empresa española con directivos de alta remuneración, la base máxima más alta eleva el coste de esos salarios, y la cotización de solidaridad, que solo juega por encima de la base, también sube. Conviene revisar los presupuestos de retribución de 2027 de esos perfiles. Si se destaca personal a Francia, el techo español, de 64.091 € al año, supera en un 31 % el PASS francés, pero las dos bases no son comparables.",
+        "fuentes": [
+          {
+            "nombre": "BOE, Real Decreto-ley 46/2026",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373"
+          },
+          {
+            "nombre": "Iberley, revalorización de pensiones y cotizaciones 2027",
+            "url": "https://www.iberley.es/noticias/publicado-real-decreto-revalorizacion-pensiones-2027-37385"
+          },
+          {
+            "nombre": "Noticias de Álava, pensiones 2027",
+            "url": "https://www.noticiasdealava.eus/economia/2026/12/16/subiran-pensiones-2027-tipo-prestacion-11861443.html"
+          },
+          {
+            "nombre": "FranceTransactions, PASS 2027",
+            "url": "https://www.francetransactions.com/actus/actualites-fiscales/budget-2027-impots-cotisations-sociales-investissements-transmission.html"
+          }
+        ]
+      },
+      {
+        "rubrica": "Inmobiliario",
+        "titulo": "Inmobiliario español: las compraventas de vivienda caen un 22,4 % en octubre y el BCE sube los tipos",
+        "contexto": "El mercado español de la vivienda batía récords: 46.469 hipotecas inscritas en septiembre, el mejor septiembre desde 2010 (nuestra edición del 28 de noviembre), con un tipo medio del 3,05 %. Las estadísticas de octubre marcan un giro.",
+        "resumen": "El INE registró 52.172 compraventas de vivienda en octubre, un 22,4 % menos que un año antes, la mayor caída desde septiembre de 2023, con descensos de dos dígitos en todas las comunidades autónomas. Las hipotecas sobre vivienda caen a 41.626 (−19,6 %), con un tipo medio del 3,03 %. En diez meses, las compraventas acumulan un −5,7 % y las hipotecas un +1,7 %. El 17 de diciembre, el BCE subió sus tres tipos de interés oficiales 25 puntos básicos (depósito al 2,75 %, aplicable desde el 23 de diciembre), lo que encarece los créditos a tipo variable. En Francia no se ha publicado esta semana ninguna serie mensual equivalente.",
+        "lectura": "Una caída de esta magnitud puede reflejar en parte el desfase entre la firma y la inscripción. Que compraventas e hipotecas caigan a la vez más de un 19 % aconseja, sin embargo, no extrapolar las subidas de precios recientes. Un inversor debería valorar un escenario en el que unos tipos más altos pesen sobre la demanda en 2027, sobre todo a través del crédito a tipo variable. Para comparar con Francia no hay, esta semana, un dato mensual equivalente.",
+        "fuentes": [
+          {
+            "nombre": "The Objective, compraventa de viviendas en octubre",
+            "url": "https://theobjective.com/economia/2026-12-16/compra-viviendas-hunde-octubre/"
+          },
+          {
+            "nombre": "Deia, compraventa de viviendas (INE)",
+            "url": "https://www.deia.eus/economia/2026/12/16/compraventa-viviendas-cae-22-4-11861731.html"
+          },
+          {
+            "nombre": "El Inmobiliario Mes a Mes, hipotecas en octubre (INE)",
+            "url": "https://elinmobiliariomesames.com/actualidad-inmobiliaria/la-firma-de-hipotecas-sobre-viviendas-cae-un-196-en-octubre-hasta-las-41-626-operaciones-segun-el-ine/"
+          },
+          {
+            "nombre": "BCE, decisiones de política monetaria del 17 de diciembre de 2026",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.es.html"
+          }
+        ]
+      },
+      {
+        "rubrica": "Empresas e inversión",
+        "titulo": "Eiffage compra Suris en Barcelona y Derichebourg se extiende por Asturias",
+        "contexto": "Las empresas francesas siguen viendo España como un mercado de crecimiento. Según el barómetro de la Cámara de Comercio Franco-Española de Madrid publicado en marzo, el 60,5 % de las empresas francesas implantadas en España preveía aumentar su inversión en 2026. Nuestra edición del 5 de diciembre ya señalaba varias compras de pymes españolas.",
+        "resumen": "El 14 de diciembre, Eiffage (grupo francés de construcción) anunció, a través de su filial Eiffage Énergie Systèmes, la adquisición del 100 % de Suris, empresa barcelonesa centenaria de instalaciones eléctricas, de climatización y mecánicas: 85,8 M€ de facturación en 2025 y más de 300 empleados. La operación apunta a Cataluña y a los centros de datos, y queda sujeta a la autorización de las autoridades europeas de competencia; no se ha comunicado el precio. El 11 de diciembre, Derichebourg España compró Daniel González Riestra, recicladora de metales ferrosos con sede en Gijón. En sentido contrario, el grupo valenciano Fermax, respaldado por el fondo Ardian, anunció el 27 de noviembre la compra de la francesa Noralsy.",
+        "lectura": "Las dos compras francesas recaen sobre empresas de servicios y reciclaje con fuerte arraigo local, poco expuestas al comercio exterior. Un empresario español que estudie vender a un grupo francés debería contrastar el precio con los márgenes de una pyme cuyos costes salariales suben, con una base máxima de cotización un 4,7 % más alta. La operación de Fermax recuerda que el flujo va en los dos sentidos.",
+        "fuentes": [
+          {
+            "nombre": "Ideal Investisseur, compra de Suris por Eiffage",
+            "url": "https://www.ideal-investisseur.fr/actions-b/eiffage-annonce-le-rachat-de-suris-858-m-de-chiffre-daffaires-pour-se-renforcer-en-catalogne/31657.html"
+          },
+          {
+            "nombre": "Eiffage, comunicado (WebDisclosure)",
+            "url": "https://www.webdisclosure.com/press-release/eiffage-epa-fgr-eiffage-renforce-sa-presence-en-espagne-avec-lacquisition-de-la-societe-suris-ofMvjVaNMy2"
+          },
+          {
+            "nombre": "Boursorama, Derichebourg España",
+            "url": "https://www.boursorama.com/bourse/actualites/derichebourg-espana-filiale-du-groupe-derichebourg-poursuit-son-developpement-en-espagne-avec-l-acquisition-de-la-societe-daniel-gonzalez-riestra-dans-les-asturies-fdfd110340992421037360db11707a1c"
+          },
+          {
+            "nombre": "Baker Tilly, M&A tecnológico en España (Fermax)",
+            "url": "https://techma.bakertilly.es/en/operaciones-de-ma-tecnologico-destacadas-en-espana-analisis-noviembre-2026/"
+          },
+          {
+            "nombre": "EFE / Investing, barómetro de la Cámara de Comercio Franco-Española",
+            "url": "https://es.investing.com/news/stock-market-news/mas-del-60--de-las-empresas-francesas-en-espana-preve-aumentar-su-inversion-durante-2026-3581781"
+          }
+        ]
+      },
+      {
+        "rubrica": "Política y sociedad",
+        "titulo": "España: las Cortes se constituyen el 23 de diciembre y la investidura de Feijóo se espera en enero",
+        "contexto": "Las elecciones generales del 29 de noviembre dieron al PP y a Vox, juntos, la mayoría absoluta, algo que el centroderecha no había alcanzado por sí solo desde 2011. El Gobierno de Pedro Sánchez despacha los asuntos ordinarios y el país funciona con un presupuesto prorrogado.",
+        "resumen": "El PP (132 escaños) y Vox (52) suman 184, frente a los 176 necesarios para la mayoría absoluta. Las dos cámaras se constituyen el 23 de diciembre; después el rey consultará a los grupos, la semana del 28 de diciembre según el PP, y el debate de investidura se espera en enero, sin fecha fijada. Entretanto, el Gobierno en funciones se reúne el 21 de diciembre para decidir la prórroga del escudo anticrisis (bonificación de 20 céntimos en los carburantes, bono social eléctrico), cuyo coste acumulado supera los 12.000 M€ según el propio Gobierno; el PP le ha pedido que no comprometa gasto nuevo. El PP prevé un presupuesto de 2027 en primavera y uno de 2028 en otoño. En Francia, la ley de finanzas está aprobada pero aún no promulgada.",
+        "lectura": "El calendario fiscal español de 2027 depende de un acuerdo de gobierno que no está escrito. Las empresas trabajarán con las reglas de 2026 al menos hasta la primavera. Un inversor debería valorar dos escenarios: mantenimiento o retirada de los decretos anticrisis, con efecto directo sobre los costes de energía y transporte. El contenido fiscal del acuerdo PP-Vox está por confirmar en el propio texto.",
+        "fuentes": [
+          {
+            "nombre": "Estrella Digital, PP y Vox a ocho días de las Cortes",
+            "url": "https://www.estrelladigital.es/espana/pp-vox-ocho-dias-pactar-programa-cortes-23-diciembre-tellado-garriga-ppe/20261215071500455157.html"
+          },
+          {
+            "nombre": "El Boletín, calendario de investidura de Feijóo",
+            "url": "https://www.elboletin.com/feijoo-situa-su-investidura-despues-de-reyes-y-acelera-el-pacto-de-gobierno-con-vox/"
+          },
+          {
+            "nombre": "El Folio, presupuestos de 2027 y 2028 del PP",
+            "url": "https://elfolio.es/pp-acelera-el-pacto-con-vox/"
+          },
+          {
+            "nombre": "Que.es, prórroga del escudo social",
+            "url": "https://www.que.es/2026/12/18/prorroga-bono-social-electrico-invierno/"
+          },
+          {
+            "nombre": "Estrella Digital, Consejo de Ministros del 15 de diciembre",
+            "url": "https://www.estrelladigital.es/espana/sanchez-consejo-ministros-funciones-pensiones-decretos-diputacion-permanente-22-diciembre/20261215063000455155.html"
+          }
+        ]
+      }
+    ],
+    "agenda": [
+      {
+        "cuando": "21 de diciembre de 2026",
+        "que": "España: último Consejo de Ministros del Gobierno en funciones; decisión sobre la prórroga del escudo anticrisis (bonificación de carburantes, bono social eléctrico)."
+      },
+      {
+        "cuando": "22 de diciembre de 2026",
+        "que": "España: reunión de la Diputación Permanente, que debe examinar varios decretos-leyes, entre ellos la revalorización de las pensiones."
+      },
+      {
+        "cuando": "23 de diciembre de 2026",
+        "que": "España: constitución de las Cortes y elección de las mesas de las dos cámaras; entrada en vigor de la subida de los tipos oficiales del BCE."
+      },
+      {
+        "cuando": "Antes del 31 de diciembre de 2026",
+        "que": "Francia: decisión del Consejo Constitucional y publicación en el Journal officiel (diario oficial francés) de la ley de finanzas de 2027."
+      },
+      {
+        "cuando": "Enero de 2027",
+        "que": "España: debate de investidura de Alberto Núñez Feijóo, sin fecha fijada por ahora."
+      }
+    ],
+    "glosario": [
+      {
+        "sigla": "49.3",
+        "definicion": "Artículo 49, apartado 3, de la Constitución francesa: el Gobierno compromete su responsabilidad y el texto se considera aprobado sin votación, salvo que prospere una moción de censura."
+      },
+      {
+        "sigla": "Accise",
+        "definicion": "Impuesto especial francés sobre los carburantes, fijado por litro. En 2026 es de 0,61 € por litro de gasóleo, frente a una media de 0,39 € en la Unión Europea."
+      },
+      {
+        "sigla": "CMP",
+        "definicion": "Commission mixte paritaire: reunión de siete diputados y siete senadores franceses encargada de buscar un texto común cuando las dos cámaras no coinciden sobre un proyecto de ley."
+      },
+      {
+        "sigla": "Consejo Constitucional",
+        "definicion": "Conseil constitutionnel: órgano francés que controla la conformidad de las leyes con la Constitución antes de su promulgación; puede validarlas, censurarlas en parte o exigir cambios."
+      },
+      {
+        "sigla": "Insee",
+        "definicion": "Institut national de la statistique et des études économiques: instituto estadístico francés, equivalente al INE español. Publica la inflación, el PIB, el paro y las notas de coyuntura."
+      },
+      {
+        "sigla": "LMNP",
+        "definicion": "Loueur en meublé non professionnel: régimen fiscal del particular que alquila viviendas amuebladas y puede amortizar el inmueble en régimen real; el presupuesto de 2027 limita esa amortización."
+      },
+      {
+        "sigla": "PASS",
+        "definicion": "Plafond annuel de la Sécurité sociale: techo anual de la Seguridad Social francesa (48.900 € en 2027), que sirve de referencia a varias cotizaciones y prestaciones."
+      },
+      {
+        "sigla": "Weekly Oil Bulletin",
+        "definicion": "Boletín petrolero semanal de la Comisión Europea: precios medios de los carburantes, impuestos incluidos, en cada Estado miembro."
+      }
+    ],
+    "linkedin": {
+      "newsletter": "Al 14 de diciembre, un litro de gasóleo costaba 1,96 € en Francia y 1,66 € en España: dos políticas opuestas ante el mismo choque petrolero.\n\nLea la edición completa, con los gráficos y el dossier íntegro: https://bulletin.rilamax.com\n\nEditorial. Francia aprobó su presupuesto de 2027 el 18 de diciembre, a costa de tres recursos al artículo 49.3, y el Consejo Constitucional debe pronunciarse todavía antes del 31 de diciembre. El Banco de Francia prevé un crecimiento del 0,5 % en 2027 y un déficit del 5,4 % del PIB. España no tiene presupuesto: se prorrogan los créditos de 2023, las Cortes se constituyen el 23 de diciembre con 184 escaños para el PP y Vox y la investidura de Feijóo se espera en enero. El Banco de España mantiene un crecimiento del 2,2 % para 2027. Los dos países esperan una decisión política antes de invertir.\n\nTres ideas para retener.\n1. Presupuesto francés de 2027 aprobado; decisión del Consejo Constitucional esperada antes del 31 de diciembre.\n2. España sin presupuesto, pero con una mayoría PP-Vox que se pone en marcha.\n3. Gasóleo: 1,96 € en Francia y 1,66 € en España; decisión española sobre las bonificaciones el 21 de diciembre.\n\nDossier: Francia focaliza, España baja el impuesto a todos. París creó una indemnización de 100 € para los grandes rodadores, ampliada a 5,5 millones de personas para octubre a diciembre. Madrid eligió una bonificación de 20 céntimos por litro abierta a todos, dentro de paquetes anticrisis que el Gobierno cifra en más de 12.000 millones de euros. El Insee estima que el sobrecoste medio de los hogares franceses fue de 89 € entre marzo y septiembre, y cerca de uno de cada ocho hogares perdió al menos un 1 % de su renta. En España, el precedente de 2022 muestra una bonificación cara y poco focalizada, pero la evidencia sigue incompleta para 2026. Unos 23 céntimos de la diferencia de precio proceden del impuesto especial permanente, más alto en Francia. Nuestra lectura: para una empresa española con actividad en Francia, la comparación de precios por sí sola engaña. Conviene revisar los costes de transporte y las cláusulas de indexación de sus contratos franceses, y presupuestar dos escenarios para el 1 de enero en España.\n\nLea la edición completa, con los gráficos y el dossier íntegro: https://bulletin.rilamax.com\n\n¿Qué protege mejor a las empresas que dependen del transporte por carretera: una ayuda focalizada o una bonificación general?",
+      "post": "El gasóleo costaba 30 céntimos menos en España que en Francia al 14 de diciembre: 1,66 € frente a 1,96 € el litro.\nEdición completa del Boletín Rilamax: https://bulletin.rilamax.com\nLos dos países respondieron al mismo choque petrolero con herramientas opuestas. París paga 100 € por trimestre a los grandes rodadores; Madrid bonifica el impuesto a todos, en paquetes anticrisis que cifra en más de 12.000 millones de euros. Unos 23 céntimos de la diferencia proceden del impuesto especial permanente, más alto en Francia. Para quien tiene negocio al otro lado de los Pirineos, la decisión española sobre la prórroga, el 21 de diciembre, pesa tanto como el precio de hoy.\n¿Qué método protege mejor a las empresas expuestas al transporte por carretera?\n#Francia #Fiscalidad #Energía"
+    },
+    "minutos": 21
+  }
+}

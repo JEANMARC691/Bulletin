@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le Bulletin Rilamax — N° 11</title>
+<meta name="description" content="Carburants : la France cible les aides, l&#39;Espagne baisse la taxe pour tous">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Le Bulletin Rilamax">
+<meta property="og:title" content="Le Bulletin Rilamax N° 11 · Carburants : la France cible les aides, l&#39;Espagne baisse la taxe pour tous">
+<meta property="og:description" content="Au 14 décembre, un litre de gazole coûtait 30 centimes de moins en Espagne qu&#39;en France. Les deux pays ont répondu au même choc pétrolier avec deux outils opposés : une aide ciblée à Paris, un rabais fiscal général à Madrid. Les chiffres disponibles permettent de mesurer le coût de chacun, pas de trancher définitivement.">
+<meta property="og:image" content="https://bulletin.rilamax.com/portada.png">
+<meta property="og:url" content="https://bulletin.rilamax.com/ediciones/2026-12-19/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --paper:#F5F7FA; --surface:#FFFFFF; --ink:#16233D; --muted:#5A6478; --rule:#D9DEE7;
+  --fr:#2F4FA8; --fr-soft:#E7ECF8; --es:#B5751A; --es-soft:#F8EEDD;
+  --note:#1F5C55; --note-soft:#E4F0EE;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#121A2B; --surface:#1A2438; --ink:#E8ECF3; --muted:#A3ADC0; --rule:#2E3A52;
+    --fr:#8FA8F0; --fr-soft:#22305A; --es:#E5AE5C; --es-soft:#3A2D18;
+    --note:#7FCBC0; --note-soft:#173532;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#121A2B; --surface:#1A2438; --ink:#E8ECF3; --muted:#A3ADC0; --rule:#2E3A52;
+  --fr:#8FA8F0; --fr-soft:#22305A; --es:#E5AE5C; --es-soft:#3A2D18;
+  --note:#7FCBC0; --note-soft:#173532;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--fr);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+.serif{font-family:"Literata",Georgia,serif}
+
+/* Masthead */
+.mast{padding:2.5rem 0 1.75rem}
+.bridge{display:flex;align-items:center;gap:.75rem;color:var(--muted);font-size:.9rem}
+.bridge .line{flex:1;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--fr) 0 50%,var(--es) 50% 100%)}
+h1{font-family:"Literata",Georgia,serif;font-weight:700;font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.05;letter-spacing:-.02em;margin:1rem 0 .5rem}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;color:var(--muted);font-size:.95rem}
+
+/* Sommaire */
+.toc{position:sticky;top:0;z-index:5;background:var(--paper);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.toc ul{list-style:none;margin:0;padding:.6rem 0;display:flex;gap:1.25rem;overflow-x:auto;white-space:nowrap;font-size:.92rem}
+.toc a{text-decoration:none;color:var(--muted)}
+.toc a:hover{color:var(--ink)}
+
+section{padding:2.75rem 0;border-bottom:1px solid var(--rule)}
+h2{font-family:"Literata",Georgia,serif;font-size:1.75rem;line-height:1.2;margin:0 0 1.25rem}
+.lede{color:var(--muted);margin:-.75rem 0 1.5rem;max-width:62ch}
+
+/* Edito */
+.edito{display:grid;grid-template-columns:1fr;gap:2rem}
+@media(min-width:780px){.edito{grid-template-columns:1.7fr 1fr}}
+.edito .body p{font-family:"Literata",Georgia,serif;font-size:1.1rem;line-height:1.75;margin:0 0 1rem;max-width:62ch}
+.edito .sign{font-size:.92rem;color:var(--muted)}
+.keys{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:1.4rem 1.5rem;align-self:start}
+.keys h3{margin:0 0 .8rem;font-size:1rem}
+.keys ol{margin:0;padding-left:1.2rem}
+.keys li{margin:0 0 .6rem}
+
+/* Chiffres */
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.fig{background:var(--surface);border:1px solid var(--rule);border-top:4px solid var(--c);border-radius:4px 4px 10px 10px;padding:1.1rem 1.25rem}
+.fig.fr{--c:var(--fr)} .fig.es{--c:var(--es)}
+.fig strong{display:block;font-family:"Literata",Georgia,serif;font-size:2.2rem;line-height:1.05;color:var(--c)}
+.fig span{display:block;margin-top:.5rem;font-size:.93rem}
+.fig small{display:block;margin-top:.4rem;color:var(--muted);font-size:.8rem}
+
+/* Dossier */
+.dossier .intro{font-family:"Literata",Georgia,serif;font-size:1.1rem;line-height:1.75;max-width:66ch;margin:0 0 1.75rem}
+.cols{display:grid;grid-template-columns:1fr;gap:1rem;margin-bottom:1.5rem}
+@media(min-width:780px){.cols{grid-template-columns:repeat(3,1fr)}}
+.col{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:1.2rem 1.3rem}
+.col h3{margin:0 0 .6rem;font-size:1.02rem}
+.col ul{margin:0;padding-left:1.1rem}
+.col li{margin:0 0 .55rem;font-size:.95rem}
+
+/* Items */
+.country-head{display:flex;align-items:center;gap:.75rem;margin:0 0 .5rem}
+.country-head .bar{width:28px;height:6px;border-radius:3px;background:var(--c)}
+.country-head.fr{--c:var(--fr)} .country-head.es{--c:var(--es)}
+.item{display:grid;grid-template-columns:1fr;gap:1rem 2.5rem;padding:1.75rem 0;border-top:1px solid var(--rule)}
+.item:first-of-type{border-top:0}
+@media(min-width:780px){.item{grid-template-columns:1.5fr 1fr}}
+.tag{display:inline-flex;align-items:center;gap:.5rem;font-size:.86rem;font-weight:600;padding:.2rem .65rem;border-radius:6px}
+.tag.fr{background:var(--fr-soft);color:var(--fr)}
+.tag.es{background:var(--es-soft);color:var(--es)}
+.item h3{font-family:"Literata",Georgia,serif;font-size:1.35rem;line-height:1.25;margin:.7rem 0 .55rem;max-width:32ch}
+.item .sum{margin:0 0 .8rem;max-width:62ch}
+.src{font-size:.86rem;color:var(--muted)}
+.src a{color:var(--muted);text-underline-offset:3px}
+.lecture{align-self:start;background:var(--note-soft);border-left:3px solid var(--note);border-radius:0 10px 10px 0;padding:1.1rem 1.25rem}
+.lecture h4{margin:0 0 .45rem;font-size:.93rem;font-weight:600;color:var(--note)}
+.lecture p{margin:0;font-family:"Literata",Georgia,serif;font-size:1rem;line-height:1.65}
+
+/* Agenda */
+.agenda{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.agenda li{display:grid;grid-template-columns:8.5rem 1fr;gap:1rem;background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:1rem 1.2rem}
+@media(max-width:560px){.agenda li{grid-template-columns:1fr;gap:.25rem}}
+.agenda .when{font-weight:600}
+.agenda .what{max-width:62ch}
+
+/* CTA + footer */
+.cta{display:grid;grid-template-columns:1fr;gap:1.25rem;align-items:center}
+@media(min-width:780px){.cta{grid-template-columns:1.6fr 1fr}}
+.cta p{font-family:"Literata",Georgia,serif;font-size:1.1rem;margin:0;max-width:56ch}
+.btn{display:inline-block;text-align:center;text-decoration:none;font-weight:600;background:var(--ink);color:var(--paper);padding:.85rem 1.3rem;border-radius:10px}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.86rem}
+footer p{max-width:72ch;margin:0 0 .6rem}
+
+
+.titlerow{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.langs{display:inline-flex;border:1px solid var(--rule);border-radius:999px;padding:3px;background:var(--surface);margin-bottom:.6rem}
+.langs button{font:inherit;font-size:.88rem;font-weight:600;border:0;background:transparent;color:var(--muted);padding:.35rem .85rem;border-radius:999px;cursor:pointer}
+.langs button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.langs button:focus-visible{outline:2px solid var(--fr);outline-offset:2px}
+.edition[hidden]{display:none}
+
+.dfigs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:12px;overflow:hidden;margin:0 0 2.25rem}
+.dfigs div{background:var(--surface);padding:1.1rem 1.25rem}
+.dfigs strong{display:block;font-family:"Literata",Georgia,serif;font-size:1.9rem;line-height:1.1;color:var(--es)}
+.dfigs span{display:block;margin-top:.35rem;font-size:.9rem;color:var(--muted)}
+.longform{max-width:none}
+.longform>h3,.longform>p,.longform>.debate{max-width:68ch}
+.longform>figure{max-width:860px}
+.longform h3{font-family:"Literata",Georgia,serif;font-size:1.3rem;line-height:1.3;margin:2.25rem 0 .75rem}
+.longform h3:first-child{margin-top:0}
+.longform p{font-family:"Literata",Georgia,serif;font-size:1.06rem;line-height:1.78;margin:0 0 1.1rem}
+.chart{margin:1.5rem 0;padding:1.1rem 1.25rem;background:var(--surface);border:1px solid var(--rule);border-radius:10px}
+.bar-row{display:grid;grid-template-columns:9.5rem 1fr 5.5rem;align-items:center;gap:.75rem;margin:.45rem 0;font-size:.92rem}
+.bar-row .bar{display:block;height:14px;border-radius:7px;background:#D9DEE7;background:var(--rule);overflow:hidden}
+.bar-row .fill{display:block;height:14px;width:0;border-radius:7px;background:#B5751A;background:var(--es)}
+.bar-row .fill.c-muted{background:#5A6478;background:var(--muted)}
+.bar-row .fill.c-fr{background:#2F4FA8;background:var(--fr)}
+.bar-row .val{font-weight:600;text-align:right}
+.chart figcaption{margin-top:.6rem;font-size:.8rem;color:var(--muted)}
+@media(max-width:560px){.bar-row{grid-template-columns:1fr auto}.bar-row .bar{grid-column:1/-1;order:3}}
+.debate{margin:1.5rem 0;padding:1rem 1.25rem;border:1px dashed var(--rule);border-radius:10px}
+.debate h4,.watch h4{margin:0 0 .4rem;font-size:.95rem}
+.debate p,.watch p{margin:0;font-size:.97rem;font-family:"Public Sans",system-ui,sans-serif;line-height:1.6}
+.dossier .lecture{margin-top:2rem;max-width:none}
+.dossier .lecture p{font-size:1.06rem}
+.watch{margin:1.25rem 0;padding:1rem 1.25rem;background:var(--es-soft);border-radius:10px}
+.dossier .src{margin-top:1rem;line-height:1.7}
+
+.archive ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.archive a{text-underline-offset:3px}
+.archive li span{color:var(--muted);font-size:.9rem;margin-left:.5rem}
+.bar-row .fill.w1{width:1%}.bar-row .fill.w2{width:2%}.bar-row .fill.w3{width:3%}.bar-row .fill.w4{width:4%}.bar-row .fill.w5{width:5%}.bar-row .fill.w6{width:6%}.bar-row .fill.w7{width:7%}.bar-row .fill.w8{width:8%}.bar-row .fill.w9{width:9%}.bar-row .fill.w10{width:10%}.bar-row .fill.w11{width:11%}.bar-row .fill.w12{width:12%}.bar-row .fill.w13{width:13%}.bar-row .fill.w14{width:14%}.bar-row .fill.w15{width:15%}.bar-row .fill.w16{width:16%}.bar-row .fill.w17{width:17%}.bar-row .fill.w18{width:18%}.bar-row .fill.w19{width:19%}.bar-row .fill.w20{width:20%}.bar-row .fill.w21{width:21%}.bar-row .fill.w22{width:22%}.bar-row .fill.w23{width:23%}.bar-row .fill.w24{width:24%}.bar-row .fill.w25{width:25%}.bar-row .fill.w26{width:26%}.bar-row .fill.w27{width:27%}.bar-row .fill.w28{width:28%}.bar-row .fill.w29{width:29%}.bar-row .fill.w30{width:30%}.bar-row .fill.w31{width:31%}.bar-row .fill.w32{width:32%}.bar-row .fill.w33{width:33%}.bar-row .fill.w34{width:34%}.bar-row .fill.w35{width:35%}.bar-row .fill.w36{width:36%}.bar-row .fill.w37{width:37%}.bar-row .fill.w38{width:38%}.bar-row .fill.w39{width:39%}.bar-row .fill.w40{width:40%}.bar-row .fill.w41{width:41%}.bar-row .fill.w42{width:42%}.bar-row .fill.w43{width:43%}.bar-row .fill.w44{width:44%}.bar-row .fill.w45{width:45%}.bar-row .fill.w46{width:46%}.bar-row .fill.w47{width:47%}.bar-row .fill.w48{width:48%}.bar-row .fill.w49{width:49%}.bar-row .fill.w50{width:50%}.bar-row .fill.w51{width:51%}.bar-row .fill.w52{width:52%}.bar-row .fill.w53{width:53%}.bar-row .fill.w54{width:54%}.bar-row .fill.w55{width:55%}.bar-row .fill.w56{width:56%}.bar-row .fill.w57{width:57%}.bar-row .fill.w58{width:58%}.bar-row .fill.w59{width:59%}.bar-row .fill.w60{width:60%}.bar-row .fill.w61{width:61%}.bar-row .fill.w62{width:62%}.bar-row .fill.w63{width:63%}.bar-row .fill.w64{width:64%}.bar-row .fill.w65{width:65%}.bar-row .fill.w66{width:66%}.bar-row .fill.w67{width:67%}.bar-row .fill.w68{width:68%}.bar-row .fill.w69{width:69%}.bar-row .fill.w70{width:70%}.bar-row .fill.w71{width:71%}.bar-row .fill.w72{width:72%}.bar-row .fill.w73{width:73%}.bar-row .fill.w74{width:74%}.bar-row .fill.w75{width:75%}.bar-row .fill.w76{width:76%}.bar-row .fill.w77{width:77%}.bar-row .fill.w78{width:78%}.bar-row .fill.w79{width:79%}.bar-row .fill.w80{width:80%}.bar-row .fill.w81{width:81%}.bar-row .fill.w82{width:82%}.bar-row .fill.w83{width:83%}.bar-row .fill.w84{width:84%}.bar-row .fill.w85{width:85%}.bar-row .fill.w86{width:86%}.bar-row .fill.w87{width:87%}.bar-row .fill.w88{width:88%}.bar-row .fill.w89{width:89%}.bar-row .fill.w90{width:90%}.bar-row .fill.w91{width:91%}.bar-row .fill.w92{width:92%}.bar-row .fill.w93{width:93%}.bar-row .fill.w94{width:94%}.bar-row .fill.w95{width:95%}.bar-row .fill.w96{width:96%}.bar-row .fill.w97{width:97%}.bar-row .fill.w98{width:98%}.bar-row .fill.w99{width:99%}.bar-row .fill.w100{width:100%}
+
+.glossary{margin:0;display:grid;grid-template-columns:1fr;gap:.6rem}
+@media(min-width:780px){.glossary{grid-template-columns:1fr 1fr}}
+.glossary div{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:.9rem 1.1rem}
+.glossary dt{font-weight:600;color:var(--fr);margin:0 0 .2rem}
+.glossary dd{margin:0;font-size:.95rem;line-height:1.55}
+
+.chart-t{margin:0 0 .7rem;font-weight:600;font-size:.95rem}
+.bar-row .fill{transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.chart.pre .bar-row .fill,.chart.pre .seg{width:0 !important}
+.mix-row{display:grid;grid-template-columns:6.5rem 1fr;align-items:center;gap:.75rem;margin:.55rem 0;font-size:.92rem}
+.mix-bar{display:flex;height:30px;border-radius:7px;overflow:hidden;background:var(--rule)}
+.seg{display:flex;align-items:center;justify-content:center;height:100%;width:0;color:#fff;font-style:normal;font-size:.75rem;font-weight:600;position:relative;transition:width 1.2s cubic-bezier(.2,.7,.2,1);cursor:default;outline:none}
+.seg i{font-style:normal;white-space:nowrap;overflow:hidden}
+.seg:hover,.seg:focus{filter:brightness(1.12)}
+.mix-legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;margin-top:.75rem;font-size:.82rem;color:var(--muted)}
+.mix-legend b{display:inline-block;width:.8rem;height:.8rem;border-radius:3px;margin-right:.35rem;vertical-align:-1px}
+.k-nuclear{background:#6C4AB6}.k-fosil{background:#5A6478}.k-eolica{background:#2F8F83}.k-solar{background:#D9A21B}.k-hidro{background:#2F4FA8}.k-biomasa{background:#7A9A3A}.k-otros{background:#A3ADC0}
+.mix .chart.pre .seg{width:0}
+.seg[class*=" w"]{flex:none}
+.seg.w1{width:1%}.seg.w2{width:2%}.seg.w3{width:3%}.seg.w4{width:4%}.seg.w5{width:5%}.seg.w6{width:6%}.seg.w7{width:7%}.seg.w8{width:8%}.seg.w9{width:9%}.seg.w10{width:10%}.seg.w11{width:11%}.seg.w12{width:12%}.seg.w13{width:13%}.seg.w14{width:14%}.seg.w15{width:15%}.seg.w16{width:16%}.seg.w17{width:17%}.seg.w18{width:18%}.seg.w19{width:19%}.seg.w20{width:20%}.seg.w21{width:21%}.seg.w22{width:22%}.seg.w23{width:23%}.seg.w24{width:24%}.seg.w25{width:25%}.seg.w26{width:26%}.seg.w27{width:27%}.seg.w28{width:28%}.seg.w29{width:29%}.seg.w30{width:30%}.seg.w31{width:31%}.seg.w32{width:32%}.seg.w33{width:33%}.seg.w34{width:34%}.seg.w35{width:35%}.seg.w36{width:36%}.seg.w37{width:37%}.seg.w38{width:38%}.seg.w39{width:39%}.seg.w40{width:40%}.seg.w41{width:41%}.seg.w42{width:42%}.seg.w43{width:43%}.seg.w44{width:44%}.seg.w45{width:45%}.seg.w46{width:46%}.seg.w47{width:47%}.seg.w48{width:48%}.seg.w49{width:49%}.seg.w50{width:50%}.seg.w51{width:51%}.seg.w52{width:52%}.seg.w53{width:53%}.seg.w54{width:54%}.seg.w55{width:55%}.seg.w56{width:56%}.seg.w57{width:57%}.seg.w58{width:58%}.seg.w59{width:59%}.seg.w60{width:60%}.seg.w61{width:61%}.seg.w62{width:62%}.seg.w63{width:63%}.seg.w64{width:64%}.seg.w65{width:65%}.seg.w66{width:66%}.seg.w67{width:67%}.seg.w68{width:68%}.seg.w69{width:69%}.seg.w70{width:70%}.seg.w71{width:71%}.seg.w72{width:72%}.seg.w73{width:73%}.seg.w74{width:74%}.seg.w75{width:75%}.seg.w76{width:76%}.seg.w77{width:77%}.seg.w78{width:78%}.seg.w79{width:79%}.seg.w80{width:80%}.seg.w81{width:81%}.seg.w82{width:82%}.seg.w83{width:83%}.seg.w84{width:84%}.seg.w85{width:85%}.seg.w86{width:86%}.seg.w87{width:87%}.seg.w88{width:88%}.seg.w89{width:89%}.seg.w90{width:90%}.seg.w91{width:91%}.seg.w92{width:92%}.seg.w93{width:93%}.seg.w94{width:94%}.seg.w95{width:95%}.seg.w96{width:96%}.seg.w97{width:97%}.seg.w98{width:98%}.seg.w99{width:99%}.seg.w100{width:100%}
+
+.seg{cursor:pointer}
+.seg.on{filter:brightness(1.18);box-shadow:inset 0 0 0 2px rgba(255,255,255,.85)}
+.mix-info{margin:.7rem 0 0;padding:.5rem .75rem;border-radius:8px;background:var(--paper);font-size:.88rem;color:var(--muted);min-height:1.2em}
+.mix-info.act{color:var(--ink);font-weight:600;background:var(--fr-soft)}
+.cite{font-family:"Public Sans",system-ui,sans-serif;font-size:.78rem;color:var(--muted);white-space:normal}
+.cite a{color:var(--muted);text-underline-offset:2px}
+.illus{margin:1.6rem 0;padding:1.1rem 1.25rem;background:var(--surface);border:1px solid var(--rule);border-radius:10px}
+.illus figcaption,.cmp figcaption{margin-top:.6rem;font-size:.8rem;color:var(--muted);font-family:"Public Sans",system-ui,sans-serif}
+.cmp{margin:1.75rem 0;padding:1.1rem 1.25rem;background:var(--surface);border:1px solid var(--rule);border-radius:10px;max-width:none}
+.cmp-wrap{overflow-x:auto}
+.cmp table{width:100%;border-collapse:collapse;font-size:.88rem;font-family:"Public Sans",system-ui,sans-serif;min-width:560px}
+.cmp th,.cmp td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--rule);vertical-align:top}
+.cmp thead th{font-weight:600;color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.03em}
+.cmp thead th:nth-child(2){color:var(--fr)}.cmp thead th:nth-child(3){color:var(--es)}
+.cmp tbody th{font-weight:600}
+.cmp td{white-space:nowrap}
+.cmp td.src-cell{white-space:normal}
+.cmp td.src-cell .cite{font-size:.75rem}
+.longform .cmp,.longform .illus{max-width:none}
+
+.mix-info{font-family:"Public Sans",system-ui,sans-serif !important;font-size:.88rem !important;line-height:1.5 !important}
+.cmp td.src-cell{min-width:9rem}
+
+.lecture p+p{margin-top:.8rem}
+
+.ctx{margin:.2rem 0 .9rem;padding:.75rem 1rem;background:var(--paper);border:1px solid var(--rule);border-radius:8px;max-width:62ch}
+.ctx-l{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}
+.ctx p{margin:0;font-size:.95rem;line-height:1.6}
+.fig .cmp-o{display:block;margin-top:.45rem;font-style:normal;font-size:.85rem;font-weight:600;padding-top:.4rem;border-top:1px dashed var(--rule)}
+.fig .cmp-o.fr{color:var(--fr)}.fig .cmp-o.es{color:var(--es)}
+
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="edition" data-lang="fr" lang="fr">
+<header class="mast">
+  <div class="wrap">
+    <div class="bridge"><span>France</span><span class="line" aria-hidden="true"></span><span>Espagne</span></div>
+    <div class="titlerow">
+      <h1>Le Bulletin Rilamax</h1>
+      <div class="langs" role="group" aria-label="Langue"><button type="button" data-set="fr" aria-pressed="true">FR</button><button type="button" data-set="es" aria-pressed="false">ES</button></div>
+    </div>
+    <div class="meta"><span>N° 11 · Semaine 51</span><span>Du 14 au 19 décembre 2026</span><span>Lecture : 21 minutes</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sommaire">
+  <div class="wrap"><ul>
+    <li><a href="#fr-edito">L&#39;édito</a></li>
+    <li><a href="#fr-cifras">Les chiffres</a></li>
+    <li><a href="#fr-dossier">Le dossier</a></li>
+    <li><a href="#fr-fr">France</a></li>
+    <li><a href="#fr-es">Espagne</a></li>
+    <li><a href="#fr-agenda">À surveiller</a></li>
+    <li><a href="#fr-glosario">Lexique</a></li>
+    <li><a href="/archivo/?lang=fr">Toutes les éditions</a></li>
+  </ul></div>
+</nav>
+
+<main class="wrap">
+  <section id="fr-edito">
+    <h2>Budget adopté à Paris, reconduit à Madrid : deux méthodes</h2>
+    <div class="edito">
+      <div class="body">
+        <p>Paris a fini par se doter d&#39;un budget pour 2027, au prix de trois recours à l&#39;article 49.3 de la Constitution (procédure qui fait adopter un texte sans vote, sauf motion de censure) et d&#39;un texte que le Conseil constitutionnel doit encore examiner. La Banque de France table sur 0,5 % de croissance l&#39;an prochain et sur un déficit public de 5,4 % du PIB, au-dessus de la cible gouvernementale de 5 %. Les entreprises savent ce qu&#39;elles paieront en janvier. Elles ignorent encore si la croissance suivra.</p><p>L&#39;Espagne fait l&#39;inverse : pas de budget du tout. Les crédits de 2023 sont reconduits et le gouvernement sortant a revalorisé les pensions par décret-loi le 15 décembre. Les Cortes (le Parlement espagnol) se constituent le 23 décembre avec 184 sièges pour le Parti populaire (PP, droite) et Vox (droite radicale), soit huit de plus que la majorité absolue. L&#39;investiture du chef du PP, Alberto Núñez Feijóo, est attendue en janvier. L&#39;économie, elle, continue d&#39;avancer : la Banque d&#39;Espagne maintient 2,2 % de croissance pour 2027.</p><p>Le même choc pétrolier de mars a produit deux politiques opposées. Au 14 décembre, un litre de gazole coûtait 1,96 € en France et 1,66 € en Espagne. Paris aide les gros rouleurs, Madrid baisse la fiscalité pour tous, avec un paquet anticrise complet que son gouvernement chiffre à plus de 12 milliards d&#39;euros. Notre dossier compare les deux méthodes et leurs coûts. Le 17 décembre, la Banque centrale européenne (BCE) a par ailleurs relevé ses taux de 25 points de base, à 2,75 % pour le taux de dépôt.</p><p>Notre lecture : les deux pays attendent une décision politique avant d&#39;investir. À Paris, le Conseil constitutionnel peut encore retoucher le texte fiscal. À Madrid, personne ne connaît le budget que présentera la nouvelle majorité. Une entreprise active des deux côtés des Pyrénées fait bien de bâtir ses prévisions 2027 sur deux scénarios fiscaux plutôt que sur un seul.</p>
+        <p class="sign">— Jean Marc, RILAMAX 2025</p>
+      </div>
+      <aside class="keys">
+        <h3>Les trois points à retenir</h3>
+        <ol><li>Budget français 2027 adopté le 18 décembre ; le Conseil constitutionnel doit se prononcer avant le 31 décembre.</li><li>Espagne sans budget : crédits de 2023 reconduits, Cortes constituées le 23 décembre, investiture en janvier.</li><li>Gazole au 14 décembre : 1,96 € en France, 1,66 € en Espagne ; décision espagnole sur les rabais le 21 décembre.</li></ol>
+      </aside>
+    </div>
+  </section>
+
+  <section id="fr-cifras">
+    <h2>Les chiffres de la semaine</h2>
+    <div class="figs">
+      <div class="fig fr"><strong>1,96 €/L</strong><span>Prix moyen du gazole en France au 14 décembre, toutes taxes comprises, selon le bulletin pétrolier hebdomadaire de la Commission européenne ; la moyenne de l&#39;Union européenne est de 1,90 €.</span><em class="cmp-o es">Espagne : 1,66 €/L (même bulletin, 14 décembre).</em><small>Commission européenne, Weekly Oil Bulletin</small></div><div class="fig fr"><strong>5,7 Md€</strong><span>Rendement attendu en 2027 de la contribution exceptionnelle sur les bénéfices des très grandes entreprises, reconduite dans le budget adopté le 18 décembre (franceinfo parle de près de 6 Md€).</span><em class="cmp-o es">Espagne : 1 400 M€ attendus en 2027 de la prorogation de l&#39;impôt sur les banques (décret-loi du 24 novembre) ; assiettes différentes, comparaison partielle.</em><small>LégiFiscal ; FranceTransactions</small></div><div class="fig fr"><strong>0,5 %</strong><span>Croissance du PIB français prévue pour 2027 par la Banque de France (projections du 18 décembre), après 0,2 % en 2026 ; la prévision précédente était de 0,9 %.</span><em class="cmp-o es">Espagne : 2,2 % en 2027 (Banque d&#39;Espagne, 18 décembre).</em><small>Banque de France</small></div><div class="fig es"><strong>52 172</strong><span>Ventes de logements inscrites en Espagne en octobre, soit 22,4 % de moins en un an, la plus forte baisse depuis septembre 2023, avec un recul à deux chiffres dans toutes les communautés autonomes.</span><em class="cmp-o fr">France : pas de donnée mensuelle comparable fiable publiée cette semaine.</em><small>INE (publication du 16 décembre)</small></div><div class="fig es"><strong>5 340,9 €</strong><span>Base maximale de cotisation mensuelle (plafond de salaire servant d&#39;assiette aux cotisations) à la Sécurité sociale espagnole en 2027, en hausse de 4,7 % sur les 5 101,2 € de 2026.</span><em class="cmp-o fr">France : le PASS (plafond annuel de la Sécurité sociale) sera de 48 900 € au 1er janvier 2027, soit 4 075 € par mois ; les deux plafonds ne jouent pas de la même façon, car une partie des cotisations françaises n&#39;est pas plafonnée.</em><small>BOE, décret-loi 46/2026</small></div><div class="fig es"><strong>4,0 %</strong><span>Inflation espagnole de novembre (indice des prix à la consommation, chiffre définitif), contre 4,9 % en octobre ; l&#39;inflation sous-jacente, hors énergie et produits frais, tombe à 2,6 %.</span><em class="cmp-o fr">France : 2,8 % en novembre (Insee, institut national de la statistique).</em><small>INE (publication du 15 décembre)</small></div>
+    </div>
+  </section>
+
+  
+  <section id="fr-dossier" class="dossier">
+    <h2>Le dossier : Carburants : la France cible les aides, l&#39;Espagne baisse la taxe pour tous</h2>
+    <p class="intro">Au 14 décembre, un litre de gazole coûtait 30 centimes de moins en Espagne qu&#39;en France. Les deux pays ont répondu au même choc pétrolier avec deux outils opposés : une aide ciblée à Paris, un rabais fiscal général à Madrid. Les chiffres disponibles permettent de mesurer le coût de chacun, pas de trancher définitivement.</p>
+    <div class="dfigs"><div><strong>30 centimes</strong><span>écart du prix du gazole entre la France (1,962 €) et l&#39;Espagne (1,660 €), semaine du 14 décembre</span></div><div><strong>&gt; 12 Md€</strong><span>coût des trois paquets anticrise espagnols, tous dispositifs confondus, selon le gouvernement</span></div><div><strong>100 €</strong><span>indemnité française « grands rouleurs » pour octobre à décembre, soit environ 40 centimes par litre</span></div><div><strong>1 sur 8</strong><span>part des ménages français (échantillon Insee) dont la facture de carburant a pesé au moins 1 % du revenu malgré l&#39;aide</span></div></div>
+    <div class="longform">
+      
+        
+        <h3>1. Un choc commun, des écarts anciens</h3>
+        <p>La guerre au Proche-Orient, déclenchée le 28 février 2026, et le blocage du détroit d&#39;Ormuz ont fait flamber les carburants. Selon l&#39;Insee (institut national de la statistique français), les prix dans les stations françaises ont dépassé de 24,4 % entre le 1er mars et le 30 septembre ceux de la même période un an plus tôt. Le gazole a atteint un record de 2,237 € le litre en moyenne dans l&#39;Union européenne le 28 septembre. Depuis, le pétrole est repassé sous 90 dollars le baril et les prix reculent : en France, le gazole a perdu 39 centimes entre le 26 octobre et le 14 décembre, contre 24,5 centimes dans l&#39;Union.</p><p>L&#39;écart entre les deux pays n&#39;a rien de nouveau. La France applique en 2026 une accise (taxe fixe par litre) de 0,61 € sur le gazole, contre une moyenne de 0,39 € dans l&#39;Union. L&#39;Espagne prélevait, avant tout rabais, 0,38 € par litre de gazole au printemps, selon Funcas (centre d&#39;analyse économique espagnol). La fiscalité permanente explique donc à elle seule environ 23 centimes de l&#39;écart actuel de 30 centimes, avant même le rabais de crise.</p>
+        
+        
+        
+      
+        
+        <h3>2. La réponse française : cibler les gros rouleurs</h3>
+        <p>Paris n&#39;a pas touché à la fiscalité des carburants. Le gouvernement a créé une indemnité forfaitaire pour les travailleurs qui parcourent de longues distances : 100 € par période, soit environ 0,20 € par litre sur six mois à l&#39;origine. Pour octobre à décembre, l&#39;aide a été reconduite avec un plafond de ressources relevé ; le ministère de l&#39;Économie l&#39;évalue à 40 centimes par litre pour la consommation moyenne de trois mois.</p><p>Le nombre de bénéficiaires potentiels est passé de 3 à 5,5 millions de personnes. S&#39;y ajoutent des aides pour la pêche, l&#39;agriculture et le bâtiment, valables jusqu&#39;au 31 décembre. Le coût budgétaire annoncé restait modeste : 150 M€ en avril et 180 M€ en mai, selon le ministre des Comptes publics. Aucune des sources consultées ne précise si l&#39;aide sera reconduite en 2027.</p>
+        
+<figure class="chart" aria-label="Barres comparant le prix du gazole en Espagne, dans l&#39;Union européenne et en France au 14 décembre 2026">
+  
+  <div class="bar-row"><span class="lbl">Espagne</span><span class="bar"><span class="fill w85 c-es"></span></span><span class="val">1,66 €</span></div><div class="bar-row"><span class="lbl">Union européenne</span><span class="bar"><span class="fill w97 c-es"></span></span><span class="val">1,90 €</span></div><div class="bar-row"><span class="lbl">France</span><span class="bar"><span class="fill w100 c-es"></span></span><span class="val">1,96 €</span></div>
+  <figcaption>Prix moyen du gazole, toutes taxes comprises, semaine du 14 décembre 2026 (€/L). Source : Commission européenne, Weekly Oil Bulletin.</figcaption>
+</figure>
+
+        
+        
+      
+        
+        <h3>3. La réponse espagnole : un rabais pour tous</h3>
+        <p>Madrid a choisi l&#39;inverse. Depuis mars, le gouvernement a adopté trois paquets de mesures dont il chiffre le coût à plus de 12 milliards d&#39;euros, tous dispositifs confondus : carburants, tarif du gaz, tarif social de l&#39;électricité, aides au transport. Le cœur du dispositif est un rabais de 20 centimes par litre sur l&#39;impôt sur les hydrocarbures, ouvert à tous les consommateurs. Le décret du 29 septembre prévoyait un retrait progressif (20, 13 puis 6 centimes d&#39;octobre à décembre), avec un retour automatique à 20 centimes si les prix montaient de plus de 15 % en un mois. Le gouvernement affirme toutefois que 20 centimes restent applicables jusqu&#39;au 31 décembre : les sources divergent sur le niveau exact en décembre.</p><p>Le paquet expire le 31 décembre. Le gouvernement sortant décide le 21 décembre s&#39;il le prolonge d&#39;un mois ou de trois. La prorogation devra être validée par les nouvelles Cortes, où le PP et Vox ont la majorité, et le PP a demandé de ne pas engager de dépenses nouvelles. Les entreprises qui reçoivent ces aides restent soumises à l&#39;interdiction de licencier pour des causes liées à la guerre.</p>
+        
+        
+        
+      
+        
+        <h3>4. Ce que mesurent les chiffres</h3>
+        <p>Côté français, l&#39;Insee estime que le surcoût moyen des carburants entre mars et septembre a été de 89 € par ménage de son échantillon, contre 97 € sans l&#39;aide aux gros rouleurs : l&#39;aide n&#39;a retranché que 8 € en moyenne. Pour le quart des ménages qui consomment le plus, le surcoût atteint 227 €, et près d&#39;un ménage sur huit a perdu au moins 1 % de son revenu. La consommation de carburant en volume reculerait de 5,6 % en 2026. Les chocs extérieurs (taux, hydrocarbures, change) coûteraient 0,2 point de croissance cette année et 0,4 point en 2027.</p><p>Côté espagnol, les évaluations portent surtout sur le précédent de 2022, où le même rabais de 20 centimes avait coûté entre 3,1 et 4,25 milliards d&#39;euros selon la Banque d&#39;Espagne et des économistes. L&#39;AIReF (autorité budgétaire indépendante espagnole) avait établi que le tiers des ménages les plus riches avait capté près de 40 % de l&#39;argent, contre 20 % pour le tiers le plus modeste. Une étude a relevé une hausse du prix du diesel de plus de 5 centimes pendant la mesure : moins de 15 des 20 centimes sont arrivés au consommateur.</p><p>En 2026, la Banque d&#39;Espagne a salué la rapidité et la durée limitée du paquet, tout en jugeant qu&#39;il n&#39;était pas bien ciblé. Elle attend un déficit public de 2,7 % du PIB en 2026, puis de 2,3 % en 2027, surtout grâce au retrait de ces mesures temporaires. Côté prix, le gazole espagnol est passé de 1,90 € le 2 novembre à 1,66 € le 14 décembre ; le gazole français, de 2,37 € à 1,96 €.</p>
+        
+<figure class="chart" aria-label="Barres du prix du gazole en France et en Espagne le 2 novembre et le 14 décembre 2026">
+  
+  <div class="bar-row"><span class="lbl">France, 2 nov.</span><span class="bar"><span class="fill w100 c-es"></span></span><span class="val">2,37 €</span></div><div class="bar-row"><span class="lbl">Espagne, 2 nov.</span><span class="bar"><span class="fill w80 c-es"></span></span><span class="val">1,90 €</span></div><div class="bar-row"><span class="lbl">France, 14 déc.</span><span class="bar"><span class="fill w83 c-es"></span></span><span class="val">1,96 €</span></div><div class="bar-row"><span class="lbl">Espagne, 14 déc.</span><span class="bar"><span class="fill w70 c-es"></span></span><span class="val">1,66 €</span></div>
+  <figcaption>Prix moyen du gazole, 2 novembre et 14 décembre 2026 (€/L). Source : Commission européenne, Weekly Oil Bulletin.</figcaption>
+</figure>
+
+        
+        
+        <div class="debate"><h4>Le débat</h4><p>Pour une aide générale : elle se déploie vite, sans formulaire, et protège aussi les petites entreprises et les ménages juste au-dessus des seuils, que l&#39;aide ciblée laisse de côté (près d&#39;un ménage français sur huit subit encore un surcoût d&#39;au moins 1 % de son revenu malgré l&#39;aide). Pour une aide ciblée : un rabais uniforme coûte cher, profite surtout aux gros consommateurs aisés et efface le signal-prix ; le précédent de 2022 montre qu&#39;il n&#39;arrive pas entièrement à la pompe. L&#39;évidence n&#39;est pas concluante pour 2026 : aucune évaluation chiffrée de la mesure actuelle n&#39;a été publiée dans les sources consultées, et l&#39;Insee ne mesure que la facture française.</p></div>
+        
+      
+        
+        <h3>5. Ce qu&#39;il faut surveiller</h3>
+        <p>Deux décisions fixeront la suite. En Espagne, la prorogation se joue le 21 décembre, puis devant les Cortes. Un retrait brutal du rabais ajouterait jusqu&#39;à 20 centimes au litre le 1er janvier, toutes choses égales par ailleurs ; une prolongation pèserait sur un déficit que la Banque d&#39;Espagne chiffre déjà à 2,7 %. En France, les aides arrivent à échéance le 31 décembre. La baisse du baril sous 90 dollars facilite la sortie des dispositifs, tandis que la hausse des taux de la BCE alourdit le coût de financement des deux États.</p>
+        
+        
+        
+      
+    </div>
+    <aside class="lecture"><h4>Lecture Rilamax</h4><p>Le rabais espagnol est une dépense publique qui prend la forme d&#39;un prix. Les données de 2022 le montrent coûteux et mal ciblé, et la Banque d&#39;Espagne compte sur son retrait pour ramener le déficit à 2,3 % en 2027. L&#39;aide française, plus étroite, laisse un ménage sur huit en difficulté mais coûte beaucoup moins cher. Sur le plan budgétaire, nous jugeons la méthode française plus défendable ; la méthode espagnole est plus simple et plus rapide. Les deux ont une date d&#39;expiration. Pour une entreprise française implantée en Espagne, le 1er janvier compte davantage que l&#39;écart actuel : il faudrait valoriser deux scénarios, fin des rabais avec un litre jusqu&#39;à 20 centimes plus cher, ou prolongation par la nouvelle majorité. Conviendrait aussi de revoir les clauses d&#39;indexation des contrats de transport et de livraison, et de vérifier si les aides reçues imposent des engagements sur l&#39;emploi. Enfin, l&#39;écart de prix avec la France tient pour l&#39;essentiel à la fiscalité permanente, comme le montre la différence d&#39;accise, et non au seul rabais de crise.</p></aside>
+    <div class="watch"><h4>Ce que nous surveillerons</h4><p>Nous suivrons la décision espagnole du 21 décembre sur les rabais, le vote des nouvelles Cortes sur leur validation, et la décision française, attendue d&#39;ici fin décembre, sur toute aide carburant en 2027.</p></div>
+    <p class="src">Sources : <a href="https://prix-carburant.eu/article/prix-carburants-europe-variations-semaine-14-decembre-2026" target="_blank" rel="noopener">Prix des carburants en Europe, semaine du 14 décembre 2026 (Commission européenne, via prix-carburant.eu)</a>, <a href="https://www.fuel-prices.eu/weekly/" target="_blank" rel="noopener">EU Weekly Oil Bulletin, 14 décembre 2026</a>, <a href="https://www.touteleurope.eu/economie-et-social/le-prix-des-carburants-en-europe/" target="_blank" rel="noopener">Toute l&#39;Europe, prix des carburants dans l&#39;UE</a>, <a href="https://www.insee.fr/fr/statistiques/9204405?sommaire=9204521" target="_blank" rel="noopener">Insee, éclairage carburants, Note de conjoncture de décembre 2026</a>, <a href="https://lautomobiliste.fr/17/12/2026/carburant-surcout-mesure-insee-menages-gros-consommateurs-2026/" target="_blank" rel="noopener">L&#39;Automobiliste, surcoût mesuré par l&#39;Insee</a>, <a href="https://www.economie.gouv.fr/actualites/carburant-laide-pour-les-travailleurs-grands-rouleurs" target="_blank" rel="noopener">Ministère de l&#39;Économie, aide grands rouleurs</a>, <a href="https://www.lafinancepourtous.com/2026/09/23/aide-carburant-le-dispositif-prolonge-et-etendu/" target="_blank" rel="noopener">La finance pour tous, aide carburant prolongée</a>, <a href="https://www.connaissancedesenergies.org/afp/carburants-les-aides-couteront-180-millions-deuros-en-mai-estime-le-gouvernement-260422" target="_blank" rel="noopener">Connaissance des Énergies / AFP, coût des aides</a>, <a href="https://www.articulo14.es/economia/el-gobierno-rebaja-20-centimos-la-gasolina-y-el-diesel-en-octubre-y-prolonga-las-ayudas-hasta-final-de-ano-20260929.html" target="_blank" rel="noopener">Artículo 14, tercer paquete de medidas</a>, <a href="https://theobjective.com/espana/politica/2026-12-16/gobierno-pp-vox-escudo-social/" target="_blank" rel="noopener">The Objective, escudo social y Congreso</a>, <a href="https://www.que.es/2026/12/18/prorroga-bono-social-electrico-invierno/" target="_blank" rel="noopener">Que.es, prórroga del escudo social</a>, <a href="https://www.vozpopuli.com/economia/el-banco-de-espana-carga-tambien-contra-las-ayudas-generalizadas-del-gobierno-por-la-guerra-de-iran.html" target="_blank" rel="noopener">Vozpópuli, Banco de España y ayudas generalizadas</a>, <a href="https://www.eldiario.es/economia/estudio-senala-descuento-20-centimos-diesel-subio-precios-engordo-beneficios-petroleras_1_11966830.html" target="_blank" rel="noopener">elDiario.es, estudio sobre el descuento de 20 céntimos</a>, <a href="https://blog.funcas.es/escalada-en-el-precio-de-los-carburantes-impacto-en-hogares-y-en-recaudacion/" target="_blank" rel="noopener">Funcas, escalada del precio de los carburantes</a>, <a href="https://www.pressdigital.es/articulo/economia/2026-12-17/6136005-gasolina-encadena-undecima-semana-caidas-acumula-abaratamiento-25" target="_blank" rel="noopener">Press Digital, Boletín Petrolero de la UE</a>, <a href="https://www.pressdigital.es/articulo/economia/2026-12-18/6137765-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion" target="_blank" rel="noopener">Banco de España, proyecciones del 18 de diciembre (Press Digital)</a></p>
+  </section>
+
+  <section id="fr-fr">
+    <div class="country-head fr"><span class="bar"></span><h2 style="margin:0">France</h2></div>
+    <article class="item">
+  <div>
+    <span class="tag fr">Fiscalité</span>
+    <h3>Budget 2027 : dons d&#39;argent taxés à 6 %, amortissement des meublés plafonné à 10 000 €</h3>
+    <div class="ctx"><span class="ctx-l">Contexte</span><p>La loi de finances 2027 a été adoptée sans vote par l&#39;article 49.3, après l&#39;échec le 9 décembre de la commission mixte paritaire (CMP, réunion de sept députés et sept sénateurs). Le Sénat avait voté en novembre un abattement de 50 000 € et un taux de 6 % sur les dons d&#39;argent, ainsi qu&#39;un plafond d&#39;amortissement de 7 000 € pour le LMNP (loueurs en meublé non professionnels, particuliers qui louent des logements meublés). Notre édition du 5 décembre avait rendu compte du volet meublé.</p></div>
+    <p class="sum">Le texte retenu par le gouvernement relève les plafonds. Un don d&#39;argent à un descendant de moins de 50 ans est exonéré jusqu&#39;à 70 000 € en 2027, puis taxé à 6 % jusqu&#39;à 150 000 €, sans condition d&#39;âge du donateur. Pour la location meublée classique, l&#39;amortissement déductible est plafonné à 10 000 € par an et par foyer, dans la limite de 2,5 % de la valeur du bien ; l&#39;exception votée par le Sénat pour les logements déjà loués disparaît, mais les amortissements accumulés avant 2027 restent déductibles jusqu&#39;à fin 2036. En Espagne, l&#39;ISD (impuesto sobre sucesiones y donaciones, impôt sur les successions et donations cédé aux régions) est bonifié à 99 % à Madrid, y compris pour les donations ; la Catalogne limite davantage l&#39;avantage pour les donations.</p>
+    <p class="src">Sources : <a href="https://nosparlementaires.fr/actualites/donation-2027-senat-dons-6-pourcent-enfants" target="_blank" rel="noopener">NosParlementaires, donation 2027</a>, <a href="https://nosparlementaires.fr/actualites/budget-2027-epargnants-ce-qui-change" target="_blank" rel="noopener">NosParlementaires, budget 2027 et épargnants</a>, <a href="https://immover.fr/journal/actualites/budget-2027-49-3-lmnp-jeanbrun-ptz-ce-qui-est-retenu/" target="_blank" rel="noopener">Immover, LMNP après le 49.3</a>, <a href="https://guiafiscal.es/patrimonio/modelo-651-sucesiones-donaciones/" target="_blank" rel="noopener">Guía Fiscal, sucesiones y donaciones por comunidades</a></p>
+  </div>
+  <aside class="lecture"><h4>Lecture Rilamax</h4><p>Pour un patrimoine familial franco-espagnol, la comparaison change : 6 % au-delà de 70 000 € en France, contre une cotisation quasi nulle dans les régions espagnoles qui bonifient à 99 %. Un contribuable devrait d&#39;abord vérifier les règles de rattachement (résidence, situation des biens) avant de comparer les taux. Les mesures ne sont pas encore promulguées.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag fr">Entreprises et investissement</span>
+    <h3>Surtaxe sur les grands groupes reconduite, Vinci menace d&#39;aller en justice</h3>
+    <div class="ctx"><span class="ctx-l">Contexte</span><p>La contribution exceptionnelle sur les bénéfices des très grandes entreprises existe depuis 2025. Le Sénat l&#39;avait prolongée début décembre à 5 Md€ au lieu de 7,1 Md€ (édition du 5 décembre). Les sociétés d&#39;autoroutes sont par ailleurs soumises à une taxe sur leur chiffre d&#39;affaires, que Vinci juge contraire à ses contrats de concession.</p></div>
+    <p class="sum">Le budget définitif prolonge la surtaxe d&#39;un an, avec un rendement attendu de 5,7 Md€ selon LégiFiscal (près de 6 Md€ pour franceinfo), moins lourde que les années précédentes d&#39;environ 3,5 Md€ pour les entreprises. Il alourdit aussi la taxe sur les sociétés d&#39;autoroutes et relève la TVA sur la télévision payante, dite « taxe Canal+ ». Le 14 décembre, le patron de Vinci Autoroutes a déclaré que le groupe appliquerait les hausses de péages décidées par l&#39;État, de 2,5 % en moyenne en 2027, mais irait en justice si la taxe augmentait fortement. En Espagne, rien de comparable cette semaine : la prorogation de l&#39;impôt sur les banques (1 400 M€ attendus en 2027) date du 24 novembre.</p>
+    <p class="src">Sources : <a href="https://www.franceinfo.fr/economie/budget/ce-qui-change-pour-les-entreprises-dans-le-budget-2027_8335800.html" target="_blank" rel="noopener">Franceinfo, ce qui change pour les entreprises</a>, <a href="https://www.france24.com/fr/info-en-continu/20261218-budgets-2027-les-grandes-mesures-des-textes-adopt%C3%A9s" target="_blank" rel="noopener">France 24 / AFP, grandes mesures des budgets 2027</a>, <a href="https://www.francetransactions.com/actus/actualites-fiscales/budget-2027-impots-cotisations-sociales-investissements-transmission.html" target="_blank" rel="noopener">FranceTransactions, budget 2027 et entreprises</a>, <a href="https://www.franceinfo.fr/economie/budget/l-entreprise-vinci-se-dit-pret-a-batailler-en-justice-contre-l-etat-sur-le-tarif-des-autoroutes_8328621.html" target="_blank" rel="noopener">Franceinfo, Vinci et le tarif des autoroutes</a></p>
+  </div>
+  <aside class="lecture"><h4>Lecture Rilamax</h4><p>Une surtaxe qualifiée d&#39;exceptionnelle et reconduite d&#39;année en année devient une donnée de prévision. Un investisseur exposé aux concessions autoroutières devrait valoriser deux scénarios : compensation par l&#39;État, comme le réclame Vinci, ou contentieux de plusieurs années. En Espagne comme en France, la fiscalité s&#39;alourdit d&#39;abord là où l&#39;assiette est visible.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag fr">Politique et société</span>
+    <h3>Budget 2027 adopté par trois 49.3 : le Conseil constitutionnel doit encore trancher</h3>
+    <div class="ctx"><span class="ctx-l">Contexte</span><p>La France n&#39;avait pas de budget voté au 1er octobre. L&#39;Assemblée avait rejeté la première partie du texte le 4 novembre par 458 voix contre 0, le Sénat avait adopté sa version le 9 décembre par 188 voix contre 123, et la commission mixte paritaire a échoué le soir même.</p></div>
+    <p class="sum">Le Premier ministre Sébastien Lecornu a engagé la responsabilité de son gouvernement à trois reprises entre le 11 et le 18 décembre. Les motions de censure ont été rejetées, la dernière série le 18 décembre, loin des 288 voix requises. Les budgets de l&#39;État et de la Sécurité sociale sont donc adoptés, sous réserve du Conseil constitutionnel. Les députés d&#39;Ensemble pour la République ont annoncé le 15 décembre une saisine, notamment contre l&#39;imposition rétroactive des indemnités de rupture au-delà de 48 060 €, mesure estimée à 800 M€ en 2027 par le gouvernement. La loi doit être publiée avant le 31 décembre. À Madrid, c&#39;est l&#39;inverse : la loi de budget de 2023 est reconduite automatiquement.</p>
+    <p class="src">Sources : <a href="https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html" target="_blank" rel="noopener">LégiFiscal, budget 2027 définitivement adopté</a>, <a href="https://www.lejdd.fr/economie/budget-2027-les-deputes-macronistes-saisiront-le-conseil-constitutionnel-191479" target="_blank" rel="noopener">Le JDD, saisine du Conseil constitutionnel</a>, <a href="https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites" target="_blank" rel="noopener">NosParlementaires, impôt rétroactif sur les indemnités</a>, <a href="https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee" target="_blank" rel="noopener">Public Sénat, échec de la CMP</a></p>
+  </div>
+  <aside class="lecture"><h4>Lecture Rilamax</h4><p>Les entreprises disposent d&#39;un texte, mais sa stabilité reste à vérifier. L&#39;imposition rétroactive des indemnités de rupture est le point juridiquement le plus exposé : un employeur qui négocie des départs devrait prévoir deux scénarios de coût fiscal pour les salariés. En Espagne, l&#39;absence de budget crée une autre incertitude, sur les impôts à venir.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag fr">Économie</span>
+    <h3>Croissance de 0,2 % en 2026, 0,5 % en 2027 : la Banque de France assombrit ses prévisions</h3>
+    <div class="ctx"><span class="ctx-l">Contexte</span><p>Le PIB français a reculé de 0,2 % au troisième trimestre 2026, après une stabilité au deuxième. L&#39;inflation a culminé à 3,4 % en octobre avant de redescendre à 2,8 % en novembre. La guerre au Proche-Orient pèse sur les prix de l&#39;énergie depuis mars.</p></div>
+    <p class="sum">La Banque de France (18 décembre) ramène sa prévision de croissance à 0,2 % en 2026 et à 0,5 % en 2027, contre 0,9 % dans sa prévision précédente. Elle voit l&#39;inflation remonter à 2,9 % en 2027 et le déficit public à 5,4 % du PIB, au-dessus de la cible de 5 % du gouvernement. L&#39;Insee (16 décembre) prévoit un rebond de 0,3 % au quatrième trimestre, puis 0,1 % par trimestre au premier semestre 2027, et un chômage de 8,5 % en juin, contre 8,2 % au troisième trimestre. À titre de comparaison, la Banque d&#39;Espagne maintient 2,6 % pour 2026 et 2,2 % pour 2027, avec un chômage de 10,2 % puis 10,1 % et un déficit de 2,7 % puis 2,3 %.</p>
+    <p class="src">Sources : <a href="https://www.banque-france.fr/fr/actualites/projections-macroeconomiques-decembre-2026" target="_blank" rel="noopener">Banque de France, projections de décembre 2026</a>, <a href="https://www.insee.fr/fr/statistiques/9204385?sommaire=9204521" target="_blank" rel="noopener">Insee, Note de conjoncture de décembre 2026</a>, <a href="https://www.daf-mag.fr/reglementation-1243/conjoncture-l-insee-prevoit-une-croissance-de-0-2-en-2026-28745" target="_blank" rel="noopener">DAF Magazine, prévisions de l&#39;Insee</a>, <a href="https://www.boursorama.com/actualite-economique/actualites/avec-une-croissance-de-0-5-et-un-deficit-de-5-4-la-banque-de-france-revoit-ses-previsions-pour-l-annee-2027-02350ef282be09d8e760b727660670f7" target="_blank" rel="noopener">Boursorama, projections de la Banque de France</a>, <a href="https://www.pressdigital.es/articulo/economia/2026-12-18/6137765-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion" target="_blank" rel="noopener">Press Digital, Banque d&#39;Espagne</a></p>
+  </div>
+  <aside class="lecture"><h4>Lecture Rilamax</h4><p>L&#39;écart de croissance atteint 1,7 point en 2027 en faveur de l&#39;Espagne, mais avec un chômage plus élevé de deux points et une inflation de 4,0 % en novembre contre 2,8 % en France. Pour un groupe français, le marché espagnol offre davantage de demande ; il faut toutefois revoir ses hypothèses de prix et de coûts, pas seulement de volumes.</p></aside>
+</article>
+  </section>
+
+  <section id="fr-es">
+    <div class="country-head es"><span class="bar"></span><h2 style="margin:0">Espagne</h2></div>
+    <article class="item">
+  <div>
+    <span class="tag es">Fiscalité</span>
+    <h3>Cotisations 2027 en Espagne : plafond relevé de 4,7 % et cotisation de solidarité en hausse</h3>
+    <div class="ctx"><span class="ctx-l">Contexte</span><p>L&#39;Espagne n&#39;a pas adopté de budget pour 2027 : la loi de 2023 est reconduite automatiquement. Les pensions et les bases de cotisation sont donc fixées par décret-loi. Ce texte s&#39;inscrit dans les réformes des retraites récentes, qui ont créé le MEI (mécanisme d&#39;équité intergénérationnelle, surcotisation de financement des retraites) et une cotisation de solidarité sur les salaires supérieurs au plafond.</p></div>
+    <p class="sum">Le décret-loi 46/2026, publié au BOE (Journal officiel espagnol) le 16 décembre, relève les pensions de 3,5 % en 2027 et la base maximale de cotisation de 4,7 %, à 5 340,9 € par mois contre 5 101,2 € en 2026. Le taux du MEI passe de 0,9 % à 1 %. La cotisation de solidarité sur la part des salaires qui dépasse le plafond monte à 1,38 %, 1,50 % et 1,75 % selon les tranches. Les indépendants restent sur le barème applicable depuis 2025. En France, le plafond annuel de la Sécurité sociale sera de 48 900 € au 1er janvier 2027, soit 4 075 € par mois. Le texte doit être validé par le Parlement ; la Diputación Permanente (commission permanente du Congrès) l&#39;examinerait le 22 décembre.</p>
+    <p class="src">Sources : <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373" target="_blank" rel="noopener">BOE, Real Decreto-ley 46/2026</a>, <a href="https://www.iberley.es/noticias/publicado-real-decreto-revalorizacion-pensiones-2027-37385" target="_blank" rel="noopener">Iberley, revalorización de pensiones y cotizaciones 2027</a>, <a href="https://www.noticiasdealava.eus/economia/2026/12/16/subiran-pensiones-2027-tipo-prestacion-11861443.html" target="_blank" rel="noopener">Noticias de Álava, pensiones 2027</a>, <a href="https://www.francetransactions.com/actus/actualites-fiscales/budget-2027-impots-cotisations-sociales-investissements-transmission.html" target="_blank" rel="noopener">FranceTransactions, PASS 2027</a></p>
+  </div>
+  <aside class="lecture"><h4>Lecture Rilamax</h4><p>Pour un employeur français qui embauche ou détache des cadres en Espagne, le plafond relevé augmente le coût des rémunérations les plus élevées, et la cotisation de solidarité, qui ne joue qu&#39;au-delà du plafond, monte aussi. Il faut revoir les budgets de rémunération 2027 de ces profils. Le plafond espagnol, soit 64 091 € par an, dépasse de 31 % le PASS français, mais les deux assiettes ne sont pas comparables.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag es">Immobilier</span>
+    <h3>Immobilier espagnol : les ventes de logements chutent de 22,4 % en octobre, la BCE relève ses taux</h3>
+    <div class="ctx"><span class="ctx-l">Contexte</span><p>Le marché espagnol du logement battait des records : 46 469 hypothèques inscrites en septembre, le meilleur mois de septembre depuis 2010 (notre édition du 28 novembre), avec un taux moyen de 3,05 %. Les statistiques d&#39;octobre marquent un retournement.</p></div>
+    <p class="sum">L&#39;INE (institut national de la statistique espagnol) a enregistré 52 172 ventes de logements en octobre, soit 22,4 % de moins qu&#39;un an plus tôt, la plus forte baisse depuis septembre 2023, avec un recul à deux chiffres dans toutes les communautés autonomes. Les hypothèques sur logement tombent à 41 626 (−19,6 %), avec un taux moyen de 3,03 %. Sur dix mois, les ventes cumulent −5,7 % et les hypothèques +1,7 %. Le 17 décembre, la BCE a relevé ses trois taux directeurs de 25 points de base (dépôt à 2,75 %, applicable le 23 décembre), ce qui renchérit les crédits à taux variable. En France, aucune série mensuelle équivalente n&#39;a été publiée cette semaine.</p>
+    <p class="src">Sources : <a href="https://theobjective.com/economia/2026-12-16/compra-viviendas-hunde-octubre/" target="_blank" rel="noopener">The Objective, compraventa de viviendas en octubre</a>, <a href="https://www.deia.eus/economia/2026/12/16/compraventa-viviendas-cae-22-4-11861731.html" target="_blank" rel="noopener">Deia, compraventa de viviendas (INE)</a>, <a href="https://elinmobiliariomesames.com/actualidad-inmobiliaria/la-firma-de-hipotecas-sobre-viviendas-cae-un-196-en-octubre-hasta-las-41-626-operaciones-segun-el-ine/" target="_blank" rel="noopener">El Inmobiliario Mes a Mes, hipotecas en octubre (INE)</a>, <a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.es.html" target="_blank" rel="noopener">BCE, décisions de politique monétaire du 17 décembre 2026</a></p>
+  </div>
+  <aside class="lecture"><h4>Lecture Rilamax</h4><p>Un recul de cette ampleur peut en partie refléter le décalage entre signature et inscription. Deux mois consécutifs de baisse à deux chiffres invitent toutefois à ne pas extrapoler les hausses de prix récentes. Un investisseur devrait valoriser un scénario où des taux plus élevés pèsent sur la demande en 2027, surtout via le crédit à taux variable.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag es">Entreprises et investissement</span>
+    <h3>Eiffage rachète Suris à Barcelone, Derichebourg s&#39;étend dans les Asturies</h3>
+    <div class="ctx"><span class="ctx-l">Contexte</span><p>Les entreprises françaises continuent de voir l&#39;Espagne comme un marché de croissance. Selon le baromètre de la Chambre de commerce franco-espagnole de Madrid publié en mars, 60,5 % des entreprises françaises implantées en Espagne prévoyaient d&#39;augmenter leur investissement en 2026. Notre édition du 5 décembre signalait déjà plusieurs rachats de PME espagnoles.</p></div>
+    <p class="sum">Le 14 décembre, Eiffage a annoncé, par sa filiale Eiffage Énergie Systèmes, l&#39;acquisition de 100 % de Suris, société barcelonaise centenaire d&#39;installations électriques, climatiques et mécaniques : 85,8 M€ de chiffre d&#39;affaires en 2025 et plus de 300 salariés. L&#39;opération vise la Catalogne et les data centers, et reste soumise à l&#39;accord des autorités européennes de la concurrence ; le prix n&#39;est pas communiqué. Le 11 décembre, Derichebourg España a racheté Daniel González Riestra, recycleur de métaux ferreux installé à Gijón. Dans l&#39;autre sens, le groupe valencien Fermax, soutenu par le fonds Ardian, avait annoncé le 27 novembre l&#39;achat de la française Noralsy.</p>
+    <p class="src">Sources : <a href="https://www.ideal-investisseur.fr/actions-b/eiffage-annonce-le-rachat-de-suris-858-m-de-chiffre-daffaires-pour-se-renforcer-en-catalogne/31657.html" target="_blank" rel="noopener">Ideal Investisseur, rachat de Suris par Eiffage</a>, <a href="https://www.webdisclosure.com/press-release/eiffage-epa-fgr-eiffage-renforce-sa-presence-en-espagne-avec-lacquisition-de-la-societe-suris-ofMvjVaNMy2" target="_blank" rel="noopener">Eiffage, communiqué (WebDisclosure)</a>, <a href="https://www.boursorama.com/bourse/actualites/derichebourg-espana-filiale-du-groupe-derichebourg-poursuit-son-developpement-en-espagne-avec-l-acquisition-de-la-societe-daniel-gonzalez-riestra-dans-les-asturies-fdfd110340992421037360db11707a1c" target="_blank" rel="noopener">Boursorama, Derichebourg España</a>, <a href="https://techma.bakertilly.es/en/operaciones-de-ma-tecnologico-destacadas-en-espana-analisis-noviembre-2026/" target="_blank" rel="noopener">Baker Tilly, M&amp;A technologique en Espagne (Fermax)</a>, <a href="https://es.investing.com/news/stock-market-news/mas-del-60--de-las-empresas-francesas-en-espana-preve-aumentar-su-inversion-durante-2026-3581781" target="_blank" rel="noopener">EFE / Investing, baromètre de la Chambre de commerce franco-espagnole</a></p>
+  </div>
+  <aside class="lecture"><h4>Lecture Rilamax</h4><p>Les deux achats français portent sur des entreprises de services et de recyclage à fort ancrage local, peu exposées au commerce extérieur. Un dirigeant qui étudie une acquisition en Espagne devrait confronter les prix demandés à des marges de PME dont les coûts salariaux montent, avec un plafond de cotisation relevé de 4,7 %. L&#39;opération de Fermax rappelle que le flux existe dans les deux sens.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag es">Politique et société</span>
+    <h3>Espagne : les Cortes se constituent le 23 décembre, l&#39;investiture de Feijóo attendue en janvier</h3>
+    <div class="ctx"><span class="ctx-l">Contexte</span><p>Les élections générales du 29 novembre ont donné au PP et à Vox, ensemble, la majorité absolue, ce que le centre droit n&#39;avait pas atteint seul depuis 2011. Le gouvernement de Pedro Sánchez expédie les affaires courantes et le pays fonctionne avec un budget reconduit.</p></div>
+    <p class="sum">Le PP (132 sièges) et Vox (52) totalisent 184 sièges, contre 176 requis pour la majorité absolue. Les deux chambres se constituent le 23 décembre ; le roi consultera ensuite les groupes, la semaine du 28 décembre selon le PP, et le débat d&#39;investiture est attendu en janvier, sans date fixée. Entre-temps, le gouvernement sortant se réunit le 21 décembre pour décider de la prorogation du bouclier anticrise (rabais de 20 centimes sur les carburants, tarif social de l&#39;électricité), dont le coût cumulé dépasse 12 Md€ selon lui ; le PP lui a demandé de ne pas engager de dépenses nouvelles. Le PP prévoit un budget 2027 au printemps et un budget 2028 à l&#39;automne. En France, la loi de finances est adoptée mais pas encore promulguée.</p>
+    <p class="src">Sources : <a href="https://www.estrelladigital.es/espana/pp-vox-ocho-dias-pactar-programa-cortes-23-diciembre-tellado-garriga-ppe/20261215071500455157.html" target="_blank" rel="noopener">Estrella Digital, PP et Vox à huit jours des Cortes</a>, <a href="https://www.elboletin.com/feijoo-situa-su-investidura-despues-de-reyes-y-acelera-el-pacto-de-gobierno-con-vox/" target="_blank" rel="noopener">El Boletín, calendrier d&#39;investiture de Feijóo</a>, <a href="https://elfolio.es/pp-acelera-el-pacto-con-vox/" target="_blank" rel="noopener">El Folio, budgets 2027 et 2028 du PP</a>, <a href="https://www.que.es/2026/12/18/prorroga-bono-social-electrico-invierno/" target="_blank" rel="noopener">Que.es, prorogation du bouclier social</a>, <a href="https://www.estrelladigital.es/espana/sanchez-consejo-ministros-funciones-pensiones-decretos-diputacion-permanente-22-diciembre/20261215063000455155.html" target="_blank" rel="noopener">Estrella Digital, Conseil des ministres du 15 décembre</a></p>
+  </div>
+  <aside class="lecture"><h4>Lecture Rilamax</h4><p>Le calendrier fiscal espagnol de 2027 dépend d&#39;un accord de gouvernement qui n&#39;est pas écrit. Les entreprises travailleront avec les règles de 2026 au moins jusqu&#39;au printemps. Un investisseur devrait valoriser deux scénarios : maintien ou retrait des décrets anticrise, avec un effet direct sur les coûts d&#39;énergie et de transport. Le contenu fiscal de l&#39;accord PP-Vox reste à confirmer par le texte lui-même.</p></aside>
+</article>
+  </section>
+
+  <section id="fr-agenda">
+    <h2>À surveiller dans les prochaines semaines</h2>
+    <ul class="agenda"><li><span class="when">21 décembre 2026</span><span class="what">Espagne : dernier Conseil des ministres du gouvernement sortant ; décision sur la prorogation du bouclier anticrise (rabais carburants, tarif social de l&#39;électricité).</span></li><li><span class="when">22 décembre 2026</span><span class="what">Espagne : réunion de la Diputación Permanente, qui doit examiner plusieurs décrets-lois, dont la revalorisation des pensions.</span></li><li><span class="when">23 décembre 2026</span><span class="what">Espagne : constitution des Cortes et élection des bureaux des deux chambres ; entrée en vigueur de la hausse des taux directeurs de la BCE.</span></li><li><span class="when">D&#39;ici au 31 décembre 2026</span><span class="what">France : décision du Conseil constitutionnel puis publication au Journal officiel de la loi de finances 2027.</span></li><li><span class="when">Janvier 2027</span><span class="what">Espagne : débat d&#39;investiture d&#39;Alberto Núñez Feijóo, date non fixée à ce jour.</span></li></ul>
+  </section>
+
+  
+  <section id="fr-glosario">
+    <h2>Les sigles de cette édition</h2>
+    <dl class="glossary"><div><dt>49.3</dt><dd>Article 49, alinéa 3 de la Constitution française : le gouvernement engage sa responsabilité et le texte est considéré comme adopté sans vote, sauf adoption d&#39;une motion de censure.</dd></div><div><dt>AIReF</dt><dd>Autoridad Independiente de Responsabilidad Fiscal : institution budgétaire indépendante espagnole qui évalue les prévisions et les mesures de dépense publique.</dd></div><div><dt>Base maximale de cotisation</dt><dd>Plafond de salaire au-delà duquel on ne cotise plus à la Sécurité sociale espagnole pour les cotisations de base ; les salaires supérieurs relèvent d&#39;une cotisation de solidarité distincte.</dd></div><div><dt>CMP</dt><dd>Commission mixte paritaire : réunion de sept députés et sept sénateurs chargée de trouver un texte commun sur un projet de loi.</dd></div><div><dt>Diputación Permanente</dt><dd>Commission qui exerce les pouvoirs du Congrès des députés espagnol entre deux sessions ou lorsque les Cortes sont dissoutes ; elle peut valider les décrets-lois.</dd></div><div><dt>ISD</dt><dd>Impuesto sobre sucesiones y donaciones : impôt espagnol sur les successions et donations, dont les régions fixent largement les réductions et les bonifications.</dd></div><div><dt>LMNP</dt><dd>Loueur en meublé non professionnel : particulier qui loue un logement meublé et peut, au régime réel, amortir le bien ; le budget 2027 plafonne cet amortissement.</dd></div><div><dt>MEI</dt><dd>Mecanismo de Equidad Intergeneracional : surcotisation de financement des retraites en Espagne, dont le taux passe de 0,9 % à 1 % en 2027.</dd></div><div><dt>PASS</dt><dd>Plafond annuel de la Sécurité sociale français (48 900 € en 2027), seuil qui sert de référence à plusieurs cotisations et prestations.</dd></div><div><dt>Weekly Oil Bulletin</dt><dd>Bulletin pétrolier hebdomadaire de la Commission européenne : prix moyens des carburants toutes taxes comprises dans chaque État membre.</dd></div></dl>
+  </section>
+  
+
+  <section class="cta">
+    <p>Le Bulletin Rilamax paraît chaque samedi : l&#39;essentiel de l&#39;économie, de la finance et de la politique entre la France et l&#39;Espagne, avec notre lecture.</p>
+    <a class="btn" href="https://www.linkedin.com/newsletters/7512089067354890240/" target="_blank" rel="noopener">S&#39;abonner sur LinkedIn</a>
+  </section>
+
+  
+  <section id="fr-archivo" class="archive">
+    <h2>Éditions précédentes</h2>
+    <ul><li><a href="/ediciones/2026-12-05/">N° 10 — Madrid vire à droite : ce que le programme PP-Vox changerait pour un investisseur français</a><span>2026-12-05</span></li><li><a href="/ediciones/2026-11-28/">N° 9 — « Pour un an seulement » : ces impôts d&#39;urgence que Paris et Madrid ne savent plus supprimer</a><span>2026-11-28</span></li><li><a href="/ediciones/2026-11-21/">N° 8 — Transparence salariale : l&#39;Espagne décrète, la France attend le Sénat</a><span>2026-11-21</span></li><li><a href="/ediciones/2026-11-14/">N° 7 — Salaire minimum : la France subventionne les cotisations, l&#39;Espagne laisse la hausse à l&#39;employeur</a><span>2026-11-14</span></li><li><a href="/ediciones/2026-11-07/">N° 6 — Régularisation en Espagne : un demi-million d&#39;affiliés, un effet macroéconomique limité</a><span>2026-11-07</span></li><li><a href="/ediciones/2026-10-31/">N° 5 — Gagner une élection n&#39;est pas un brevet de pilote</a><span>2026-10-31</span></li><li><a href="/ediciones/2026-10-24/">N° 4 — Émeutes et inondations : deux modèles pour payer le risque qui s&#39;emballe</a><span>2026-10-24</span></li><li><a href="/ediciones/2026-10-17/">N° 3 — Inflation : l&#39;Espagne croît plus vite que la France, mais renchérit plus vite</a><span>2026-10-17</span></li><li><a href="/ediciones/2026-10-10/">N° 2 — Énergie : ce que la France tire de ses champs et que l&#39;Espagne laisse filer</a><span>2026-10-10</span></li><li><a href="/ediciones/2026-10-03/">N° 1 — Logement en Espagne : un déficit d&#39;offre que les décrets ne traitaient pas, des zones tendues à l&#39;épreuve des chiffres</a><span>2026-10-03</span></li></ul>
+  </section>
+  
+</main>
+
+<footer class="wrap"><p>Le Bulletin Rilamax est publié par RILAMAX 2025 SL. Les résumés sont rédigés par nos soins à partir des sources citées. Les lectures Rilamax sont des analyses générales et ne constituent pas des conseils d&#39;investissement personnalisés. Veille et rédaction assistées par l&#39;IA. Sélection, vérification et analyse : Jean Marc Pavia.</p></footer>
+</div>
+
+
+<div class="edition" data-lang="es" lang="es" hidden>
+<header class="mast">
+  <div class="wrap">
+    <div class="bridge"><span>Francia</span><span class="line" aria-hidden="true"></span><span>España</span></div>
+    <div class="titlerow">
+      <h1>El Boletín Rilamax</h1>
+      <div class="langs" role="group" aria-label="Idioma"><button type="button" data-set="fr" aria-pressed="false">FR</button><button type="button" data-set="es" aria-pressed="true">ES</button></div>
+    </div>
+    <div class="meta"><span>N.º 11 · Semana 51</span><span>Del 14 al 19 de diciembre de 2026</span><span>Lectura: 21 minutos</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sumario">
+  <div class="wrap"><ul>
+    <li><a href="#es-edito">El editorial</a></li>
+    <li><a href="#es-cifras">Las cifras</a></li>
+    <li><a href="#es-dossier">El dossier</a></li>
+    <li><a href="#es-fr">Francia</a></li>
+    <li><a href="#es-es">España</a></li>
+    <li><a href="#es-agenda">A vigilar</a></li>
+    <li><a href="#es-glosario">Glosario</a></li>
+    <li><a href="/archivo/?lang=es">Todas las ediciones</a></li>
+  </ul></div>
+</nav>
+
+<main class="wrap">
+  <section id="es-edito">
+    <h2>Presupuesto aprobado en París, prorrogado en Madrid: dos métodos</h2>
+    <div class="edito">
+      <div class="body">
+        <p>París ha acabado por dotarse de un presupuesto para 2027, a costa de tres recursos al artículo 49.3 de la Constitución (procedimiento que da por aprobado un texto sin votarlo, salvo que prospere una moción de censura). Además, el Consejo Constitucional, órgano que controla la conformidad de las leyes con la Constitución, debe examinar todavía el texto. El Banco de Francia (el banco central francés) prevé un crecimiento del 0,5 % el año próximo y un déficit público del 5,4 % del PIB, por encima del objetivo gubernamental del 5 %. Las empresas con negocio en Francia saben ya qué pagarán en enero. Ignoran si el crecimiento acompañará.</p><p>España hace lo contrario: no hay presupuesto. Se prorrogan los créditos de 2023 y el Gobierno en funciones revalorizó las pensiones por real decreto-ley el 15 de diciembre. Las Cortes se constituyen el 23 de diciembre con 184 escaños para el PP y Vox, ocho más que la mayoría absoluta. La investidura de Alberto Núñez Feijóo se espera en enero. La economía, mientras tanto, sigue avanzando: el Banco de España mantiene un 2,2 % de crecimiento para 2027.</p><p>El mismo choque petrolero de marzo ha producido dos políticas opuestas. Al 14 de diciembre, un litro de gasóleo costaba 1,96 € en Francia y 1,66 € en España. París ayuda a quienes recorren muchos kilómetros; Madrid baja la fiscalidad para todos, con un paquete anticrisis completo que su Gobierno cifra en más de 12.000 millones de euros. Nuestro dossier compara los dos métodos y sus costes. El 17 de diciembre, además, el Banco Central Europeo (BCE) subió sus tipos 25 puntos básicos, hasta el 2,75 % en el tipo de depósito.</p><p>Nuestra lectura: los dos países esperan una decisión política antes de invertir. En París, el Consejo Constitucional puede aún retocar el texto fiscal. En Madrid, nadie conoce el presupuesto que presentará la nueva mayoría. Una empresa española con actividad en Francia hace bien en construir sus previsiones de 2027 sobre dos escenarios fiscales y no sobre uno solo.</p>
+        <p class="sign">— Jean Marc, RILAMAX 2025</p>
+      </div>
+      <aside class="keys">
+        <h3>Los tres puntos clave</h3>
+        <ol><li>Presupuesto francés de 2027 aprobado el 18 de diciembre; el Consejo Constitucional debe pronunciarse antes del 31 de diciembre.</li><li>España sin presupuesto: créditos de 2023 prorrogados, Cortes constituidas el 23 de diciembre e investidura en enero.</li><li>Gasóleo al 14 de diciembre: 1,96 € en Francia y 1,66 € en España; el Gobierno español decide sobre las bonificaciones el 21 de diciembre.</li></ol>
+      </aside>
+    </div>
+  </section>
+
+  <section id="es-cifras">
+    <h2>Las cifras de la semana</h2>
+    <div class="figs">
+      <div class="fig fr"><strong>1,96 €/L</strong><span>Precio medio del gasóleo en Francia al 14 de diciembre, impuestos incluidos, según el boletín petrolero semanal de la Comisión Europea; la media de la Unión Europea es de 1,90 €.</span><em class="cmp-o es">España: 1,66 €/L (mismo boletín, 14 de diciembre).</em><small>Comisión Europea, Weekly Oil Bulletin</small></div><div class="fig fr"><strong>5.700 M€</strong><span>Recaudación prevista en 2027 de la contribución excepcional sobre los beneficios de las grandes empresas, prorrogada en el presupuesto aprobado el 18 de diciembre (franceinfo habla de cerca de 6.000 M€).</span><em class="cmp-o es">España: 1.400 M€ previstos en 2027 por la prórroga del impuesto a la banca (real decreto-ley del 24 de noviembre); bases distintas, comparación parcial.</em><small>LégiFiscal; FranceTransactions</small></div><div class="fig fr"><strong>0,5 %</strong><span>Crecimiento del PIB francés previsto para 2027 por el Banco de Francia (proyecciones del 18 de diciembre), tras un 0,2 % en 2026; la previsión anterior era del 0,9 %.</span><em class="cmp-o es">España: 2,2 % en 2027 (Banco de España, 18 de diciembre).</em><small>Banque de France</small></div><div class="fig es"><strong>52.172</strong><span>Compraventas de vivienda inscritas en España en octubre, un 22,4 % menos que un año antes, la mayor caída desde septiembre de 2023, con descensos de dos dígitos en todas las comunidades autónomas.</span><em class="cmp-o fr">Francia: no hay dato mensual comparable fiable publicado esta semana.</em><small>INE (publicación del 16 de diciembre)</small></div><div class="fig es"><strong>5.340,9 €</strong><span>Base máxima de cotización mensual a la Seguridad Social española en 2027, un 4,7 % más que los 5.101,2 € de 2026.</span><em class="cmp-o fr">Francia: el PASS (plafond annuel de la Sécurité sociale, techo anual de la Seguridad Social francesa) será de 48.900 € el 1 de enero de 2027, es decir, 4.075 € al mes; los dos topes no funcionan igual, porque una parte de las cotizaciones francesas no tiene techo.</em><small>BOE, Real Decreto-ley 46/2026</small></div><div class="fig es"><strong>4,0 %</strong><span>Inflación española de noviembre (índice de precios de consumo, dato definitivo), frente al 4,9 % de octubre; la inflación subyacente, sin energía ni alimentos frescos, baja al 2,6 %.</span><em class="cmp-o fr">Francia: 2,8 % en noviembre (Insee, instituto nacional de estadística francés).</em><small>INE (publicación del 15 de diciembre)</small></div>
+    </div>
+  </section>
+
+  
+  <section id="es-dossier" class="dossier">
+    <h2>El dossier: Carburantes: Francia focaliza las ayudas, España baja el impuesto a todos</h2>
+    <p class="intro">Al 14 de diciembre, un litro de gasóleo costaba 30 céntimos menos en España que en Francia. Los dos países respondieron al mismo choque petrolero con herramientas opuestas: una ayuda focalizada en París, una bonificación fiscal general en Madrid. Las cifras disponibles permiten medir el coste de cada una, pero no zanjar el debate de forma definitiva.</p>
+    <div class="dfigs"><div><strong>30 céntimos</strong><span>diferencia en el precio del gasóleo entre Francia (1,962 €) y España (1,660 €), semana del 14 de diciembre</span></div><div><strong>&gt; 12.000 M€</strong><span>coste de los tres paquetes anticrisis españoles, todos los dispositivos incluidos, según el Gobierno</span></div><div><strong>100 €</strong><span>indemnización francesa para los «grandes rodadores» (trabajadores que recorren muchos kilómetros) de octubre a diciembre, unos 40 céntimos por litro</span></div><div><strong>1 de cada 8</strong><span>proporción de hogares franceses (muestra del Insee) cuya factura de carburante pesó al menos un 1 % de su renta pese a la ayuda</span></div></div>
+    <div class="longform">
+      
+        
+        <h3>1. Un choque común, diferencias antiguas</h3>
+        <p>La guerra en Oriente Próximo, desencadenada el 28 de febrero de 2026, y el bloqueo del estrecho de Ormuz dispararon los carburantes. Según el Insee (el instituto nacional de estadística francés), los precios en las gasolineras francesas superaron en un 24,4 % entre el 1 de marzo y el 30 de septiembre los del mismo periodo del año anterior. El gasóleo alcanzó un récord de 2,237 € el litro de media en la Unión Europea el 28 de septiembre. Desde entonces, el petróleo ha vuelto a situarse por debajo de 90 dólares el barril y los precios retroceden: en Francia, el gasóleo ha perdido 39 céntimos entre el 26 de octubre y el 14 de diciembre, frente a 24,5 céntimos en la Unión.</p><p>La diferencia entre los dos países no es nueva. Francia aplica en 2026 un impuesto especial por litro (la accise) de 0,61 € sobre el gasóleo, frente a una media de 0,39 € en la Unión. España gravaba, antes de cualquier bonificación, 0,38 € por litro de gasóleo en primavera, según Funcas. La fiscalidad permanente explica así por sí sola unos 23 céntimos de la diferencia actual de 30 céntimos, incluso antes de la bonificación de crisis.</p>
+        
+        
+        
+      
+        
+        <h3>2. La respuesta francesa: apuntar a los grandes rodadores</h3>
+        <p>París no ha tocado la fiscalidad de los carburantes. El Gobierno creó una indemnización a tanto alzado para los trabajadores que recorren largas distancias: 100 € por periodo, unos 0,20 € por litro en seis meses en su diseño original. Para octubre a diciembre la ayuda se prorrogó con un tope de ingresos más alto; el Ministerio de Economía la evalúa en 40 céntimos por litro para el consumo medio de tres meses.</p><p>El número de beneficiarios potenciales ha pasado de 3 a 5,5 millones de personas. Se suman ayudas a la pesca, la agricultura y la construcción, válidas hasta el 31 de diciembre. El coste presupuestario anunciado era modesto: 150 M€ en abril y 180 M€ en mayo, según el ministro de Cuentas Públicas. Ninguna de las fuentes consultadas precisa si la ayuda se prorrogará en 2027.</p>
+        
+<figure class="chart" aria-label="Barras que comparan el precio del gasóleo en España, en la Unión Europea y en Francia al 14 de diciembre de 2026">
+  
+  <div class="bar-row"><span class="lbl">España</span><span class="bar"><span class="fill w85 c-es"></span></span><span class="val">1,66 €</span></div><div class="bar-row"><span class="lbl">Unión Europea</span><span class="bar"><span class="fill w97 c-es"></span></span><span class="val">1,90 €</span></div><div class="bar-row"><span class="lbl">Francia</span><span class="bar"><span class="fill w100 c-es"></span></span><span class="val">1,96 €</span></div>
+  <figcaption>Precio medio del gasóleo, impuestos incluidos, semana del 14 de diciembre de 2026 (€/L). Fuente: Comisión Europea, Weekly Oil Bulletin.</figcaption>
+</figure>
+
+        
+        
+      
+        
+        <h3>3. La respuesta española: una bonificación para todos</h3>
+        <p>Madrid eligió lo contrario. Desde marzo, el Gobierno ha adoptado tres paquetes de medidas cuyo coste cifra en más de 12.000 millones de euros, todos los dispositivos incluidos: carburantes, tarifa del gas, bono social eléctrico y ayudas al transporte. El núcleo es una bonificación de 20 céntimos por litro en el impuesto sobre hidrocarburos, abierta a todos los consumidores. El decreto del 29 de septiembre preveía una retirada gradual (20, 13 y luego 6 céntimos de octubre a diciembre), con vuelta automática a 20 céntimos si los precios subían más de un 15 % en un mes. El Gobierno sostiene, sin embargo, que los 20 céntimos siguen vigentes hasta el 31 de diciembre: las fuentes divergen sobre el nivel exacto en diciembre.</p><p>El paquete expira el 31 de diciembre. El Gobierno en funciones decide el 21 de diciembre si lo prorroga uno o tres meses. La prórroga deberá ser convalidada por las nuevas Cortes, donde el PP y Vox tienen mayoría, y el PP ha pedido que no se comprometa gasto nuevo. Las empresas que reciben estas ayudas siguen sujetas a la prohibición de despedir por causas ligadas a la guerra.</p>
+        
+        
+        
+      
+        
+        <h3>4. Lo que miden las cifras</h3>
+        <p>Del lado francés, el Insee estima que el sobrecoste medio de los carburantes entre marzo y septiembre fue de 89 € por hogar de su muestra, frente a 97 € sin la ayuda a los grandes rodadores: la ayuda solo restó 8 € de media. Para el cuarto de hogares que más consume, el sobrecoste alcanza 227 €, y cerca de uno de cada ocho hogares ha perdido al menos un 1 % de su renta. El consumo de carburante en volumen caería un 5,6 % en 2026. Los choques exteriores (tipos, hidrocarburos, tipo de cambio) costarían 0,2 puntos de crecimiento este año y 0,4 puntos en 2027.</p><p>Del lado español, las evaluaciones se refieren sobre todo al precedente de 2022, cuando la misma bonificación de 20 céntimos costó entre 3.100 y 4.250 millones de euros según el Banco de España y varios economistas. La AIReF (la autoridad fiscal independiente) había establecido que el tercio de hogares más ricos captó cerca del 40 % del dinero, frente al 20 % del tercio más modesto. Un estudio constató una subida del precio del diésel de más de 5 céntimos durante la medida: menos de 15 de los 20 céntimos llegaron al consumidor.</p><p>En 2026, el Banco de España ha elogiado la rapidez y la duración limitada del paquete, aunque considera que no estaba bien focalizado. Prevé un déficit público del 2,7 % del PIB en 2026 y del 2,3 % en 2027, sobre todo gracias a la retirada de estas medidas temporales. En precios, el gasóleo español pasó de 1,90 € el 2 de noviembre a 1,66 € el 14 de diciembre; el francés, de 2,37 € a 1,96 €.</p>
+        
+<figure class="chart" aria-label="Barras del precio del gasóleo en Francia y en España el 2 de noviembre y el 14 de diciembre de 2026">
+  
+  <div class="bar-row"><span class="lbl">Francia, 2 nov.</span><span class="bar"><span class="fill w100 c-es"></span></span><span class="val">2,37 €</span></div><div class="bar-row"><span class="lbl">España, 2 nov.</span><span class="bar"><span class="fill w80 c-es"></span></span><span class="val">1,90 €</span></div><div class="bar-row"><span class="lbl">Francia, 14 dic.</span><span class="bar"><span class="fill w83 c-es"></span></span><span class="val">1,96 €</span></div><div class="bar-row"><span class="lbl">España, 14 dic.</span><span class="bar"><span class="fill w70 c-es"></span></span><span class="val">1,66 €</span></div>
+  <figcaption>Precio medio del gasóleo, 2 de noviembre y 14 de diciembre de 2026 (€/L). Fuente: Comisión Europea, Weekly Oil Bulletin.</figcaption>
+</figure>
+
+        
+        
+        <div class="debate"><h4>El debate</h4><p>A favor de una ayuda general: se despliega rápido, sin formularios, y protege también a las pequeñas empresas y a los hogares que quedan justo por encima de los umbrales, a los que la ayuda focalizada deja fuera (cerca de uno de cada ocho hogares franceses soporta todavía un sobrecoste de al menos el 1 % de su renta pese a la ayuda). A favor de una ayuda focalizada: una bonificación uniforme es cara, beneficia sobre todo a los grandes consumidores acomodados y borra la señal de precio; el precedente de 2022 muestra que no llega entera al surtidor. La evidencia no es concluyente para 2026: en las fuentes consultadas no se ha publicado ninguna evaluación cuantificada de la medida actual, y el Insee solo mide la factura francesa.</p></div>
+        
+      
+        
+        <h3>5. Qué hay que vigilar</h3>
+        <p>Dos decisiones marcarán lo que viene. En España, la prórroga se decide el 21 de diciembre y después ante las Cortes. Una retirada brusca de la bonificación añadiría hasta 20 céntimos al litro el 1 de enero, a igualdad de otros factores; una prórroga pesaría sobre un déficit que el Banco de España ya cifra en el 2,7 %. En Francia, las ayudas vencen el 31 de diciembre. La bajada del barril por debajo de 90 dólares facilita la salida de los dispositivos, mientras que la subida de tipos del BCE encarece la financiación de los dos Estados.</p>
+        
+        
+        
+      
+    </div>
+    <aside class="lecture"><h4>Lectura Rilamax</h4><p>La bonificación española es gasto público con forma de precio. Los datos de 2022 la muestran cara y mal focalizada, y el Banco de España cuenta con su retirada para llevar el déficit al 2,3 % en 2027. La ayuda francesa, más estrecha, deja a uno de cada ocho hogares con dificultades, pero cuesta mucho menos. En lo presupuestario, nuestro juicio es que el método francés es más defendible; el español es más sencillo y más rápido. Los dos tienen fecha de caducidad. Para una empresa española con actividad en Francia, la fiscalidad permanente explica unos 23 céntimos de la diferencia de 30 céntimos en el gasóleo, de modo que una parte del sobrecoste persistirá aunque se retiren las ayudas de crisis. Conviene revisar los costes de transporte y las cláusulas de indexación de los contratos en Francia, y comprobar si las ayudas francesas, que vencen el 31 de diciembre, alcanzan a su actividad. Para la matriz en España, el 1 de enero pesa más que el diferencial actual: debería valorar dos escenarios, fin de las bonificaciones con un litro hasta 20 céntimos más caro, o prórroga por la nueva mayoría.</p></aside>
+    <div class="watch"><h4>Lo que vigilaremos</h4><p>Seguiremos la decisión española del 21 de diciembre sobre las bonificaciones, la votación de las nuevas Cortes para convalidarlas y la decisión francesa, esperada antes de finales de diciembre, sobre cualquier ayuda a los carburantes en 2027.</p></div>
+    <p class="src">Fuentes: <a href="https://prix-carburant.eu/article/prix-carburants-europe-variations-semaine-14-decembre-2026" target="_blank" rel="noopener">Precios de los carburantes en Europa, semana del 14 de diciembre de 2026 (Comisión Europea, vía prix-carburant.eu)</a>, <a href="https://www.fuel-prices.eu/weekly/" target="_blank" rel="noopener">EU Weekly Oil Bulletin, 14 de diciembre de 2026</a>, <a href="https://www.touteleurope.eu/economie-et-social/le-prix-des-carburants-en-europe/" target="_blank" rel="noopener">Toute l&#39;Europe, precios de los carburantes en la UE</a>, <a href="https://www.insee.fr/fr/statistiques/9204405?sommaire=9204521" target="_blank" rel="noopener">Insee, análisis sobre carburantes, Note de conjoncture de diciembre de 2026</a>, <a href="https://lautomobiliste.fr/17/12/2026/carburant-surcout-mesure-insee-menages-gros-consommateurs-2026/" target="_blank" rel="noopener">L&#39;Automobiliste, sobrecoste medido por el Insee</a>, <a href="https://www.economie.gouv.fr/actualites/carburant-laide-pour-les-travailleurs-grands-rouleurs" target="_blank" rel="noopener">Ministerio de Economía francés, ayuda a los grandes rodadores</a>, <a href="https://www.lafinancepourtous.com/2026/09/23/aide-carburant-le-dispositif-prolonge-et-etendu/" target="_blank" rel="noopener">La finance pour tous, ayuda al carburante prorrogada</a>, <a href="https://www.connaissancedesenergies.org/afp/carburants-les-aides-couteront-180-millions-deuros-en-mai-estime-le-gouvernement-260422" target="_blank" rel="noopener">Connaissance des Énergies / AFP, coste de las ayudas</a>, <a href="https://www.articulo14.es/economia/el-gobierno-rebaja-20-centimos-la-gasolina-y-el-diesel-en-octubre-y-prolonga-las-ayudas-hasta-final-de-ano-20260929.html" target="_blank" rel="noopener">Artículo 14, tercer paquete de medidas</a>, <a href="https://theobjective.com/espana/politica/2026-12-16/gobierno-pp-vox-escudo-social/" target="_blank" rel="noopener">The Objective, escudo social y Congreso</a>, <a href="https://www.que.es/2026/12/18/prorroga-bono-social-electrico-invierno/" target="_blank" rel="noopener">Que.es, prórroga del escudo social</a>, <a href="https://www.vozpopuli.com/economia/el-banco-de-espana-carga-tambien-contra-las-ayudas-generalizadas-del-gobierno-por-la-guerra-de-iran.html" target="_blank" rel="noopener">Vozpópuli, Banco de España y ayudas generalizadas</a>, <a href="https://www.eldiario.es/economia/estudio-senala-descuento-20-centimos-diesel-subio-precios-engordo-beneficios-petroleras_1_11966830.html" target="_blank" rel="noopener">elDiario.es, estudio sobre el descuento de 20 céntimos</a>, <a href="https://blog.funcas.es/escalada-en-el-precio-de-los-carburantes-impacto-en-hogares-y-en-recaudacion/" target="_blank" rel="noopener">Funcas, escalada del precio de los carburantes</a>, <a href="https://www.pressdigital.es/articulo/economia/2026-12-17/6136005-gasolina-encadena-undecima-semana-caidas-acumula-abaratamiento-25" target="_blank" rel="noopener">Press Digital, Boletín Petrolero de la UE</a>, <a href="https://www.pressdigital.es/articulo/economia/2026-12-18/6137765-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion" target="_blank" rel="noopener">Banco de España, proyecciones del 18 de diciembre (Press Digital)</a></p>
+  </section>
+
+  <section id="es-fr">
+    <div class="country-head fr"><span class="bar"></span><h2 style="margin:0">Francia</h2></div>
+    <article class="item">
+  <div>
+    <span class="tag fr">Fiscalidad</span>
+    <h3>Presupuesto 2027: donaciones de dinero gravadas al 6 % y amortización del alquiler amueblado limitada a 10.000 €</h3>
+    <div class="ctx"><span class="ctx-l">Contexto</span><p>La ley de finanzas de 2027 (el presupuesto francés) se aprobó sin votación mediante el artículo 49.3, tras el fracaso, el 9 de diciembre, de la comisión mixta paritaria (CMP, reunión de siete diputados y siete senadores que busca un texto común). El Senado había votado en noviembre una reducción de 50.000 € y un tipo del 6 % sobre las donaciones de dinero, además de un límite de amortización de 7.000 € para el LMNP (loueur en meublé non professionnel, régimen del particular que alquila viviendas amuebladas). Nuestra edición del 5 de diciembre ya recogió el apartado de los amueblados.</p></div>
+    <p class="sum">El texto que mantiene el Gobierno eleva esos límites. Una donación de dinero a un descendiente menor de 50 años queda exenta hasta 70.000 € en 2027 y tributa al 6 % hasta 150.000 €, sin condición de edad para el donante. En el alquiler amueblado clásico, la amortización deducible se limita a 10.000 € al año por hogar fiscal, con un máximo del 2,5 % del valor del inmueble; desaparece la excepción votada por el Senado para las viviendas ya alquiladas, pero las amortizaciones acumuladas antes de 2027 siguen siendo deducibles hasta finales de 2036. En España, el ISD (impuesto sobre sucesiones y donaciones, cedido a las comunidades autónomas) está bonificado al 99 % en Madrid, también en las donaciones; Cataluña limita más la ventaja en las donaciones.</p>
+    <p class="src">Fuentes: <a href="https://nosparlementaires.fr/actualites/donation-2027-senat-dons-6-pourcent-enfants" target="_blank" rel="noopener">NosParlementaires, donaciones 2027</a>, <a href="https://nosparlementaires.fr/actualites/budget-2027-epargnants-ce-qui-change" target="_blank" rel="noopener">NosParlementaires, presupuesto 2027 y ahorradores</a>, <a href="https://immover.fr/journal/actualites/budget-2027-49-3-lmnp-jeanbrun-ptz-ce-qui-est-retenu/" target="_blank" rel="noopener">Immover, LMNP tras el 49.3</a>, <a href="https://guiafiscal.es/patrimonio/modelo-651-sucesiones-donaciones/" target="_blank" rel="noopener">Guía Fiscal, sucesiones y donaciones por comunidades</a></p>
+  </div>
+  <aside class="lecture"><h4>Lectura Rilamax</h4><p>Para un patrimonio familiar hispanofrancés, la comparación cambia: un 6 % por encima de 70.000 € en Francia, frente a una cuota casi nula en las comunidades españolas que bonifican al 99 %. Antes de comparar tipos, conviene revisar las reglas de conexión (residencia, ubicación de los bienes). Quien alquile inmuebles amueblados en Francia debería recalcular su rentabilidad con el nuevo tope. Las medidas aún no están promulgadas.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag fr">Empresas e inversión</span>
+    <h3>Recargo sobre los grandes grupos prorrogado y Vinci amenaza con ir a los tribunales</h3>
+    <div class="ctx"><span class="ctx-l">Contexto</span><p>La contribución excepcional sobre los beneficios de las grandes empresas existe desde 2025. El Senado la había prorrogado a principios de diciembre con 5.000 M€ en lugar de 7.100 M€ (edición del 5 de diciembre). Las concesionarias de autopistas están además sujetas a un impuesto sobre su cifra de negocios, que Vinci (grupo francés de concesiones y construcción) considera contrario a sus contratos de concesión.</p></div>
+    <p class="sum">El presupuesto definitivo prorroga el recargo un año, con una recaudación prevista de 5.700 M€ según LégiFiscal (cerca de 6.000 M€ para franceinfo), unos 3.500 M€ menos gravosa para las empresas que en los años anteriores. También endurece el impuesto sobre las concesionarias de autopistas y sube el IVA de la televisión de pago, la llamada «tasa Canal+». El 14 de diciembre, el responsable de Vinci Autoroutes declaró que el grupo aplicaría las subidas de peajes decididas por el Estado, del 2,5 % de media en 2027, pero acudiría a los tribunales si el impuesto aumentara con fuerza. En España, nada comparable esta semana: la prórroga del impuesto a la banca (1.400 M€ previstos en 2027) data del 24 de noviembre.</p>
+    <p class="src">Fuentes: <a href="https://www.franceinfo.fr/economie/budget/ce-qui-change-pour-les-entreprises-dans-le-budget-2027_8335800.html" target="_blank" rel="noopener">Franceinfo, qué cambia para las empresas</a>, <a href="https://www.france24.com/fr/info-en-continu/20261218-budgets-2027-les-grandes-mesures-des-textes-adopt%C3%A9s" target="_blank" rel="noopener">France 24 / AFP, grandes medidas de los presupuestos 2027</a>, <a href="https://www.francetransactions.com/actus/actualites-fiscales/budget-2027-impots-cotisations-sociales-investissements-transmission.html" target="_blank" rel="noopener">FranceTransactions, presupuesto 2027 y empresas</a>, <a href="https://www.franceinfo.fr/economie/budget/l-entreprise-vinci-se-dit-pret-a-batailler-en-justice-contre-l-etat-sur-le-tarif-des-autoroutes_8328621.html" target="_blank" rel="noopener">Franceinfo, Vinci y la tarifa de las autopistas</a></p>
+  </div>
+  <aside class="lecture"><h4>Lectura Rilamax</h4><p>Un recargo calificado de excepcional y prorrogado año tras año pasa a ser un dato de previsión. Una empresa española con filiales o contratos en Francia debería tratarlo como un coste recurrente. Un inversor expuesto a concesiones de autopistas francesas debería valorar dos escenarios: compensación por el Estado, como reclama Vinci, o un litigio de varios años.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag fr">Política y sociedad</span>
+    <h3>Presupuesto 2027 aprobado con tres 49.3: el Consejo Constitucional debe aún decidir</h3>
+    <div class="ctx"><span class="ctx-l">Contexto</span><p>Francia no tenía presupuesto votado el 1 de octubre. La Asamblea Nacional (cámara baja) rechazó la primera parte del texto el 4 de noviembre por 458 votos a 0, el Senado aprobó su versión el 9 de diciembre por 188 votos a 123, y la comisión mixta paritaria fracasó esa misma noche.</p></div>
+    <p class="sum">El primer ministro Sébastien Lecornu comprometió la responsabilidad de su Gobierno en tres ocasiones entre el 11 y el 18 de diciembre. Las mociones de censura fueron rechazadas, la última serie el 18 de diciembre, muy lejos de los 288 votos exigidos. Los presupuestos del Estado y de la Seguridad Social quedan así aprobados, a reserva del Consejo Constitucional (órgano que verifica la conformidad de las leyes con la Constitución antes de su promulgación). Los diputados de Ensemble pour la République, el grupo macronista, anunciaron el 15 de diciembre un recurso, en particular contra la imposición retroactiva de las indemnizaciones por ruptura del contrato de trabajo superiores a 48.060 €, medida que el Gobierno estima en 800 M€ en 2027. La ley debe publicarse antes del 31 de diciembre. En Madrid ocurre lo contrario: la ley de presupuestos de 2023 se prorroga automáticamente.</p>
+    <p class="src">Fuentes: <a href="https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html" target="_blank" rel="noopener">LégiFiscal, presupuesto 2027 definitivamente adoptado</a>, <a href="https://www.lejdd.fr/economie/budget-2027-les-deputes-macronistes-saisiront-le-conseil-constitutionnel-191479" target="_blank" rel="noopener">Le JDD, recurso ante el Consejo Constitucional</a>, <a href="https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites" target="_blank" rel="noopener">NosParlementaires, impuesto retroactivo sobre las indemnizaciones</a>, <a href="https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee" target="_blank" rel="noopener">Public Sénat, fracaso de la CMP</a></p>
+  </div>
+  <aside class="lecture"><h4>Lectura Rilamax</h4><p>Las empresas disponen de un texto, pero su estabilidad está por verificar. La imposición retroactiva de las indemnizaciones es el punto jurídicamente más expuesto: una filial francesa de un grupo español que negocie salidas debería prever dos escenarios de coste fiscal para los trabajadores. En España, la falta de presupuesto crea otra incertidumbre, la de los impuestos futuros.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag fr">Economía</span>
+    <h3>Crecimiento del 0,2 % en 2026 y del 0,5 % en 2027: el Banco de Francia rebaja sus previsiones</h3>
+    <div class="ctx"><span class="ctx-l">Contexto</span><p>El PIB francés retrocedió un 0,2 % en el tercer trimestre de 2026, tras estancarse en el segundo. La inflación alcanzó un máximo del 3,4 % en octubre antes de bajar al 2,8 % en noviembre. La guerra en Oriente Próximo pesa sobre los precios de la energía desde marzo.</p></div>
+    <p class="sum">El Banco de Francia (18 de diciembre) rebaja su previsión de crecimiento al 0,2 % en 2026 y al 0,5 % en 2027, frente al 0,9 % de su previsión anterior. Ve la inflación subiendo al 2,9 % en 2027 y el déficit público en el 5,4 % del PIB, por encima del objetivo del 5 % del Gobierno. El Insee (16 de diciembre) prevé un rebote del 0,3 % en el cuarto trimestre, luego un 0,1 % por trimestre en el primer semestre de 2027, y un paro del 8,5 % en junio, frente al 8,2 % del tercer trimestre. Como referencia, el Banco de España mantiene un 2,6 % para 2026 y un 2,2 % para 2027, con un paro del 10,2 % y luego del 10,1 % y un déficit del 2,7 % y luego del 2,3 %.</p>
+    <p class="src">Fuentes: <a href="https://www.banque-france.fr/fr/actualites/projections-macroeconomiques-decembre-2026" target="_blank" rel="noopener">Banque de France, proyecciones de diciembre de 2026</a>, <a href="https://www.insee.fr/fr/statistiques/9204385?sommaire=9204521" target="_blank" rel="noopener">Insee, Note de conjoncture de diciembre de 2026</a>, <a href="https://www.daf-mag.fr/reglementation-1243/conjoncture-l-insee-prevoit-une-croissance-de-0-2-en-2026-28745" target="_blank" rel="noopener">DAF Magazine, previsiones del Insee</a>, <a href="https://www.boursorama.com/actualite-economique/actualites/avec-une-croissance-de-0-5-et-un-deficit-de-5-4-la-banque-de-france-revoit-ses-previsions-pour-l-annee-2027-02350ef282be09d8e760b727660670f7" target="_blank" rel="noopener">Boursorama, proyecciones del Banco de Francia</a>, <a href="https://www.pressdigital.es/articulo/economia/2026-12-18/6137765-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion" target="_blank" rel="noopener">Press Digital, Banco de España</a></p>
+  </div>
+  <aside class="lecture"><h4>Lectura Rilamax</h4><p>La brecha de crecimiento alcanza 1,7 puntos en 2027 a favor de España, pero con un paro dos puntos más alto y una inflación del 4,0 % en noviembre frente al 2,8 % de Francia. Para una empresa española que mira a Francia, el mercado francés crecerá bastante menos que el propio, aunque con menos inflación. Conviene calibrar los planes de ventas con una demanda débil y revisar las hipótesis de precios y costes, no solo las de volumen.</p></aside>
+</article>
+  </section>
+
+  <section id="es-es">
+    <div class="country-head es"><span class="bar"></span><h2 style="margin:0">España</h2></div>
+    <article class="item">
+  <div>
+    <span class="tag es">Fiscalidad</span>
+    <h3>Cotizaciones 2027 en España: la base máxima sube un 4,7 % y la cotización de solidaridad aumenta</h3>
+    <div class="ctx"><span class="ctx-l">Contexto</span><p>España no ha aprobado presupuesto para 2027: se prorroga automáticamente el de 2023. Las pensiones y las bases de cotización se fijan, por tanto, mediante real decreto-ley. El texto se inscribe en las recientes reformas de las pensiones, que crearon el MEI (mecanismo de equidad intergeneracional, cotización adicional para financiar las pensiones) y una cotización de solidaridad sobre los salarios que superan la base máxima.</p></div>
+    <p class="sum">El Real Decreto-ley 46/2026, publicado en el BOE el 16 de diciembre, revaloriza las pensiones un 3,5 % en 2027 y la base máxima de cotización un 4,7 %, hasta 5.340,9 € al mes frente a 5.101,2 € en 2026. El tipo del MEI pasa del 0,9 % al 1 %. La cotización de solidaridad sobre la parte del salario que excede la base máxima sube al 1,38 %, 1,50 % y 1,75 % según los tramos. Los autónomos se mantienen en el baremo vigente desde 2025. En Francia, el PASS (plafond annuel de la Sécurité sociale, techo anual de la Seguridad Social francesa, que sirve de referencia a varias cotizaciones y prestaciones) será de 48.900 € el 1 de enero de 2027, es decir, 4.075 € al mes. El texto debe ser convalidado por el Congreso; la Diputación Permanente lo examinaría el 22 de diciembre.</p>
+    <p class="src">Fuentes: <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373" target="_blank" rel="noopener">BOE, Real Decreto-ley 46/2026</a>, <a href="https://www.iberley.es/noticias/publicado-real-decreto-revalorizacion-pensiones-2027-37385" target="_blank" rel="noopener">Iberley, revalorización de pensiones y cotizaciones 2027</a>, <a href="https://www.noticiasdealava.eus/economia/2026/12/16/subiran-pensiones-2027-tipo-prestacion-11861443.html" target="_blank" rel="noopener">Noticias de Álava, pensiones 2027</a>, <a href="https://www.francetransactions.com/actus/actualites-fiscales/budget-2027-impots-cotisations-sociales-investissements-transmission.html" target="_blank" rel="noopener">FranceTransactions, PASS 2027</a></p>
+  </div>
+  <aside class="lecture"><h4>Lectura Rilamax</h4><p>Para una empresa española con directivos de alta remuneración, la base máxima más alta eleva el coste de esos salarios, y la cotización de solidaridad, que solo juega por encima de la base, también sube. Conviene revisar los presupuestos de retribución de 2027 de esos perfiles. Si se destaca personal a Francia, el techo español, de 64.091 € al año, supera en un 31 % el PASS francés, pero las dos bases no son comparables.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag es">Inmobiliario</span>
+    <h3>Inmobiliario español: las compraventas de vivienda caen un 22,4 % en octubre y el BCE sube los tipos</h3>
+    <div class="ctx"><span class="ctx-l">Contexto</span><p>El mercado español de la vivienda batía récords: 46.469 hipotecas inscritas en septiembre, el mejor septiembre desde 2010 (nuestra edición del 28 de noviembre), con un tipo medio del 3,05 %. Las estadísticas de octubre marcan un giro.</p></div>
+    <p class="sum">El INE registró 52.172 compraventas de vivienda en octubre, un 22,4 % menos que un año antes, la mayor caída desde septiembre de 2023, con descensos de dos dígitos en todas las comunidades autónomas. Las hipotecas sobre vivienda caen a 41.626 (−19,6 %), con un tipo medio del 3,03 %. En diez meses, las compraventas acumulan un −5,7 % y las hipotecas un +1,7 %. El 17 de diciembre, el BCE subió sus tres tipos de interés oficiales 25 puntos básicos (depósito al 2,75 %, aplicable desde el 23 de diciembre), lo que encarece los créditos a tipo variable. En Francia no se ha publicado esta semana ninguna serie mensual equivalente.</p>
+    <p class="src">Fuentes: <a href="https://theobjective.com/economia/2026-12-16/compra-viviendas-hunde-octubre/" target="_blank" rel="noopener">The Objective, compraventa de viviendas en octubre</a>, <a href="https://www.deia.eus/economia/2026/12/16/compraventa-viviendas-cae-22-4-11861731.html" target="_blank" rel="noopener">Deia, compraventa de viviendas (INE)</a>, <a href="https://elinmobiliariomesames.com/actualidad-inmobiliaria/la-firma-de-hipotecas-sobre-viviendas-cae-un-196-en-octubre-hasta-las-41-626-operaciones-segun-el-ine/" target="_blank" rel="noopener">El Inmobiliario Mes a Mes, hipotecas en octubre (INE)</a>, <a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.es.html" target="_blank" rel="noopener">BCE, decisiones de política monetaria del 17 de diciembre de 2026</a></p>
+  </div>
+  <aside class="lecture"><h4>Lectura Rilamax</h4><p>Una caída de esta magnitud puede reflejar en parte el desfase entre la firma y la inscripción. Que compraventas e hipotecas caigan a la vez más de un 19 % aconseja, sin embargo, no extrapolar las subidas de precios recientes. Un inversor debería valorar un escenario en el que unos tipos más altos pesen sobre la demanda en 2027, sobre todo a través del crédito a tipo variable. Para comparar con Francia no hay, esta semana, un dato mensual equivalente.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag es">Empresas e inversión</span>
+    <h3>Eiffage compra Suris en Barcelona y Derichebourg se extiende por Asturias</h3>
+    <div class="ctx"><span class="ctx-l">Contexto</span><p>Las empresas francesas siguen viendo España como un mercado de crecimiento. Según el barómetro de la Cámara de Comercio Franco-Española de Madrid publicado en marzo, el 60,5 % de las empresas francesas implantadas en España preveía aumentar su inversión en 2026. Nuestra edición del 5 de diciembre ya señalaba varias compras de pymes españolas.</p></div>
+    <p class="sum">El 14 de diciembre, Eiffage (grupo francés de construcción) anunció, a través de su filial Eiffage Énergie Systèmes, la adquisición del 100 % de Suris, empresa barcelonesa centenaria de instalaciones eléctricas, de climatización y mecánicas: 85,8 M€ de facturación en 2025 y más de 300 empleados. La operación apunta a Cataluña y a los centros de datos, y queda sujeta a la autorización de las autoridades europeas de competencia; no se ha comunicado el precio. El 11 de diciembre, Derichebourg España compró Daniel González Riestra, recicladora de metales ferrosos con sede en Gijón. En sentido contrario, el grupo valenciano Fermax, respaldado por el fondo Ardian, anunció el 27 de noviembre la compra de la francesa Noralsy.</p>
+    <p class="src">Fuentes: <a href="https://www.ideal-investisseur.fr/actions-b/eiffage-annonce-le-rachat-de-suris-858-m-de-chiffre-daffaires-pour-se-renforcer-en-catalogne/31657.html" target="_blank" rel="noopener">Ideal Investisseur, compra de Suris por Eiffage</a>, <a href="https://www.webdisclosure.com/press-release/eiffage-epa-fgr-eiffage-renforce-sa-presence-en-espagne-avec-lacquisition-de-la-societe-suris-ofMvjVaNMy2" target="_blank" rel="noopener">Eiffage, comunicado (WebDisclosure)</a>, <a href="https://www.boursorama.com/bourse/actualites/derichebourg-espana-filiale-du-groupe-derichebourg-poursuit-son-developpement-en-espagne-avec-l-acquisition-de-la-societe-daniel-gonzalez-riestra-dans-les-asturies-fdfd110340992421037360db11707a1c" target="_blank" rel="noopener">Boursorama, Derichebourg España</a>, <a href="https://techma.bakertilly.es/en/operaciones-de-ma-tecnologico-destacadas-en-espana-analisis-noviembre-2026/" target="_blank" rel="noopener">Baker Tilly, M&amp;A tecnológico en España (Fermax)</a>, <a href="https://es.investing.com/news/stock-market-news/mas-del-60--de-las-empresas-francesas-en-espana-preve-aumentar-su-inversion-durante-2026-3581781" target="_blank" rel="noopener">EFE / Investing, barómetro de la Cámara de Comercio Franco-Española</a></p>
+  </div>
+  <aside class="lecture"><h4>Lectura Rilamax</h4><p>Las dos compras francesas recaen sobre empresas de servicios y reciclaje con fuerte arraigo local, poco expuestas al comercio exterior. Un empresario español que estudie vender a un grupo francés debería contrastar el precio con los márgenes de una pyme cuyos costes salariales suben, con una base máxima de cotización un 4,7 % más alta. La operación de Fermax recuerda que el flujo va en los dos sentidos.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag es">Política y sociedad</span>
+    <h3>España: las Cortes se constituyen el 23 de diciembre y la investidura de Feijóo se espera en enero</h3>
+    <div class="ctx"><span class="ctx-l">Contexto</span><p>Las elecciones generales del 29 de noviembre dieron al PP y a Vox, juntos, la mayoría absoluta, algo que el centroderecha no había alcanzado por sí solo desde 2011. El Gobierno de Pedro Sánchez despacha los asuntos ordinarios y el país funciona con un presupuesto prorrogado.</p></div>
+    <p class="sum">El PP (132 escaños) y Vox (52) suman 184, frente a los 176 necesarios para la mayoría absoluta. Las dos cámaras se constituyen el 23 de diciembre; después el rey consultará a los grupos, la semana del 28 de diciembre según el PP, y el debate de investidura se espera en enero, sin fecha fijada. Entretanto, el Gobierno en funciones se reúne el 21 de diciembre para decidir la prórroga del escudo anticrisis (bonificación de 20 céntimos en los carburantes, bono social eléctrico), cuyo coste acumulado supera los 12.000 M€ según el propio Gobierno; el PP le ha pedido que no comprometa gasto nuevo. El PP prevé un presupuesto de 2027 en primavera y uno de 2028 en otoño. En Francia, la ley de finanzas está aprobada pero aún no promulgada.</p>
+    <p class="src">Fuentes: <a href="https://www.estrelladigital.es/espana/pp-vox-ocho-dias-pactar-programa-cortes-23-diciembre-tellado-garriga-ppe/20261215071500455157.html" target="_blank" rel="noopener">Estrella Digital, PP y Vox a ocho días de las Cortes</a>, <a href="https://www.elboletin.com/feijoo-situa-su-investidura-despues-de-reyes-y-acelera-el-pacto-de-gobierno-con-vox/" target="_blank" rel="noopener">El Boletín, calendario de investidura de Feijóo</a>, <a href="https://elfolio.es/pp-acelera-el-pacto-con-vox/" target="_blank" rel="noopener">El Folio, presupuestos de 2027 y 2028 del PP</a>, <a href="https://www.que.es/2026/12/18/prorroga-bono-social-electrico-invierno/" target="_blank" rel="noopener">Que.es, prórroga del escudo social</a>, <a href="https://www.estrelladigital.es/espana/sanchez-consejo-ministros-funciones-pensiones-decretos-diputacion-permanente-22-diciembre/20261215063000455155.html" target="_blank" rel="noopener">Estrella Digital, Consejo de Ministros del 15 de diciembre</a></p>
+  </div>
+  <aside class="lecture"><h4>Lectura Rilamax</h4><p>El calendario fiscal español de 2027 depende de un acuerdo de gobierno que no está escrito. Las empresas trabajarán con las reglas de 2026 al menos hasta la primavera. Un inversor debería valorar dos escenarios: mantenimiento o retirada de los decretos anticrisis, con efecto directo sobre los costes de energía y transporte. El contenido fiscal del acuerdo PP-Vox está por confirmar en el propio texto.</p></aside>
+</article>
+  </section>
+
+  <section id="es-agenda">
+    <h2>A vigilar en las próximas semanas</h2>
+    <ul class="agenda"><li><span class="when">21 de diciembre de 2026</span><span class="what">España: último Consejo de Ministros del Gobierno en funciones; decisión sobre la prórroga del escudo anticrisis (bonificación de carburantes, bono social eléctrico).</span></li><li><span class="when">22 de diciembre de 2026</span><span class="what">España: reunión de la Diputación Permanente, que debe examinar varios decretos-leyes, entre ellos la revalorización de las pensiones.</span></li><li><span class="when">23 de diciembre de 2026</span><span class="what">España: constitución de las Cortes y elección de las mesas de las dos cámaras; entrada en vigor de la subida de los tipos oficiales del BCE.</span></li><li><span class="when">Antes del 31 de diciembre de 2026</span><span class="what">Francia: decisión del Consejo Constitucional y publicación en el Journal officiel (diario oficial francés) de la ley de finanzas de 2027.</span></li><li><span class="when">Enero de 2027</span><span class="what">España: debate de investidura de Alberto Núñez Feijóo, sin fecha fijada por ahora.</span></li></ul>
+  </section>
+
+  
+  <section id="es-glosario">
+    <h2>Las siglas de esta edición</h2>
+    <dl class="glossary"><div><dt>49.3</dt><dd>Artículo 49, apartado 3, de la Constitución francesa: el Gobierno compromete su responsabilidad y el texto se considera aprobado sin votación, salvo que prospere una moción de censura.</dd></div><div><dt>Accise</dt><dd>Impuesto especial francés sobre los carburantes, fijado por litro. En 2026 es de 0,61 € por litro de gasóleo, frente a una media de 0,39 € en la Unión Europea.</dd></div><div><dt>CMP</dt><dd>Commission mixte paritaire: reunión de siete diputados y siete senadores franceses encargada de buscar un texto común cuando las dos cámaras no coinciden sobre un proyecto de ley.</dd></div><div><dt>Consejo Constitucional</dt><dd>Conseil constitutionnel: órgano francés que controla la conformidad de las leyes con la Constitución antes de su promulgación; puede validarlas, censurarlas en parte o exigir cambios.</dd></div><div><dt>Insee</dt><dd>Institut national de la statistique et des études économiques: instituto estadístico francés, equivalente al INE español. Publica la inflación, el PIB, el paro y las notas de coyuntura.</dd></div><div><dt>LMNP</dt><dd>Loueur en meublé non professionnel: régimen fiscal del particular que alquila viviendas amuebladas y puede amortizar el inmueble en régimen real; el presupuesto de 2027 limita esa amortización.</dd></div><div><dt>PASS</dt><dd>Plafond annuel de la Sécurité sociale: techo anual de la Seguridad Social francesa (48.900 € en 2027), que sirve de referencia a varias cotizaciones y prestaciones.</dd></div><div><dt>Weekly Oil Bulletin</dt><dd>Boletín petrolero semanal de la Comisión Europea: precios medios de los carburantes, impuestos incluidos, en cada Estado miembro.</dd></div></dl>
+  </section>
+  
+
+  <section class="cta">
+    <p>El Boletín Rilamax se publica cada sábado: lo esencial de la economía, las finanzas y la política entre Francia y España, con nuestra lectura.</p>
+    <a class="btn" href="https://www.linkedin.com/newsletters/7512089067354890240/" target="_blank" rel="noopener">Suscribirse en LinkedIn</a>
+  </section>
+
+  
+  <section id="es-archivo" class="archive">
+    <h2>Ediciones anteriores</h2>
+    <ul><li><a href="/ediciones/2026-12-05/">N° 10 — Madrid gira a la derecha: qué cambiaría el programa PP-Vox y cómo se compara con Francia</a><span>2026-12-05</span></li><li><a href="/ediciones/2026-11-28/">N° 9 — «Solo por un año»: los impuestos de urgencia que París y Madrid ya no saben quitar</a><span>2026-11-28</span></li><li><a href="/ediciones/2026-11-21/">N° 8 — Transparencia salarial: España decreta, Francia espera al Senado</a><span>2026-11-21</span></li><li><a href="/ediciones/2026-11-14/">N° 7 — Salario mínimo: Francia subvenciona las cotizaciones, España deja la subida al empleador</a><span>2026-11-14</span></li><li><a href="/ediciones/2026-11-07/">N° 6 — Regularización en España: medio millón de afiliados, un efecto macroeconómico limitado</a><span>2026-11-07</span></li><li><a href="/ediciones/2026-10-31/">N° 5 — Ganar unas elecciones no es una licencia de piloto</a><span>2026-10-31</span></li><li><a href="/ediciones/2026-10-24/">N° 4 — Disturbios e inundaciones: dos modelos para pagar un riesgo que se desboca</a><span>2026-10-24</span></li><li><a href="/ediciones/2026-10-17/">N° 3 — Inflación: España crece más deprisa que Francia, pero se encarece más deprisa</a><span>2026-10-17</span></li><li><a href="/ediciones/2026-10-10/">N° 2 — Energía: lo que Francia saca de sus campos y España deja escapar</a><span>2026-10-10</span></li><li><a href="/ediciones/2026-10-03/">N° 1 — Vivienda en España: un déficit de oferta que los decretos no abordaban y unas zonas tensionadas puestas a prueba por los datos</a><span>2026-10-03</span></li></ul>
+  </section>
+  
+</main>
+
+<footer class="wrap"><p>El Boletín Rilamax lo publica RILAMAX 2025 SL. Los resúmenes son de elaboración propia a partir de las fuentes citadas. Las lecturas Rilamax son análisis generales y no constituyen asesoramiento de inversión personalizado. Seguimiento y redacción asistidos por IA. Selección, verificación y análisis: Jean Marc Pavia.</p></footer>
+</div>
+
+
+<script>
+(function(){
+  var titles={fr:"Le Bulletin Rilamax \u2014 N\u00b0 11",es:"El Bolet\u00edn Rilamax \u2014 N.\u00ba 11"};
+  function setLang(l){
+    document.querySelectorAll('.edition').forEach(function(e){e.hidden=e.dataset.lang!==l});
+    document.querySelectorAll('.langs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});
+    document.documentElement.lang=l; document.title=titles[l];
+    try{localStorage.setItem('rilamax-lang',l)}catch(e){}
+  }
+  document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.set);window.scrollTo(0,0)})});
+  var p=new URLSearchParams(location.search).get('lang'); var saved=null;
+  try{saved=localStorage.getItem('rilamax-lang')}catch(e){}
+  var l=(p==='es'||p==='fr')?p:saved; if(l==='es'||l==='fr') setLang(l);
+  // Detalle del gráfico de mix al pasar el ratón, tocar o enfocar un segmento
+  document.querySelectorAll('figure.mix').forEach(function(fig){
+    var info=fig.querySelector('.mix-info'); if(!info) return;
+    fig.querySelectorAll('.seg').forEach(function(sg){
+      function show(){fig.querySelectorAll('.seg').forEach(function(x){x.classList.remove('on')});sg.classList.add('on');info.textContent=sg.getAttribute('data-tip');info.classList.add('act')}
+      sg.addEventListener('mouseenter',show);sg.addEventListener('focus',show);sg.addEventListener('click',show);
+    });
+    fig.addEventListener('mouseleave',function(){fig.querySelectorAll('.seg').forEach(function(x){x.classList.remove('on')});info.textContent=info.getAttribute('data-default');info.classList.remove('act')});
+  });
+  // Animación de los gráficos al aparecer en pantalla
+  try{
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(!reduce&&'IntersectionObserver' in window){
+      var charts=document.querySelectorAll('figure.chart');
+      charts.forEach(function(c){c.classList.add('pre')});
+      var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}})},{threshold:.35});
+      charts.forEach(function(c){io.observe(c)});
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
