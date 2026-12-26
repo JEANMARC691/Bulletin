@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le Bulletin Rilamax — N° 11</title>
+<meta name="description" content="De quatre à trois : ce que l&#39;Espagne dit, et ne dit pas, du rachat de SFR">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Le Bulletin Rilamax">
+<meta property="og:title" content="Le Bulletin Rilamax N° 11 · De quatre à trois : ce que l&#39;Espagne dit, et ne dit pas, du rachat de SFR">
+<meta property="og:description" content="Le 19 décembre, Bouygues Telecom, Free et Orange ont signé l&#39;accord engageant pour racheter SFR à 20,35 Md€. Orange plaide que l&#39;Espagne, où il a fusionné avec MásMóvil, prouve que le passage à trois grands opérateurs ne fait pas monter les prix. Les données espagnoles disponibles autorisent une réponse plus nuancée.">
+<meta property="og:image" content="https://bulletin.rilamax.com/portada.png">
+<meta property="og:url" content="https://bulletin.rilamax.com/ediciones/2026-12-26/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --paper:#F5F7FA; --surface:#FFFFFF; --ink:#16233D; --muted:#5A6478; --rule:#D9DEE7;
+  --fr:#2F4FA8; --fr-soft:#E7ECF8; --es:#B5751A; --es-soft:#F8EEDD;
+  --note:#1F5C55; --note-soft:#E4F0EE;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#121A2B; --surface:#1A2438; --ink:#E8ECF3; --muted:#A3ADC0; --rule:#2E3A52;
+    --fr:#8FA8F0; --fr-soft:#22305A; --es:#E5AE5C; --es-soft:#3A2D18;
+    --note:#7FCBC0; --note-soft:#173532;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#121A2B; --surface:#1A2438; --ink:#E8ECF3; --muted:#A3ADC0; --rule:#2E3A52;
+  --fr:#8FA8F0; --fr-soft:#22305A; --es:#E5AE5C; --es-soft:#3A2D18;
+  --note:#7FCBC0; --note-soft:#173532;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--fr);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+.serif{font-family:"Literata",Georgia,serif}
+
+/* Masthead */
+.mast{padding:2.5rem 0 1.75rem}
+.bridge{display:flex;align-items:center;gap:.75rem;color:var(--muted);font-size:.9rem}
+.bridge .line{flex:1;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--fr) 0 50%,var(--es) 50% 100%)}
+h1{font-family:"Literata",Georgia,serif;font-weight:700;font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.05;letter-spacing:-.02em;margin:1rem 0 .5rem}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;color:var(--muted);font-size:.95rem}
+
+/* Sommaire */
+.toc{position:sticky;top:0;z-index:5;background:var(--paper);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.toc ul{list-style:none;margin:0;padding:.6rem 0;display:flex;gap:1.25rem;overflow-x:auto;white-space:nowrap;font-size:.92rem}
+.toc a{text-decoration:none;color:var(--muted)}
+.toc a:hover{color:var(--ink)}
+
+section{padding:2.75rem 0;border-bottom:1px solid var(--rule)}
+h2{font-family:"Literata",Georgia,serif;font-size:1.75rem;line-height:1.2;margin:0 0 1.25rem}
+.lede{color:var(--muted);margin:-.75rem 0 1.5rem;max-width:62ch}
+
+/* Edito */
+.edito{display:grid;grid-template-columns:1fr;gap:2rem}
+@media(min-width:780px){.edito{grid-template-columns:1.7fr 1fr}}
+.edito .body p{font-family:"Literata",Georgia,serif;font-size:1.1rem;line-height:1.75;margin:0 0 1rem;max-width:62ch}
+.edito .sign{font-size:.92rem;color:var(--muted)}
+.keys{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:1.4rem 1.5rem;align-self:start}
+.keys h3{margin:0 0 .8rem;font-size:1rem}
+.keys ol{margin:0;padding-left:1.2rem}
+.keys li{margin:0 0 .6rem}
+
+/* Chiffres */
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.fig{background:var(--surface);border:1px solid var(--rule);border-top:4px solid var(--c);border-radius:4px 4px 10px 10px;padding:1.1rem 1.25rem}
+.fig.fr{--c:var(--fr)} .fig.es{--c:var(--es)}
+.fig strong{display:block;font-family:"Literata",Georgia,serif;font-size:2.2rem;line-height:1.05;color:var(--c)}
+.fig span{display:block;margin-top:.5rem;font-size:.93rem}
+.fig small{display:block;margin-top:.4rem;color:var(--muted);font-size:.8rem}
+
+/* Dossier */
+.dossier .intro{font-family:"Literata",Georgia,serif;font-size:1.1rem;line-height:1.75;max-width:66ch;margin:0 0 1.75rem}
+.cols{display:grid;grid-template-columns:1fr;gap:1rem;margin-bottom:1.5rem}
+@media(min-width:780px){.cols{grid-template-columns:repeat(3,1fr)}}
+.col{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:1.2rem 1.3rem}
+.col h3{margin:0 0 .6rem;font-size:1.02rem}
+.col ul{margin:0;padding-left:1.1rem}
+.col li{margin:0 0 .55rem;font-size:.95rem}
+
+/* Items */
+.country-head{display:flex;align-items:center;gap:.75rem;margin:0 0 .5rem}
+.country-head .bar{width:28px;height:6px;border-radius:3px;background:var(--c)}
+.country-head.fr{--c:var(--fr)} .country-head.es{--c:var(--es)}
+.item{display:grid;grid-template-columns:1fr;gap:1rem 2.5rem;padding:1.75rem 0;border-top:1px solid var(--rule)}
+.item:first-of-type{border-top:0}
+@media(min-width:780px){.item{grid-template-columns:1.5fr 1fr}}
+.tag{display:inline-flex;align-items:center;gap:.5rem;font-size:.86rem;font-weight:600;padding:.2rem .65rem;border-radius:6px}
+.tag.fr{background:var(--fr-soft);color:var(--fr)}
+.tag.es{background:var(--es-soft);color:var(--es)}
+.item h3{font-family:"Literata",Georgia,serif;font-size:1.35rem;line-height:1.25;margin:.7rem 0 .55rem;max-width:32ch}
+.item .sum{margin:0 0 .8rem;max-width:62ch}
+.src{font-size:.86rem;color:var(--muted)}
+.src a{color:var(--muted);text-underline-offset:3px}
+.lecture{align-self:start;background:var(--note-soft);border-left:3px solid var(--note);border-radius:0 10px 10px 0;padding:1.1rem 1.25rem}
+.lecture h4{margin:0 0 .45rem;font-size:.93rem;font-weight:600;color:var(--note)}
+.lecture p{margin:0;font-family:"Literata",Georgia,serif;font-size:1rem;line-height:1.65}
+
+/* Agenda */
+.agenda{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.agenda li{display:grid;grid-template-columns:8.5rem 1fr;gap:1rem;background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:1rem 1.2rem}
+@media(max-width:560px){.agenda li{grid-template-columns:1fr;gap:.25rem}}
+.agenda .when{font-weight:600}
+.agenda .what{max-width:62ch}
+
+/* CTA + footer */
+.cta{display:grid;grid-template-columns:1fr;gap:1.25rem;align-items:center}
+@media(min-width:780px){.cta{grid-template-columns:1.6fr 1fr}}
+.cta p{font-family:"Literata",Georgia,serif;font-size:1.1rem;margin:0;max-width:56ch}
+.btn{display:inline-block;text-align:center;text-decoration:none;font-weight:600;background:var(--ink);color:var(--paper);padding:.85rem 1.3rem;border-radius:10px}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.86rem}
+footer p{max-width:72ch;margin:0 0 .6rem}
+
+
+.titlerow{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.langs{display:inline-flex;border:1px solid var(--rule);border-radius:999px;padding:3px;background:var(--surface);margin-bottom:.6rem}
+.langs button{font:inherit;font-size:.88rem;font-weight:600;border:0;background:transparent;color:var(--muted);padding:.35rem .85rem;border-radius:999px;cursor:pointer}
+.langs button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.langs button:focus-visible{outline:2px solid var(--fr);outline-offset:2px}
+.edition[hidden]{display:none}
+
+.dfigs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:12px;overflow:hidden;margin:0 0 2.25rem}
+.dfigs div{background:var(--surface);padding:1.1rem 1.25rem}
+.dfigs strong{display:block;font-family:"Literata",Georgia,serif;font-size:1.9rem;line-height:1.1;color:var(--es)}
+.dfigs span{display:block;margin-top:.35rem;font-size:.9rem;color:var(--muted)}
+.longform{max-width:none}
+.longform>h3,.longform>p,.longform>.debate{max-width:68ch}
+.longform>figure{max-width:860px}
+.longform h3{font-family:"Literata",Georgia,serif;font-size:1.3rem;line-height:1.3;margin:2.25rem 0 .75rem}
+.longform h3:first-child{margin-top:0}
+.longform p{font-family:"Literata",Georgia,serif;font-size:1.06rem;line-height:1.78;margin:0 0 1.1rem}
+.chart{margin:1.5rem 0;padding:1.1rem 1.25rem;background:var(--surface);border:1px solid var(--rule);border-radius:10px}
+.bar-row{display:grid;grid-template-columns:9.5rem 1fr 5.5rem;align-items:center;gap:.75rem;margin:.45rem 0;font-size:.92rem}
+.bar-row .bar{display:block;height:14px;border-radius:7px;background:#D9DEE7;background:var(--rule);overflow:hidden}
+.bar-row .fill{display:block;height:14px;width:0;border-radius:7px;background:#B5751A;background:var(--es)}
+.bar-row .fill.c-muted{background:#5A6478;background:var(--muted)}
+.bar-row .fill.c-fr{background:#2F4FA8;background:var(--fr)}
+.bar-row .val{font-weight:600;text-align:right}
+.chart figcaption{margin-top:.6rem;font-size:.8rem;color:var(--muted)}
+@media(max-width:560px){.bar-row{grid-template-columns:1fr auto}.bar-row .bar{grid-column:1/-1;order:3}}
+.debate{margin:1.5rem 0;padding:1rem 1.25rem;border:1px dashed var(--rule);border-radius:10px}
+.debate h4,.watch h4{margin:0 0 .4rem;font-size:.95rem}
+.debate p,.watch p{margin:0;font-size:.97rem;font-family:"Public Sans",system-ui,sans-serif;line-height:1.6}
+.dossier .lecture{margin-top:2rem;max-width:none}
+.dossier .lecture p{font-size:1.06rem}
+.watch{margin:1.25rem 0;padding:1rem 1.25rem;background:var(--es-soft);border-radius:10px}
+.dossier .src{margin-top:1rem;line-height:1.7}
+
+.archive ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.archive a{text-underline-offset:3px}
+.archive li span{color:var(--muted);font-size:.9rem;margin-left:.5rem}
+.bar-row .fill.w1{width:1%}.bar-row .fill.w2{width:2%}.bar-row .fill.w3{width:3%}.bar-row .fill.w4{width:4%}.bar-row .fill.w5{width:5%}.bar-row .fill.w6{width:6%}.bar-row .fill.w7{width:7%}.bar-row .fill.w8{width:8%}.bar-row .fill.w9{width:9%}.bar-row .fill.w10{width:10%}.bar-row .fill.w11{width:11%}.bar-row .fill.w12{width:12%}.bar-row .fill.w13{width:13%}.bar-row .fill.w14{width:14%}.bar-row .fill.w15{width:15%}.bar-row .fill.w16{width:16%}.bar-row .fill.w17{width:17%}.bar-row .fill.w18{width:18%}.bar-row .fill.w19{width:19%}.bar-row .fill.w20{width:20%}.bar-row .fill.w21{width:21%}.bar-row .fill.w22{width:22%}.bar-row .fill.w23{width:23%}.bar-row .fill.w24{width:24%}.bar-row .fill.w25{width:25%}.bar-row .fill.w26{width:26%}.bar-row .fill.w27{width:27%}.bar-row .fill.w28{width:28%}.bar-row .fill.w29{width:29%}.bar-row .fill.w30{width:30%}.bar-row .fill.w31{width:31%}.bar-row .fill.w32{width:32%}.bar-row .fill.w33{width:33%}.bar-row .fill.w34{width:34%}.bar-row .fill.w35{width:35%}.bar-row .fill.w36{width:36%}.bar-row .fill.w37{width:37%}.bar-row .fill.w38{width:38%}.bar-row .fill.w39{width:39%}.bar-row .fill.w40{width:40%}.bar-row .fill.w41{width:41%}.bar-row .fill.w42{width:42%}.bar-row .fill.w43{width:43%}.bar-row .fill.w44{width:44%}.bar-row .fill.w45{width:45%}.bar-row .fill.w46{width:46%}.bar-row .fill.w47{width:47%}.bar-row .fill.w48{width:48%}.bar-row .fill.w49{width:49%}.bar-row .fill.w50{width:50%}.bar-row .fill.w51{width:51%}.bar-row .fill.w52{width:52%}.bar-row .fill.w53{width:53%}.bar-row .fill.w54{width:54%}.bar-row .fill.w55{width:55%}.bar-row .fill.w56{width:56%}.bar-row .fill.w57{width:57%}.bar-row .fill.w58{width:58%}.bar-row .fill.w59{width:59%}.bar-row .fill.w60{width:60%}.bar-row .fill.w61{width:61%}.bar-row .fill.w62{width:62%}.bar-row .fill.w63{width:63%}.bar-row .fill.w64{width:64%}.bar-row .fill.w65{width:65%}.bar-row .fill.w66{width:66%}.bar-row .fill.w67{width:67%}.bar-row .fill.w68{width:68%}.bar-row .fill.w69{width:69%}.bar-row .fill.w70{width:70%}.bar-row .fill.w71{width:71%}.bar-row .fill.w72{width:72%}.bar-row .fill.w73{width:73%}.bar-row .fill.w74{width:74%}.bar-row .fill.w75{width:75%}.bar-row .fill.w76{width:76%}.bar-row .fill.w77{width:77%}.bar-row .fill.w78{width:78%}.bar-row .fill.w79{width:79%}.bar-row .fill.w80{width:80%}.bar-row .fill.w81{width:81%}.bar-row .fill.w82{width:82%}.bar-row .fill.w83{width:83%}.bar-row .fill.w84{width:84%}.bar-row .fill.w85{width:85%}.bar-row .fill.w86{width:86%}.bar-row .fill.w87{width:87%}.bar-row .fill.w88{width:88%}.bar-row .fill.w89{width:89%}.bar-row .fill.w90{width:90%}.bar-row .fill.w91{width:91%}.bar-row .fill.w92{width:92%}.bar-row .fill.w93{width:93%}.bar-row .fill.w94{width:94%}.bar-row .fill.w95{width:95%}.bar-row .fill.w96{width:96%}.bar-row .fill.w97{width:97%}.bar-row .fill.w98{width:98%}.bar-row .fill.w99{width:99%}.bar-row .fill.w100{width:100%}
+
+.glossary{margin:0;display:grid;grid-template-columns:1fr;gap:.6rem}
+@media(min-width:780px){.glossary{grid-template-columns:1fr 1fr}}
+.glossary div{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:.9rem 1.1rem}
+.glossary dt{font-weight:600;color:var(--fr);margin:0 0 .2rem}
+.glossary dd{margin:0;font-size:.95rem;line-height:1.55}
+
+.chart-t{margin:0 0 .7rem;font-weight:600;font-size:.95rem}
+.bar-row .fill{transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.chart.pre .bar-row .fill,.chart.pre .seg{width:0 !important}
+.mix-row{display:grid;grid-template-columns:6.5rem 1fr;align-items:center;gap:.75rem;margin:.55rem 0;font-size:.92rem}
+.mix-bar{display:flex;height:30px;border-radius:7px;overflow:hidden;background:var(--rule)}
+.seg{display:flex;align-items:center;justify-content:center;height:100%;width:0;color:#fff;font-style:normal;font-size:.75rem;font-weight:600;position:relative;transition:width 1.2s cubic-bezier(.2,.7,.2,1);cursor:default;outline:none}
+.seg i{font-style:normal;white-space:nowrap;overflow:hidden}
+.seg:hover,.seg:focus{filter:brightness(1.12)}
+.mix-legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;margin-top:.75rem;font-size:.82rem;color:var(--muted)}
+.mix-legend b{display:inline-block;width:.8rem;height:.8rem;border-radius:3px;margin-right:.35rem;vertical-align:-1px}
+.k-nuclear{background:#6C4AB6}.k-fosil{background:#5A6478}.k-eolica{background:#2F8F83}.k-solar{background:#D9A21B}.k-hidro{background:#2F4FA8}.k-biomasa{background:#7A9A3A}.k-otros{background:#A3ADC0}
+.mix .chart.pre .seg{width:0}
+.seg[class*=" w"]{flex:none}
+.seg.w1{width:1%}.seg.w2{width:2%}.seg.w3{width:3%}.seg.w4{width:4%}.seg.w5{width:5%}.seg.w6{width:6%}.seg.w7{width:7%}.seg.w8{width:8%}.seg.w9{width:9%}.seg.w10{width:10%}.seg.w11{width:11%}.seg.w12{width:12%}.seg.w13{width:13%}.seg.w14{width:14%}.seg.w15{width:15%}.seg.w16{width:16%}.seg.w17{width:17%}.seg.w18{width:18%}.seg.w19{width:19%}.seg.w20{width:20%}.seg.w21{width:21%}.seg.w22{width:22%}.seg.w23{width:23%}.seg.w24{width:24%}.seg.w25{width:25%}.seg.w26{width:26%}.seg.w27{width:27%}.seg.w28{width:28%}.seg.w29{width:29%}.seg.w30{width:30%}.seg.w31{width:31%}.seg.w32{width:32%}.seg.w33{width:33%}.seg.w34{width:34%}.seg.w35{width:35%}.seg.w36{width:36%}.seg.w37{width:37%}.seg.w38{width:38%}.seg.w39{width:39%}.seg.w40{width:40%}.seg.w41{width:41%}.seg.w42{width:42%}.seg.w43{width:43%}.seg.w44{width:44%}.seg.w45{width:45%}.seg.w46{width:46%}.seg.w47{width:47%}.seg.w48{width:48%}.seg.w49{width:49%}.seg.w50{width:50%}.seg.w51{width:51%}.seg.w52{width:52%}.seg.w53{width:53%}.seg.w54{width:54%}.seg.w55{width:55%}.seg.w56{width:56%}.seg.w57{width:57%}.seg.w58{width:58%}.seg.w59{width:59%}.seg.w60{width:60%}.seg.w61{width:61%}.seg.w62{width:62%}.seg.w63{width:63%}.seg.w64{width:64%}.seg.w65{width:65%}.seg.w66{width:66%}.seg.w67{width:67%}.seg.w68{width:68%}.seg.w69{width:69%}.seg.w70{width:70%}.seg.w71{width:71%}.seg.w72{width:72%}.seg.w73{width:73%}.seg.w74{width:74%}.seg.w75{width:75%}.seg.w76{width:76%}.seg.w77{width:77%}.seg.w78{width:78%}.seg.w79{width:79%}.seg.w80{width:80%}.seg.w81{width:81%}.seg.w82{width:82%}.seg.w83{width:83%}.seg.w84{width:84%}.seg.w85{width:85%}.seg.w86{width:86%}.seg.w87{width:87%}.seg.w88{width:88%}.seg.w89{width:89%}.seg.w90{width:90%}.seg.w91{width:91%}.seg.w92{width:92%}.seg.w93{width:93%}.seg.w94{width:94%}.seg.w95{width:95%}.seg.w96{width:96%}.seg.w97{width:97%}.seg.w98{width:98%}.seg.w99{width:99%}.seg.w100{width:100%}
+
+.seg{cursor:pointer}
+.seg.on{filter:brightness(1.18);box-shadow:inset 0 0 0 2px rgba(255,255,255,.85)}
+.mix-info{margin:.7rem 0 0;padding:.5rem .75rem;border-radius:8px;background:var(--paper);font-size:.88rem;color:var(--muted);min-height:1.2em}
+.mix-info.act{color:var(--ink);font-weight:600;background:var(--fr-soft)}
+.cite{font-family:"Public Sans",system-ui,sans-serif;font-size:.78rem;color:var(--muted);white-space:normal}
+.cite a{color:var(--muted);text-underline-offset:2px}
+.illus{margin:1.6rem 0;padding:1.1rem 1.25rem;background:var(--surface);border:1px solid var(--rule);border-radius:10px}
+.illus figcaption,.cmp figcaption{margin-top:.6rem;font-size:.8rem;color:var(--muted);font-family:"Public Sans",system-ui,sans-serif}
+.cmp{margin:1.75rem 0;padding:1.1rem 1.25rem;background:var(--surface);border:1px solid var(--rule);border-radius:10px;max-width:none}
+.cmp-wrap{overflow-x:auto}
+.cmp table{width:100%;border-collapse:collapse;font-size:.88rem;font-family:"Public Sans",system-ui,sans-serif;min-width:560px}
+.cmp th,.cmp td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--rule);vertical-align:top}
+.cmp thead th{font-weight:600;color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.03em}
+.cmp thead th:nth-child(2){color:var(--fr)}.cmp thead th:nth-child(3){color:var(--es)}
+.cmp tbody th{font-weight:600}
+.cmp td{white-space:nowrap}
+.cmp td.src-cell{white-space:normal}
+.cmp td.src-cell .cite{font-size:.75rem}
+.longform .cmp,.longform .illus{max-width:none}
+
+.mix-info{font-family:"Public Sans",system-ui,sans-serif !important;font-size:.88rem !important;line-height:1.5 !important}
+.cmp td.src-cell{min-width:9rem}
+
+.lecture p+p{margin-top:.8rem}
+
+.ctx{margin:.2rem 0 .9rem;padding:.75rem 1rem;background:var(--paper);border:1px solid var(--rule);border-radius:8px;max-width:62ch}
+.ctx-l{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}
+.ctx p{margin:0;font-size:.95rem;line-height:1.6}
+.fig .cmp-o{display:block;margin-top:.45rem;font-style:normal;font-size:.85rem;font-weight:600;padding-top:.4rem;border-top:1px dashed var(--rule)}
+.fig .cmp-o.fr{color:var(--fr)}.fig .cmp-o.es{color:var(--es)}
+
+</style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="edition" data-lang="fr" lang="fr">
+<header class="mast">
+  <div class="wrap">
+    <div class="bridge"><span>France</span><span class="line" aria-hidden="true"></span><span>Espagne</span></div>
+    <div class="titlerow">
+      <h1>Le Bulletin Rilamax</h1>
+      <div class="langs" role="group" aria-label="Langue"><button type="button" data-set="fr" aria-pressed="true">FR</button><button type="button" data-set="es" aria-pressed="false">ES</button></div>
+    </div>
+    <div class="meta"><span>N° 11 · Semaine 52</span><span>Du 21 au 26 décembre 2026</span><span>Lecture : 18 minutes</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sommaire">
+  <div class="wrap"><ul>
+    <li><a href="#fr-edito">L&#39;édito</a></li>
+    <li><a href="#fr-cifras">Les chiffres</a></li>
+    <li><a href="#fr-dossier">Le dossier</a></li>
+    <li><a href="#fr-fr">France</a></li>
+    <li><a href="#fr-es">Espagne</a></li>
+    <li><a href="#fr-agenda">À surveiller</a></li>
+    <li><a href="#fr-glosario">Lexique</a></li>
+    <li><a href="/archivo/?lang=fr">Toutes les éditions</a></li>
+  </ul></div>
+</nav>
+
+<main class="wrap">
+  <section id="fr-edito">
+    <h2></h2>
+    <div class="edito">
+      <div class="body">
+        <p>camp en dit.</p>
+        <p class="sign">— Jean Marc, RILAMAX 2025</p>
+      </div>
+      <aside class="keys">
+        <h3>Les trois points à retenir</h3>
+        <ol><li>Les budgets français 2027 sont adoptés mais pas promulgués : la décision du Conseil constitutionnel est attendue avant le 31 décembre.</li><li>L&#39;Espagne entre en 2027 avec des comptes reconduits et une taxe bancaire prorogée, dont le produit sera encaissé en 2028.</li><li>Le précédent espagnol ne tranche pas le débat sur le rachat de SFR, dont l&#39;examen ne s&#39;achèvera pas avant fin 2027.</li></ol>
+      </aside>
+    </div>
+  </section>
+
+  <section id="fr-cifras">
+    <h2>Les chiffres de la semaine</h2>
+    <div class="figs">
+      <div class="fig fr"><strong>20,35 Md€</strong><span>Valeur d&#39;entreprise de SFR dans l&#39;accord engageant signé le 19 décembre par Bouygues Telecom, Free et Orange, avec 750 M€ versés d&#39;avance.</span><em class="cmp-o es">Espagne : Orange a payé 4,25 Md€ pour les 50 % restants de MasOrange (opération finalisée le 8 juin 2026, communiqué Orange).</em><small>Communiqué commun Bouygues Telecom, Free-groupe Iliad, Orange</small></div><div class="fig fr"><strong>753 M€</strong><span>Économie budgétaire attendue en 2027 de la résiliation des contrats solaires S06 et S10, selon l&#39;amendement du gouvernement à l&#39;article 82 de la loi de finances.</span><em class="cmp-o es">Espagne : 1.371 M€ de condamnations issues d&#39;arbitrages sur les coupes rétroactives dans les renouvelables (AIReF, 15 avril 2026).</em><small>Amendement du gouvernement au PLF 2027, analyse du cabinet Gossement Avocats</small></div><div class="fig fr"><strong>48 060 €</strong><span>Plafond annuel de la Sécurité sociale 2026, qui deviendrait la limite d&#39;exonération d&#39;impôt des indemnités de rupture (jusqu&#39;à 288 360 € pour un licenciement aujourd&#39;hui).</span><em class="cmp-o es">Espagne : pas de donnée comparable fiable publiée cette semaine, le régime d&#39;exonération des indemnités de licenciement étant distinct.</em><small>Loi de finances 2027, article 2 (saisine du Conseil constitutionnel du 21 décembre)</small></div><div class="fig es"><strong>332 032 M€</strong><span>Recettes fiscales espagnoles cumulées de janvier à novembre 2026, en hausse de 10,2 % sur un an et déjà supérieures aux 325 356 M€ de l&#39;ensemble de 2025.</span><em class="cmp-o fr">France : pas de chiffre comparable publié cette semaine ; la loi de finances 2027 n&#39;est pas encore promulguée.</em><small>Agencia Tributaria (AEAT), rapport du 23 décembre</small></div><div class="fig es"><strong>42 549 M€</strong><span>Produit de l&#39;impôt sur les sociétés en Espagne de janvier à novembre 2026, en hausse de 18,4 % sur un an.</span><em class="cmp-o fr">France : la surtaxe exceptionnelle d&#39;IS des grands groupes est prolongée en 2027, réduite de 30 % par rapport à 2026 (Sénat, loi de finances 2027).</em><small>Agencia Tributaria (AEAT), rapport du 23 décembre</small></div><div class="fig es"><strong>+0,7 %</strong><span>Croissance du PIB espagnol au troisième trimestre 2026, révisée d&#39;un dixième à la hausse ; +2,7 % sur un an, avec 2,7 points apportés par la demande intérieure.</span><em class="cmp-o fr">France : −0,2 % au troisième trimestre (Insee, 27 novembre).</em><small>INE (institut national de la statistique espagnol), 23 décembre</small></div>
+    </div>
+  </section>
+
+  
+  <section id="fr-dossier" class="dossier">
+    <h2>Le dossier : De quatre à trois : ce que l&#39;Espagne dit, et ne dit pas, du rachat de SFR</h2>
+    <p class="intro">Le 19 décembre, Bouygues Telecom, Free et Orange ont signé l&#39;accord engageant pour racheter SFR à 20,35 Md€. Orange plaide que l&#39;Espagne, où il a fusionné avec MásMóvil, prouve que le passage à trois grands opérateurs ne fait pas monter les prix. Les données espagnoles disponibles autorisent une réponse plus nuancée.</p>
+    <div class="dfigs"><div><strong>20,35 Md€</strong><span>valeur d&#39;entreprise de SFR ; Orange en financerait 27 %, soit environ 5,5 Md€</span></div><div><strong>4,25 Md€</strong><span>prix payé par Orange pour les 50 % restants de MasOrange, en juin 2026</span></div><div><strong>85,4 %</strong><span>part des lignes mobiles espagnoles détenue par Movistar, Vodafone et MasOrange en juillet 2026 (98,2 % avec Digi)</span></div><div><strong>35 € contre 48 €</strong><span>panier mensuel box fibre et forfait mobile 5G, France contre Espagne, en septembre 2026</span></div></div>
+    <div class="longform">
+      
+        
+        <h3>1. Une opération signée, un feu vert attendu fin 2027</h3>
+        <p>Le consortium a remis une offre indicative le 17 avril 2026, puis signé un protocole le 6 juin. Le prix est passé de 17 Md€ à l&#39;automne 2025 à 20,35 Md€ en valeur d&#39;entreprise. La répartition reste de 42 % pour Bouygues Telecom, 31 % pour Free-groupe Iliad et 27 % pour Orange, soit environ 5,5 Md€ pour ce dernier. Le contrat de cession a été signé le 19 décembre, avec 750 M€ versés d&#39;avance, et un accord social garantit un emploi aux 8 000 salariés du périmètre. SFR compte environ 25 millions d&#39;abonnés.</p><p>Le contrôle des concentrations revient à l&#39;Autorité de la concurrence française, à qui la Commission européenne a renvoyé le dossier le 15 juillet. Elle a annoncé une instruction d&#39;au moins 18 mois, donc pas de décision avant la fin de 2027. Son président, Benoît Cœuré, avait jugé en juin que l&#39;opération « ne va pas de soi », sans conclure d&#39;avance qu&#39;un marché à trois serait anticoncurrentiel.</p>
+        
+        
+        
+      
+        
+        <h3>2. Le précédent espagnol : trois grands et un quatrième qui monte</h3>
+        <p>En Espagne, la Commission européenne a autorisé le 20 février 2024 le rapprochement d&#39;Orange et de MásMóvil, devenu MasOrange. Orange en a pris le contrôle total le 8 juin 2026 en rachetant, pour 4,25 Md€, les 50 % détenus par le véhicule des fonds KKR, Cinven et Providence. MasOrange comptait alors 26 millions de clients mobiles. En juillet 2026, selon la CNMC (le régulateur espagnol des marchés et de la concurrence), Movistar, Vodafone et MasOrange détenaient 85,4 % des lignes mobiles. Avec Digi, l&#39;opérateur d&#39;origine roumaine, la part cumulée montait à 98,2 %.</p><p>L&#39;écart, d&#39;environ 12,8 points, revient à Digi. Le portage de numéros le montre : en juillet, Movistar et Digi affichent un solde net positif, tandis que Vodafone, MasOrange et l&#39;ensemble des opérateurs virtuels sont négatifs. Digi a grandi pendant et après la fusion en ciblant les clients sensibles au prix. En pratique, l&#39;Espagne compte donc quatre acteurs principaux, et non trois.</p>
+        
+<figure class="chart" aria-label="Part des lignes mobiles en Espagne en juillet 2026 : trois grands opérateurs 85,4 %, Digi 12,8 %, autres 1,8 %">
+  
+  <div class="bar-row"><span class="lbl">Movistar + Vodafone + MasOrange</span><span class="bar"><span class="fill w100 c-es"></span></span><span class="val">85,4 %</span></div><div class="bar-row"><span class="lbl">Digi (écart calculé)</span><span class="bar"><span class="fill w15 c-es"></span></span><span class="val">≈ 12,8 %</span></div><div class="bar-row"><span class="lbl">Autres, dont virtuels (écart calculé)</span><span class="bar"><span class="fill w2 c-es"></span></span><span class="val">≈ 1,8 %</span></div>
+  <figcaption>Espagne, juillet 2026, part des lignes mobiles. Source : CNMC (Digi et autres : écarts calculés à partir des 85,4 % et 98,2 % publiés).</figcaption>
+</figure>
+
+        
+        
+      
+        
+        <h3>3. Les prix : deux lectures qui s&#39;opposent</h3>
+        <p>Christel Heydemann, directrice générale d&#39;Orange, affirme que les modèles d&#39;experts prévoyaient en Espagne une hausse de 10 % et que les prix ont reculé d&#39;environ 10 %. L&#39;affirmation émane d&#39;une partie prenante et nous n&#39;avons pas trouvé de mesure indépendante équivalente. À l&#39;inverse, le comparateur Kelisto relevait au moment de la fusion, en 2024, que les offres fibre et mobile les moins chères de MasOrange s&#39;établissaient à 48 € par mois, soit 28,8 % au-dessus de la moyenne, et que trois marques du groupe avaient augmenté leurs tarifs jusqu&#39;à 6,7 % en début d&#39;année.</p><p>La comparaison franco-espagnole ajoute une pièce au dossier. Dans un panier mesuré en septembre 2026 par une étude des opérateurs, une box fibre avec télévision et un forfait mobile 5G de 100 Go coûtent 35 € par mois en France contre 48 € en Espagne, environ un quart de moins. L&#39;étude est partielle : elle exclut les promotions et ajuste le pouvoir d&#39;achat, et la facture moyenne d&#39;une box relevée par l&#39;Arcep (le régulateur français des télécoms) avoisine 45 €. Le marché le moins cher est aujourd&#39;hui celui qui compte quatre opérateurs, sans que l&#39;on puisse en déduire un lien de cause à effet.</p>
+        
+<figure class="chart" aria-label="Prix mensuels d&#39;une box fibre avec télévision et d&#39;un forfait mobile 5G de 100 Go en France et en Espagne">
+  
+  <div class="bar-row"><span class="lbl">Box fibre + TV, France</span><span class="bar"><span class="fill w73 c-es"></span></span><span class="val">27 €</span></div><div class="bar-row"><span class="lbl">Box fibre + TV, Espagne</span><span class="bar"><span class="fill w100 c-es"></span></span><span class="val">37 €</span></div><div class="bar-row"><span class="lbl">Mobile 5G 100 Go, France</span><span class="bar"><span class="fill w22 c-es"></span></span><span class="val">8 €</span></div><div class="bar-row"><span class="lbl">Mobile 5G 100 Go, Espagne</span><span class="bar"><span class="fill w30 c-es"></span></span><span class="val">11 €</span></div>
+  <figcaption>France et Espagne, septembre 2026, euros par mois, hors promotions, ajusté du pouvoir d&#39;achat. Source : étude des opérateurs relayée par JeChange.</figcaption>
+</figure>
+
+        
+        
+        <div class="debate"><h4>Le débat</h4><p>Pour les partisans de l&#39;opération, un marché à trois opérateurs complété par des opérateurs virtuels peut rester concurrentiel, et la consolidation finance les investissements dans la fibre et la 5G. Les opposants objectent que moins d&#39;acteurs donne davantage de pouvoir de marché à ceux qui restent, et qu&#39;un exemple espagnol, où Digi a joué le rôle de challenger, ne se transpose pas mécaniquement. Aucune autorité n&#39;a chiffré l&#39;effet du rachat sur les prix. Certains forfaits mobiles et internet ont été relevés cet automne jusqu&#39;à 5 € par mois selon Génération NT, sans lien de cause établi avec l&#39;opération.</p></div>
+        
+      
+        
+        <h3>4. Ce qui diffère entre Paris et Madrid</h3>
+        <p>La Commission européenne a adopté le 7 décembre de nouvelles lignes directrices sur les concentrations, qui pèsent davantage l&#39;investissement, l&#39;échelle et la résilience à côté des effets sur les prix. Elles s&#39;appliquent aux opérations notifiées à Bruxelles à partir du 1er janvier 2027. Le dossier SFR, renvoyé à Paris, ne relève pas de ce cadre, mais l&#39;état d&#39;esprit de Bruxelles pèsera sur la discussion. En Espagne, Digi a joué le rôle de quatrième acteur après la fusion. En France, rien de tel n&#39;est annoncé : l&#39;Autorité pourrait assortir son accord de remèdes dont le contenu n&#39;est pas connu, et les opérateurs virtuels hébergés sur le réseau de SFR, comme Prixtel ou Syma, dépendront de la suite. La migration des abonnés prendrait environ 30 mois après la réalisation.</p>
+        
+        
+        
+      
+        
+        <h3>5. Ce qu&#39;il faut observer jusqu&#39;à la décision</h3>
+        <p>Deux séries de données éclaireront la suite : les tarifs de détail français à partir de janvier et les statistiques mensuelles de la CNMC sur la portabilité en Espagne. L&#39;Arcep rendra aussi un avis à l&#39;Autorité avant sa décision.</p>
+        
+        
+        
+      
+    </div>
+    <aside class="lecture"><h4>Lecture Rilamax</h4><p>Le dossier espagnol sert aux deux camps et ne tranche pour aucun. L&#39;Espagne n&#39;a pas connu un marché à trois : elle compte quatre acteurs principaux, dont un challenger qui a pris près de 13 % des lignes, et ses prix restent supérieurs aux prix français. Un investisseur devrait valoriser deux scénarios : un feu vert sans remède substantiel, favorable aux marges des trois acheteurs, ou des remèdes qui recréent un quatrième acteur et réduisent les synergies. Orange porterait environ 5,5 Md€ de l&#39;achat de SFR après avoir payé 4,25 Md€ pour MasOrange en juin : son exposition à la discipline tarifaire des deux marchés se concentre. Les opérateurs virtuels hébergés chez SFR et les fournisseurs d&#39;infrastructures devraient suivre la phase de remèdes. Aucune décision n&#39;est attendue avant fin 2027, soit au moins douze mois de visibilité limitée.</p></aside>
+    <div class="watch"><h4>Ce que nous surveillerons</h4><p>Les tarifs français de janvier et les statistiques mensuelles de la CNMC sur Digi, puis l&#39;avis de l&#39;Arcep et la décision de l&#39;Autorité de la concurrence, attendus fin 2027 au plus tôt.</p></div>
+    <p class="src">Sources : <a href="https://natlawreview.com/press-releases/acquisition-sfr-bouygues-telecom-free-iliad-group-and-orange-sign-binding" target="_blank" rel="noopener">Natlawreview, communiqué commun du 19 décembre 2026</a>, <a href="https://www.telesatellite.com/actu/70481-rachat-de-sfr-bouygues-telecom-free-et-orange-signent-un-accord.html" target="_blank" rel="noopener">Télésatellite, accord engageant et accord social</a>, <a href="https://actualite-business.fr/article/sfr-rachat-bouygues-free-orange-20-milliards/" target="_blank" rel="noopener">Actualité Business, prix du rachat de SFR</a>, <a href="https://www.arcep.fr/mes-demarches-et-services/consommateurs/fiches-pratiques/rachat-de-sfr-quel-impact-sur-mon-abonnement-mobile-ou-internet-si-je-suis-client-de-sfr.html" target="_blank" rel="noopener">Arcep, fiche pratique sur le rachat de SFR</a>, <a href="https://www.lagazettefrance.fr/article/telecoms-a-quoi-ressemblerait-un-marche-a-trois-operateurs" target="_blank" rel="noopener">La Gazette France (AFP), marché à trois opérateurs</a>, <a href="https://www.orange.com/en/press-release/orange-devient-actionnaire-a-100-de-masorange-loperateur-leader-en-espagne-476438-476438" target="_blank" rel="noopener">Orange, communiqué sur MasOrange</a>, <a href="https://www.la-rem.eu/economie/telecoms-en-europe-la-concentration-agite-les-marches/" target="_blank" rel="noopener">La REM, concentration télécoms en Europe</a>, <a href="https://www.cnmc.es/prensa/datos-telecos-julio-20260923" target="_blank" rel="noopener">CNMC, statistiques télécoms de juillet 2026</a>, <a href="https://economia3.com/2026/05/26/753569-digi-movistar-vodafone-y-masorange-quien-gana-y-quien-pierde-cuota-en-la-nueva-teleco-espanola/" target="_blank" rel="noopener">Economía3, Digi et part de marché</a>, <a href="https://www.generation-nt.com/actualites/rachat-sfr-forfaits-augmentent-prix-2084061" target="_blank" rel="noopener">Génération NT, propos de la directrice d&#39;Orange et hausses de forfaits</a>, <a href="https://www.eleconomista.es/telecomunicaciones/noticias/12972150/09/24/masorange-pierde-mas-de-160000-clientes-de-moviles-en-apenas-cinco-meses-de-fusion.html" target="_blank" rel="noopener">El Economista, Kelisto et MasOrange</a>, <a href="https://www.jechange.fr/telecom/internet/news/box-forfait-mobile-35-euros-france-76-allemagne-138-etats-unis-etude-operateurs" target="_blank" rel="noopener">JeChange, étude des opérateurs sur les prix</a>, <a href="https://www.vernee.cc/prix-box-forfait-mobile-france-europe-etude-fft-2026/" target="_blank" rel="noopener">Vernee, limites du comparatif</a>, <a href="https://france.representation.ec.europa.eu/informations-et-evenements/informations/la-commission-adopte-de-nouvelles-lignes-directrices-de-lue-sur-les-concentrations-2026-12-07_fr" target="_blank" rel="noopener">Représentation de la Commission européenne en France, nouvelles lignes directrices</a>, <a href="https://www.jechange.fr/telecom/mobile/news/rachat-sfr-fin-2027-30-mois-transition-migration-abonnes-2030" target="_blank" rel="noopener">JeChange, calendrier du rachat de SFR</a>, <a href="https://comparateur.alloforfait.fr/" target="_blank" rel="noopener">Alloforfait, comparateur de forfaits</a></p>
+  </section>
+
+  <section id="fr-fr">
+    <div class="country-head fr"><span class="bar"></span><h2 style="margin:0">France</h2></div>
+    <article class="item">
+  <div>
+    <span class="tag fr">Fiscalité</span>
+    <h3>Loi de finances 2027 : dons de famille à 6 %, plafond sur les indemnités de départ, et le Conseil constitutionnel en dernier recours</h3>
+    <div class="ctx"><span class="ctx-l">Contexte</span><p>Le projet de loi de finances pour 2027 a été déposé le 1er octobre, rejeté par l&#39;Assemblée le 4 novembre, puis adopté par le Sénat le 9 décembre. La commission mixte paritaire (réunion de députés et de sénateurs chargée de trouver un texte commun) a échoué. Le gouvernement a donc engagé sa responsabilité en lecture définitive et les motions de censure ont été rejetées le 18 décembre.</p></div>
+    <p class="sum">Au moins six saisines du Conseil constitutionnel ont été déposées le 21 décembre, dont celle du Premier ministre, limitée à l&#39;article 2. Cet article plafonne à un plafond annuel de la Sécurité sociale (PASS, 48 060 € en 2026) l&#39;exonération d&#39;impôt des indemnités de rupture, dès les sommes perçues en 2026 ; un licenciement peut aujourd&#39;hui en exonérer jusqu&#39;à 288 360 €. Pour 2027, la loi fixe à 6 % le taux des dons d&#39;argent familiaux jusqu&#39;à 150 000 € et porte l&#39;exonération du don familial à 70 000 €, contre 31 865 €. Le pacte « Papin » relève à 1 M€ l&#39;abattement du dirigeant qui cède à ses salariés. En Espagne, Madrid bonifie de 99 % l&#39;impôt sur les donations en ligne directe : environ 124 € dus pour 100 000 € donnés à un enfant, sous réserve d&#39;un acte notarié (calculs de cabinets, 2026).</p>
+    <p class="src">Sources : <a href="https://www.legifiscal.fr/actualites-fiscales/4801-loi-finances-2027-6-saisines-conseil-constitutionnel-indemnites-rupture-premiere-ligne.html" target="_blank" rel="noopener">LégiFiscal, saisines du Conseil constitutionnel</a>, <a href="https://advizexperts.fr/loi-de-finances-2027/" target="_blank" rel="noopener">Advizexperts, état du texte</a>, <a href="https://jbbullet.notaires.fr/loi-de-finances-2027/" target="_blank" rel="noopener">Notaires, loi de finances 2027 et donations</a>, <a href="https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites" target="_blank" rel="noopener">NosParlementaires, saisines sur les indemnités</a>, <a href="https://taxdown.es/informacion-impuestos/impuesto-donaciones-madrid" target="_blank" rel="noopener">Taxdown, donations à Madrid</a>, <a href="https://calculadoraherencia.es/calculadora/donacion-padres-hijos-madrid" target="_blank" rel="noopener">Calculadora Herencia, donation de parents à enfants à Madrid</a></p>
+  </div>
+  <aside class="lecture"><h4>Lecture Rilamax</h4><p>Une famille franco-espagnole qui prépare une transmission devrait comparer deux scénarios : la fenêtre française de 2027, limitée à l&#39;année et à 150 000 €, et le régime de la communauté autonome du bénéficiaire, qui s&#39;applique en Espagne. Les dirigeants qui touchent une indemnité en 2026 devraient suivre la décision du Conseil sur l&#39;article 2, qui porte sur la rétroactivité.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag fr">Énergie</span>
+    <h3>Solaire : l&#39;État résilie 222 000 contrats d&#39;achat sans indemnisation ; l&#39;Espagne traîne encore ses coupes de 2013</h3>
+    <div class="ctx"><span class="ctx-l">Contexte</span><p>Entre 2006 et 2010, l&#39;État a signé avec des producteurs photovoltaïques des contrats d&#39;obligation d&#39;achat (dits S06 et S10) à tarif garanti pendant vingt ans, entre 40 et 60 centimes le kWh selon Que Choisir. Le gouvernement voulait d&#39;abord réviser les tarifs des grandes installations. Le Sénat a retiré toute résiliation le 6 décembre par 341 voix contre zéro, mais l&#39;amendement n° 1943 l&#39;a rétablie dans le texte adopté au 49.3.</p></div>
+    <p class="sum">Les contrats sont résiliés de plein droit au plus tard le 1er février 2027 pour les installations de 500 kWc (kilowatts-crête) et plus, le 1er juillet pour celles de 100 à 500 kWc, le 1er novembre pour les plus petites. Ces dernières pourront signer un nouveau contrat plafonné à 100 €/MWh. L&#39;économie attendue en 2027 est de 753 M€, et la résiliation ne justifie pas de récupérer les sommes déjà versées. Des députés socialistes et des sénateurs contestent le dispositif devant le Conseil constitutionnel. En Espagne, la réforme rétroactive de 2013-2014 a entraîné 52 plaintes devant le CIRDI (centre d&#39;arbitrage de la Banque mondiale), dont 29 sentences défavorables à l&#39;État, selon une étude relayée en août ; l&#39;AIReF évalue les condamnations à 1.371 M€ (avril 2026).</p>
+    <p class="src">Sources : <a href="https://www.les-energies-renouvelables.eu/article/actualites/reglementations/contrats-s06-s10-amendement-1943-resiliation-2027-2954/" target="_blank" rel="noopener">Les Énergies renouvelables, amendement n° 1943</a>, <a href="https://tecsol-quotidien.fr/s06-s10-le-gouvernement-depose-son-amendement-au-senat-plus-de-222-000-contrats-photovoltaiques-concernes/" target="_blank" rel="noopener">Tecsol Quotidien, amendement du gouvernement</a>, <a href="https://www.quechoisir.org/actualite-electricite-solaire-150-000-particuliers-menaces-de-perdre-leur-tarif-d-achat-garanti-par-l-etat-n179852/" target="_blank" rel="noopener">Que Choisir, contrats solaires S6 et S10</a>, <a href="https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites" target="_blank" rel="noopener">NosParlementaires, contenu des saisines</a>, <a href="https://www.eleconomista.es/energia/noticias/14034646/12/26/el-pp-exige-al-gobierno-conocer-la-factura-pendiente-de-los-laudos-por-el-recorte-a-las-renovables-que-aprobo-rajoy.html" target="_blank" rel="noopener">El Economista, factura pendiente de los laudos</a>, <a href="https://www.libertaddigital.com/libremercado/2026-08-07/la-inseguridad-juridica-por-los-impagos-de-las-renovables-ya-ha-costado-6-600-millones-al-tesoro-7446281/" target="_blank" rel="noopener">Libertad Digital, laudos renovables</a></p>
+  </div>
+  <aside class="lecture"><h4>Lecture Rilamax</h4><p>Un investisseur dans les renouvelables devrait valoriser deux scénarios : la validation par le Conseil constitutionnel, qui ferait de la résiliation sans indemnité un précédent, ou la censure. L&#39;exemple espagnol montre que le coût juridique d&#39;une modification rétroactive se compte en années et en centaines de millions d&#39;euros, même quand l&#39;État conteste les sentences.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag fr">Entreprises et investissement</span>
+    <h3>Eiffage s&#39;offre Suris en Catalogne, sous réserve de l&#39;aval des autorités de concurrence</h3>
+    <div class="ctx"><span class="ctx-l">Contexte</span><p>Eiffage Énergie Systèmes a bâti son activité espagnole par acquisitions. Sa filiale est passée de 24 M€ de chiffre d&#39;affaires et 220 salariés à environ 1,4 Md€ et plus de 6 000 salariés, selon son directeur général en octobre, avec un objectif de plus de 2 Md€ et 10 000 salariés en 2030. Elle avait déjà acheté M3i Controls, en Catalogne, en 2025.</p></div>
+    <p class="sum">Le 14 décembre, Eiffage a annoncé l&#39;acquisition de 100 % de Suris, installateur et mainteneur barcelonais fondé en 1918, qui emploie plus de 300 personnes et a réalisé 85,8 M€ de chiffre d&#39;affaires en 2025 selon Eiffage (la presse espagnole cite 79 M€). Le prix n&#39;est pas communiqué et l&#39;opération reste soumise à l&#39;accord des autorités européennes de concurrence. La chambre de commerce d&#39;Espagne en France a par ailleurs décerné son prix de l&#39;investissement français en Espagne au groupe Le Duff et celui de l&#39;entreprise française de l&#39;année à Orange. En bureaux, la française Iroko a investi plus de 50 M€ à Alcobendas et Sant Cugat, dans un marché espagnol qui devrait clore 2026 à 2.626 M€ (+8,3 %). Aucun chiffre comparable sur les investissements espagnols en France n&#39;a été publié cette semaine.</p>
+    <p class="src">Sources : <a href="https://www.eleconomista.es/energia/noticias/14036341/12/26/eiffage-energia-compra-la-barcelonesa-suris-para-crecer-en-electrificacion-en-espana.html" target="_blank" rel="noopener">El Economista, Eiffage compra Suris</a>, <a href="https://www.finanzwire.com/press-release/eiffage-epa-fgr-eiffage-is-strengthening-its-presence-in-spain-with-the-acquisition-of-suris-DGf20uxA9EK" target="_blank" rel="noopener">Eiffage, communiqué du 14 décembre (Finanzwire)</a>, <a href="https://industrytalks.es/de-24-millones-a-mas-de-1-200-millones-la-historia-de-eiffage-energia-sistemas-el-grupo-que-crecio-comprando-empresas-espanolas/" target="_blank" rel="noopener">Industry Talks, historique d&#39;Eiffage Energía Sistemas</a>, <a href="https://www.laregion.es/lri/emigracion/camara-comercio-espana-francia-entrega_1_20261225-4542747.html" target="_blank" rel="noopener">La Región, trophées de la chambre de commerce d&#39;Espagne en France</a>, <a href="https://www.elcorreogallego.es/economia/2026/12/24/criteriacaixa-inversion-oficinas-137806176.html" target="_blank" rel="noopener">El Correo Gallego, investissement en bureaux en Espagne</a></p>
+  </div>
+  <aside class="lecture"><h4>Lecture Rilamax</h4><p>Le rachat de petites sociétés techniques catalanes alimente une stratégie de maillage régional : Suris pèse peu face aux 25,3 Md€ de chiffre d&#39;affaires du groupe, et c&#39;est le point. Un repreneur devrait intégrer dans son calendrier le délai d&#39;autorisation de concurrence et la dépendance aux commandes de bâtiments tertiaires.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag fr">Politique et société</span>
+    <h3>Budgets 2027 : deux lois adoptées au 49.3, onze saisines et un délai qui court jusqu&#39;au 31 décembre</h3>
+    <div class="ctx"><span class="ctx-l">Contexte</span><p>Le gouvernement de Sébastien Lecornu a engagé sa responsabilité le 16 décembre sur les deux textes en lecture définitive. Le Conseil d&#39;État avait préparé une loi spéciale, filet de sécurité qui permet de continuer à percevoir les impôts existants si aucun budget n&#39;est voté avant le 31 décembre. La direction générale du Trésor estimait que le redressement des finances publiques serait impossible sous un tel régime.</p></div>
+    <p class="sum">Au 25 décembre, ni la loi de finances ni la loi de financement de la Sécurité sociale (LFSS) ne sont publiées. Le tableau des affaires en instance compte sept saisines contre la première et quatre contre la seconde. Pour la LFSS, les requérants visent la pénalité sur les rendez-vous médicaux non honorés, le forfait hospitalier ambulatoire et la durée de résidence exigée pour certaines prestations familiales. Si le Conseil censure un article, seul celui-ci n&#39;est pas promulgué et le reste entre en vigueur. Si l&#39;urgence est invoquée, le délai est de huit jours, soit le 29 décembre au plus tard. En Espagne, aucun budget 2027 n&#39;a été présenté : les comptes de 2023 sont reconduits automatiquement.</p>
+    <p class="src">Sources : <a href="https://stephanelarue.com/budget-2027-au-25-decembre-aucune-des-deux-lois-n-est-encore-en-vigueur/" target="_blank" rel="noopener">Stéphane Larue, état au 25 décembre</a>, <a href="https://kohenavocats.com/budget-2027-decision-du-conseil-constitutionnel-d-ici-jeudi-31-decembre-2026-licenciement-retraite-arret-maladie-droits/" target="_blank" rel="noopener">Kohen Avocats, affaires en instance</a>, <a href="https://www.publicsenat.fr/actualites/politique/budget-2027-49-3-ordonnances-loi-speciale-quelle-serait-loption-preferable-pour-sebastien-lecornu" target="_blank" rel="noopener">Public Sénat, loi spéciale</a>, <a href="https://www.politiquematin.fr/budget-securite-sociale-2027-trois-saisines-conseil-constitutionnel" target="_blank" rel="noopener">Politique Matin, saisines sur la LFSS</a>, <a href="https://www.upside24.com/articles/budget-2027-mesures-risque-censure-conseil-constitutionnel" target="_blank" rel="noopener">Upside24, mesures exposées à la censure</a>, <a href="https://www.boehoy.es/blog/presupuestos-generales-del-estado-2027" target="_blank" rel="noopener">BOE Hoy, prórroga presupuestaria</a></p>
+  </div>
+  <aside class="lecture"><h4>Lecture Rilamax</h4><p>Le risque pratique est moindre qu&#39;un vide budgétaire, mais l&#39;incertitude demeure sur les articles censurables : indemnités de départ, contrats solaires, finances des collectivités. Les entreprises dont les prévisions reposent sur les règles 2027 devraient disposer de deux jeux de paramètres tant que la décision n&#39;est pas publiée.</p></aside>
+</article>
+  </section>
+
+  <section id="fr-es">
+    <div class="country-head es"><span class="bar"></span><h2 style="margin:0">Espagne</h2></div>
+    <article class="item">
+  <div>
+    <span class="tag es">Fiscalité</span>
+    <h3>Impôt sur les banques : prorogé pour 2027 avec les voix de Junts et du PNV, mais encaissé en 2028</h3>
+    <div class="ctx"><span class="ctx-l">Contexte</span><p>Créé en 2022 comme prélèvement temporaire et extraordinaire de deux ans sur les marges d&#39;intérêts et les commissions des banques, il est devenu un impôt par la loi 7/2024 du 20 décembre, avec un nouveau mode de calcul. Selon le ministre des Finances, le produit cumulé atteint 5.723 M€. Le décret-loi 43/2026 du 24 novembre en proroge l&#39;application à 2027.</p></div>
+    <p class="sum">Le 22 décembre, la Diputación Permanente (commission réduite qui remplace le Congrès tant qu&#39;il est dissous) a convalidé le décret par 36 voix contre 6 et une abstention. Le produit, estimé à 1.400 M€, ira aux politiques de logement des communautés autonomes. Le PNV (nationalistes basques) et Junts (indépendantistes catalans) ont voté pour ; le PP n&#39;a pas pris part au vote sur ce texte. L&#39;impôt de 2027 sera encaissé en 2028. Les banques contestent le recours à une instance qui ne reflète pas la majorité sortie des urnes. En France, la surtaxe exceptionnelle d&#39;impôt sur les sociétés des grands groupes est reconduite en 2027, réduite de 30 % par rapport à 2026 (Sénat).</p>
+    <p class="src">Sources : <a href="https://www.eldebate.com/espana/20261222/diputacion-permanente-convalida-18-decretos-leyes-sanchez-40-dias-arreon-final_494353.html" target="_blank" rel="noopener">El Debate, convalidación de 18 decretos</a>, <a href="https://www.idealista.com/news/inmobiliario/vivienda/2026/12/22/930319-la-diputacion-permanente-aprueba-prorrogar-el-impuesto-a-la-banca-y-destinar-lo" target="_blank" rel="noopener">Idealista, prórroga del impuesto a la banca</a>, <a href="https://primeralecturaediciones.com/en-tramitacion/archivo/la-diputacion-permanente-convalida-cinco-real-decreto-leyes/" target="_blank" rel="noopener">Primera Lectura, résultat du vote</a>, <a href="https://www.elnacional.cat/oneconomia/es/economia/junts-pnv-votaran-favor-prorroga-impuesto-banca_1743777_102.html" target="_blank" rel="noopener">ON Economia, Junts y PNV</a>, <a href="https://herqles.com/2026/12/22/pp-no-vota-prorroga-impuesto-banca/" target="_blank" rel="noopener">Herqles, posición del PP</a>, <a href="https://www.moncloa.com/2026/12/11/diputacion-permanente-decretos-22d-sanchez-3485154" target="_blank" rel="noopener">Moncloa.com, revisión anunciada por el PP</a>, <a href="https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html" target="_blank" rel="noopener">Sénat, loi de finances pour 2027</a></p>
+  </div>
+  <aside class="lecture"><h4>Lecture Rilamax</h4><p>La prorogation passe, mais le nouveau Congrès, où PP et Vox totalisent 186 sièges, peut la remettre en cause par une loi. Le PP avait averti qu&#39;il réviserait ces décrets. Un investisseur dans le secteur bancaire espagnol devrait envisager deux scénarios : maintien jusqu&#39;à fin 2027 avec encaissement en 2028, ou abrogation anticipée.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag es">Énergie</span>
+    <h3>Carburants : la remise fiscale est prolongée d&#39;un mois seulement, la suite revient au nouveau gouvernement</h3>
+    <div class="ctx"><span class="ctx-l">Contexte</span><p>Après la crise du Moyen-Orient, l&#39;Espagne a baissé la taxe sur les hydrocarbures par décrets successifs : décret-loi 7/2026 du 20 mars, prorogé le 29 juin puis à l&#39;automne. Les impôts spéciaux ont rapporté 10,7 % de moins en onze mois, soit 19.026 M€. Les mesures ont retiré 5.883 M€ aux recettes, dont environ 4.000 M€ de baisses de TVA et de taxes énergétiques.</p></div>
+    <p class="sum">Le décret-loi 49/2026 du 21 décembre, publié le 22, maintient en janvier la baisse de 20 centimes par litre sur le gazole et la ramène de 20 à 15 centimes sur l&#39;essence, avec 5 centimes d&#39;aide aux transporteurs professionnels. Le bono social électrique (tarif social) reste à 42,5 % et 57,5 % de remise. Selon le géoportail des hydrocarbures, l&#39;essence 95 coûte 1,43 €/l et le gazole 1,61 €/l. Le texte doit être convalidé par le nouveau Congrès, qui décidera de la suite ; le PP et Vox défendent plutôt des baisses d&#39;impôts (IRPF, TVA de l&#39;énergie). En France, l&#39;inflation de l&#39;énergie atteignait +19,2 % sur un an en novembre (Insee, estimation provisoire).</p>
+    <p class="src">Sources : <a href="https://civio.es/el-boe-nuestro-de-cada-dia/2026/12/22/prorrogas-escudo-y-medidas-economicas/" target="_blank" rel="noopener">Civio, BOE du 22 décembre</a>, <a href="https://www.interempresas.net/Estaciones-servicio/673493-El-Gobierno-prorroga-las-rebajas-sobre-el-Impuesto-de-Hidrocarburos-durante-enero-de-2027.html" target="_blank" rel="noopener">Interempresas, rebajas de enero</a>, <a href="https://www.lexology.com/library/detail.aspx?g=c26f55b3-52c5-4b9e-b3cc-50343cc7fe2a" target="_blank" rel="noopener">Lexology, Real Decreto-ley 49/2026</a>, <a href="https://www.shango.media/el-confidencial-el-gobierno-prorroga-un-mes-los-descuentos-a-los-carburantes-y-renueva-el-escudo-antiopas-12169013" target="_blank" rel="noopener">El Confidencial via Shango, precios en surtidor</a>, <a href="https://herqles.com/2026/12/23/hacienda-record-recaudacion-supera-2025/" target="_blank" rel="noopener">Herqles, recaudación y impuestos especiales</a>, <a href="https://www.economiafinanzas.com/hacienda-recauda-332-032-millones-hasta-noviembre-y-supera-ya-todo-lo-ingresado-en-2025/" target="_blank" rel="noopener">Economía Finanzas, coste de las medidas</a>, <a href="https://news.soliclima.com/noticias/ahorro-energetico/el-gobierno-prorroga-el-escudo-social-hasta-el-31-de-enero-que-se-ha-aprobado-y-que-tendran-que-decidir-pp-y-vox" target="_blank" rel="noopener">Soliclima, posiciones de PP y Vox</a>, <a href="https://eco3min.fr/inflation-france-en-direct/" target="_blank" rel="noopener">Eco3min, inflation de l&#39;énergie (Insee)</a></p>
+  </div>
+  <aside class="lecture"><h4>Lecture Rilamax</h4><p>Pour les industriels français implantés en Espagne, le coût du carburant redevient une variable politique au 1er février. Les directions financières devraient bâtir 2027 avec et sans la remise, d&#39;autant que le mécanisme dépend d&#39;un seuil d&#39;inflation énergétique de 15 % sur un an.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag es">Politique et société</span>
+    <h3>Cortes constituées : le PP préside le Congrès avec Vox, sans budget 2027 en vue</h3>
+    <div class="ctx"><span class="ctx-l">Contexte</span><p>Les élections générales du 29 novembre ont donné au PP, à Vox et à l&#39;UPN 186 sièges sur 350, au-dessus des 176 requis pour investir un président du gouvernement. Pedro Sánchez reste en fonctions. En 40 jours, la Diputación Permanente a convalidé 18 des 19 décrets-lois adoptés par son gouvernement jusqu&#39;à la semaine précédente.</p></div>
+    <p class="sum">Le 23 décembre, Cayetana Álvarez de Toledo (PP) a été élue présidente du Congrès par 186 voix : 133 du PP, 52 de Vox et une de l&#39;UPN ; Vox obtient la première vice-présidence. Pedro Rollán (PP) préside à nouveau le Sénat, avec 156 voix. Le roi doit consulter les partis ; le débat d&#39;investiture d&#39;Alberto Núñez Feijóo est attendu dans la seconde quinzaine de janvier, sans date officielle. Aucun projet de budget 2027 n&#39;est déposé ; les comptes de 2023 sont reconduits automatiquement, ce qui ne modifie pas les impôts. En France, la loi de finances a été adoptée définitivement le 18 décembre mais n&#39;est pas encore promulguée.</p>
+    <p class="src">Sources : <a href="https://theobjective.com/espana/politica/2026-12-23/constitucion-nuevas-cortes-pp-vox/directo/" target="_blank" rel="noopener">The Objective, constitution des Cortes</a>, <a href="https://www.infobae.com/espana/2026/12/23/constitucion-del-congreso-y-el-senado-en-directo-ultima-hora-sobre-los-nuevos-diputados-la-mayoria-pp-vox-y-cayetana-alvarez-de-toledo/" target="_blank" rel="noopener">Infobae, constitution du Congrès et du Sénat</a>, <a href="https://www.libertaddigital.com/espana/politica/2026-12-23/constitucion-cortes-en-directo-7508649/" target="_blank" rel="noopener">Libertad Digital, élection au Sénat</a>, <a href="https://fuentesinformadas.com/del-23-d-a-la-investidura-el-calendario-de-feijoo-y-la-ronda-de-consultas-del-rey" target="_blank" rel="noopener">Fuentes Informadas, calendrier de l&#39;investiture</a>, <a href="https://www.eldebate.com/espana/20261222/diputacion-permanente-convalida-18-decretos-leyes-sanchez-40-dias-arreon-final_494353.html" target="_blank" rel="noopener">El Debate, décrets convalidés</a>, <a href="https://www.boehoy.es/blog/presupuestos-generales-del-estado-2027" target="_blank" rel="noopener">BOE Hoy, prórroga presupuestaria</a></p>
+  </div>
+  <aside class="lecture"><h4>Lecture Rilamax</h4><p>Un budget reconduit gèle les enveloppes mais ne dit rien des priorités fiscales du futur gouvernement. Les entreprises françaises présentes en Espagne devraient suivre en priorité les décrets sur le logement et l&#39;énergie, désormais soumis à une majorité différente de celle qui les a adoptés.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag es">Économie</span>
+    <h3>PIB espagnol : +0,7 % au troisième trimestre, révisé d&#39;un dixième à la hausse et porté par la demande intérieure</h3>
+    <div class="ctx"><span class="ctx-l">Contexte</span><p>L&#39;économie espagnole enchaîne 25 trimestres consécutifs de croissance. La première estimation du troisième trimestre, publiée en octobre, donnait 0,6 %. L&#39;INE (institut national de la statistique) publie le 23 décembre la comptabilité nationale détaillée, qui précise l&#39;origine de cette croissance.</p></div>
+    <p class="sum">L&#39;INE confirme +0,7 % sur le trimestre, comme au deuxième, et +2,7 % sur un an. La demande intérieure contribue pour 2,7 points à la croissance annuelle, son niveau le plus faible depuis le premier trimestre 2024, et le commerce extérieur pour zéro. La consommation des ménages progresse de 0,8 % sur le trimestre et l&#39;investissement des entreprises de 0,7 %. Le PIB en valeur atteint 449.396 M€. En France, le PIB a reculé de 0,2 % au troisième trimestre (Insee, 27 novembre) et l&#39;Insee prévoit une croissance de 0,2 % en 2026 (note de conjoncture du 16 décembre).</p>
+    <p class="src">Sources : <a href="https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&amp;cid=1254736164439&amp;menu=ultiDatos&amp;idp=1254735576581" target="_blank" rel="noopener">INE, Contabilidad Nacional Trimestral, 3T 2026</a>, <a href="https://rtvc.es/la-economia-espanola-crecio-un-07-en-el-tercer-trimestre-23-diciembre-2026/" target="_blank" rel="noopener">RTVC, PIB del tercer trimestre</a>, <a href="https://www.elconciso.es/coyuntura/economia-pib-ine_0_2008805173.html" target="_blank" rel="noopener">El Conciso, demanda nacional</a>, <a href="https://www.daf-mag.fr/reglementation-1243/conjoncture-l-insee-prevoit-une-croissance-de-0-2-en-2026-28745" target="_blank" rel="noopener">DAF-Mag, prévisions de l&#39;Insee</a></p>
+  </div>
+  <aside class="lecture"><h4>Lecture Rilamax</h4><p>L&#39;écart de croissance entre les deux pays atteint près d&#39;un point de PIB sur le trimestre. Un dirigeant qui prévoit des ventes en Espagne devrait toutefois distinguer la croissance globale de la consommation qui la soutient, car la contribution de la demande intérieure ralentit.</p></aside>
+</article>
+  </section>
+
+  <section id="fr-agenda">
+    <h2>À surveiller dans les prochaines semaines</h2>
+    <ul class="agenda"><li><span class="when">Avant le 31 décembre 2026</span><span class="what">France : décision du Conseil constitutionnel sur la loi de finances (2026-919 DC) et la LFSS (2026-918 DC), puis publication au Journal officiel.</span></li><li><span class="when">1er janvier 2027</span><span class="what">Union européenne : les nouvelles lignes directrices sur les concentrations s&#39;appliquent aux opérations notifiées à la Commission.</span></li><li><span class="when">5 janvier 2027</span><span class="what">France : estimation provisoire de l&#39;inflation de décembre par l&#39;Insee (8 h 45) ; l&#39;Insee anticipe environ 3,0 %.</span></li><li><span class="when">Seconde quinzaine de janvier 2027</span><span class="what">Espagne : débat d&#39;investiture d&#39;Alberto Núñez Feijóo attendu, sans date officielle.</span></li><li><span class="when">31 janvier 2027</span><span class="what">Espagne : fin de la prorogation d&#39;un mois des remises sur les carburants et du bono social renforcé, sauf nouvelle décision.</span></li></ul>
+  </section>
+
+  
+  <section id="fr-glosario">
+    <h2>Les sigles de cette édition</h2>
+    <dl class="glossary"><div><dt>49.3</dt><dd>Article de la Constitution française qui permet au gouvernement de faire adopter un texte sans vote, sauf adoption d&#39;une motion de censure à la majorité absolue des députés (288 voix).</dd></div><div><dt>Arcep</dt><dd>Autorité de régulation des communications électroniques et des postes, régulateur français des télécoms, qui rend un avis à l&#39;Autorité de la concurrence sur le rachat de SFR.</dd></div><div><dt>CNMC</dt><dd>Comisión Nacional de los Mercados y la Competencia : régulateur espagnol de la concurrence et des marchés, qui publie chaque mois les parts de marché des opérateurs télécoms.</dd></div><div><dt>Diputación Permanente</dt><dd>Commission réduite du Congrès espagnol qui exerce ses fonctions pendant la dissolution des Cortes, notamment la convalidation des décrets-lois.</dd></div><div><dt>IRPF</dt><dd>Impuesto sobre la Renta de las Personas Físicas : impôt espagnol sur le revenu des particuliers, équivalent de l&#39;impôt sur le revenu français.</dd></div><div><dt>ISD</dt><dd>Impôt espagnol sur les successions et donations, dont le régime et les bonifications varient selon la communauté autonome du bénéficiaire.</dd></div><div><dt>LFSS</dt><dd>Loi de financement de la Sécurité sociale : texte annuel qui fixe les recettes et les objectifs de dépenses des régimes sociaux français.</dd></div><div><dt>MVNO</dt><dd>Opérateur mobile virtuel : il commercialise des forfaits en utilisant le réseau d&#39;un opérateur, comme Prixtel ou Syma sur le réseau de SFR.</dd></div><div><dt>PASS</dt><dd>Plafond annuel de la Sécurité sociale française : 48 060 € en 2026 et 48 900 € en 2027, utilisé comme seuil pour cotisations et exonérations.</dd></div><div><dt>S06 / S10</dt><dd>Contrats d&#39;obligation d&#39;achat d&#39;électricité photovoltaïque conclus en France sous les arrêtés tarifaires de 2006 et de 2010, à tarif garanti pendant vingt ans.</dd></div></dl>
+  </section>
+  
+
+  <section class="cta">
+    <p>Le Bulletin Rilamax paraît chaque samedi : l&#39;essentiel de l&#39;économie, de la finance et de la politique entre la France et l&#39;Espagne, avec notre lecture.</p>
+    <a class="btn" href="https://www.linkedin.com/newsletters/7512089067354890240/" target="_blank" rel="noopener">S&#39;abonner sur LinkedIn</a>
+  </section>
+
+  
+  <section id="fr-archivo" class="archive">
+    <h2>Éditions précédentes</h2>
+    <ul><li><a href="/ediciones/2026-12-05/">N° 10 — Madrid vire à droite : ce que le programme PP-Vox changerait pour un investisseur français</a><span>2026-12-05</span></li><li><a href="/ediciones/2026-11-28/">N° 9 — « Pour un an seulement » : ces impôts d&#39;urgence que Paris et Madrid ne savent plus supprimer</a><span>2026-11-28</span></li><li><a href="/ediciones/2026-11-21/">N° 8 — Transparence salariale : l&#39;Espagne décrète, la France attend le Sénat</a><span>2026-11-21</span></li><li><a href="/ediciones/2026-11-14/">N° 7 — Salaire minimum : la France subventionne les cotisations, l&#39;Espagne laisse la hausse à l&#39;employeur</a><span>2026-11-14</span></li><li><a href="/ediciones/2026-11-07/">N° 6 — Régularisation en Espagne : un demi-million d&#39;affiliés, un effet macroéconomique limité</a><span>2026-11-07</span></li><li><a href="/ediciones/2026-10-31/">N° 5 — Gagner une élection n&#39;est pas un brevet de pilote</a><span>2026-10-31</span></li><li><a href="/ediciones/2026-10-24/">N° 4 — Émeutes et inondations : deux modèles pour payer le risque qui s&#39;emballe</a><span>2026-10-24</span></li><li><a href="/ediciones/2026-10-17/">N° 3 — Inflation : l&#39;Espagne croît plus vite que la France, mais renchérit plus vite</a><span>2026-10-17</span></li><li><a href="/ediciones/2026-10-10/">N° 2 — Énergie : ce que la France tire de ses champs et que l&#39;Espagne laisse filer</a><span>2026-10-10</span></li><li><a href="/ediciones/2026-10-03/">N° 1 — Logement en Espagne : un déficit d&#39;offre que les décrets ne traitaient pas, des zones tendues à l&#39;épreuve des chiffres</a><span>2026-10-03</span></li></ul>
+  </section>
+  
+</main>
+
+<footer class="wrap"><p>Le Bulletin Rilamax est publié par RILAMAX 2025 SL. Les résumés sont rédigés par nos soins à partir des sources citées. Les lectures Rilamax sont des analyses générales et ne constituent pas des conseils d&#39;investissement personnalisés. Veille et rédaction assistées par l&#39;IA. Sélection, vérification et analyse : Jean Marc Pavia.</p></footer>
+</div>
+
+
+<div class="edition" data-lang="es" lang="es" hidden>
+<header class="mast">
+  <div class="wrap">
+    <div class="bridge"><span>Francia</span><span class="line" aria-hidden="true"></span><span>España</span></div>
+    <div class="titlerow">
+      <h1>El Boletín Rilamax</h1>
+      <div class="langs" role="group" aria-label="Idioma"><button type="button" data-set="fr" aria-pressed="false">FR</button><button type="button" data-set="es" aria-pressed="true">ES</button></div>
+    </div>
+    <div class="meta"><span>N.º 11 · Semana 52</span><span>Del 21 al 26 de diciembre de 2026</span><span>Lectura: 21 minutos</span></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sumario">
+  <div class="wrap"><ul>
+    <li><a href="#es-edito">El editorial</a></li>
+    <li><a href="#es-cifras">Las cifras</a></li>
+    <li><a href="#es-dossier">El dossier</a></li>
+    <li><a href="#es-fr">Francia</a></li>
+    <li><a href="#es-es">España</a></li>
+    <li><a href="#es-agenda">A vigilar</a></li>
+    <li><a href="#es-glosario">Glosario</a></li>
+    <li><a href="/archivo/?lang=es">Todas las ediciones</a></li>
+  </ul></div>
+</nav>
+
+<main class="wrap">
+  <section id="es-edito">
+    <h2>Francia espera al Consejo Constitucional; España prorroga sus cuentas</h2>
+    <div class="edito">
+      <div class="body">
+        <p>La ley de finanzas y la ley de financiación de la Seguridad Social francesas para 2027 están aprobadas, pero todavía no en vigor. El Gobierno las sacó adelante con el artículo 49.3 de la Constitución, que permite adoptar un texto sin votación salvo que prospere una moción de censura. El 21 de diciembre se recurrieron ante el Consejo Constitucional, el órgano que controla la constitucionalidad de las leyes antes de su promulgación. La ley de finanzas debe publicarse en el Journal officiel (diario oficial francés) antes del 31 de diciembre.</p><p>España llega a 2027 por otra vía. Las nuevas Cortes se constituyeron el 23 de diciembre con una mayoría de PP y Vox de 186 escaños, y no hay proyecto de presupuestos para 2027: se prorrogan los de 2023, lo que no cambia los impuestos. La Diputación Permanente prorrogó el impuesto a la banca, que se cobrará en 2028, y el decreto que mantiene un mes la rebaja de los carburantes pasa ahora al nuevo Congreso.</p><p>Los dos países ponen a prueba la retroactividad. Francia quiere gravar desde 2026 las indemnizaciones por despido por encima de 48.060 € y rescindir más de 222.000 contratos solares. España arrastra desde 2013 condenas arbitrales por sus recortes a las renovables, que la AIReF (Autoridad Independiente de Responsabilidad Fiscal) estima en 1.371 M€. La decisión del Consejo Constitucional indicará cuánta seguridad jurídica ofrece hoy Francia a quien ya tiene contratos o cobros en curso.</p><p>En el dossier, la compra de SFR por Bouygues Telecom, Free y Orange, por 20.350 M€, abre un debate en el que España se cita como precedente. Los datos españoles permiten una conclusión más matizada que la de Orange: Digi, un cuarto operador, tiene cerca del 13 % de las líneas móviles.</p>
+        <p class="sign">— Jean Marc, RILAMAX 2025</p>
+      </div>
+      <aside class="keys">
+        <h3>Los tres puntos clave</h3>
+        <ol><li>Los presupuestos franceses de 2027 están aprobados pero sin promulgar: el Consejo Constitucional debe pronunciarse antes del 31 de diciembre, y hasta entonces las empresas con negocio en Francia deberían manejar dos juegos de parámetros.</li><li>España entra en 2027 con las cuentas prorrogadas y el impuesto a la banca prorrogado, cuya recaudación llegará en 2028.</li><li>El precedente español no zanja el debate sobre la compra de SFR, cuyo examen no terminará antes de finales de 2027.</li></ol>
+      </aside>
+    </div>
+  </section>
+
+  <section id="es-cifras">
+    <h2>Las cifras de la semana</h2>
+    <div class="figs">
+      <div class="fig fr"><strong>20.350 M€</strong><span>Valor de empresa de SFR en el acuerdo vinculante firmado el 19 de diciembre por Bouygues Telecom, Free y Orange, con 750 M€ desembolsados por adelantado.</span><em class="cmp-o es">España: Orange pagó 4.250 M€ por el 50 % restante de MasOrange (operación cerrada el 8 de junio de 2026, comunicado de Orange).</em><small>Comunicado conjunto de Bouygues Telecom, Free-grupo Iliad y Orange</small></div><div class="fig fr"><strong>753 M€</strong><span>Ahorro presupuestario previsto en 2027 por la rescisión de los contratos solares S06 y S10, según la enmienda del Gobierno al artículo 82 de la ley de finanzas (los Presupuestos franceses).</span><em class="cmp-o es">España: 1.371 M€ en condenas derivadas de arbitrajes por los recortes retroactivos a las renovables (AIReF, Autoridad Independiente de Responsabilidad Fiscal, 15 de abril de 2026).</em><small>Enmienda del Gobierno al proyecto de ley de finanzas 2027, análisis del despacho Gossement Avocats</small></div><div class="fig fr"><strong>48.060 €</strong><span>Tope anual de la Seguridad Social francesa en 2026, que pasaría a ser el límite de exención fiscal de las indemnizaciones por ruptura del contrato (hoy, hasta 288.360 € en caso de despido).</span><em class="cmp-o es">España: no hay dato comparable fiable publicado esta semana, ya que el régimen de exención de las indemnizaciones por despido es distinto.</em><small>Ley de finanzas 2027, artículo 2 (recurso ante el Consejo Constitucional del 21 de diciembre)</small></div><div class="fig es"><strong>332.032 M€</strong><span>Ingresos tributarios españoles acumulados de enero a noviembre de 2026, un 10,2 % más que un año antes y ya por encima de los 325.356 M€ de todo 2025.</span><em class="cmp-o fr">Francia: no hay cifra comparable publicada esta semana; la ley de finanzas 2027 aún no está promulgada.</em><small>Agencia Tributaria (AEAT), informe del 23 de diciembre</small></div><div class="fig es"><strong>42.549 M€</strong><span>Recaudación del impuesto sobre sociedades en España de enero a noviembre de 2026, un 18,4 % más que un año antes.</span><em class="cmp-o fr">Francia: la sobretasa excepcional del impuesto sobre sociedades de los grandes grupos se prorroga en 2027, con una reducción del 30 % respecto a 2026 (Senado, ley de finanzas 2027).</em><small>Agencia Tributaria (AEAT), informe del 23 de diciembre</small></div><div class="fig es"><strong>+0,7 %</strong><span>Crecimiento del PIB español en el tercer trimestre de 2026, revisado una décima al alza; +2,7 % interanual, con 2,7 puntos aportados por la demanda interna.</span><em class="cmp-o fr">Francia: −0,2 % en el tercer trimestre (Insee, instituto nacional de estadística francés, 27 de noviembre).</em><small>INE, 23 de diciembre</small></div>
+    </div>
+  </section>
+
+  
+  <section id="es-dossier" class="dossier">
+    <h2>El dossier: De cuatro a tres: lo que España dice, y no dice, sobre la compra de SFR</h2>
+    <p class="intro">El 19 de diciembre, Bouygues Telecom, Free y Orange firmaron el acuerdo vinculante para comprar SFR, operador francés de telecomunicaciones, por 20.350 M€. Orange sostiene que España, donde se fusionó con MásMóvil, demuestra que pasar a tres grandes operadores no encarece los precios. Los datos españoles disponibles permiten una respuesta más matizada.</p>
+    <div class="dfigs"><div><strong>20.350 M€</strong><span>valor de empresa de SFR; Orange financiaría el 27 %, unos 5.500 M€</span></div><div><strong>4.250 M€</strong><span>precio pagado por Orange por el 50 % restante de MasOrange, en junio de 2026</span></div><div><strong>85,4 %</strong><span>cuota de las líneas móviles españolas en manos de Movistar, Vodafone y MasOrange en julio de 2026 (98,2 % con Digi)</span></div><div><strong>35 € frente a 48 €</strong><span>cesta mensual de fibra más tarifa móvil 5G, Francia frente a España, en septiembre de 2026</span></div></div>
+    <div class="longform">
+      
+        
+        <h3>1. Una operación firmada, un visto bueno esperado a finales de 2027</h3>
+        <p>El consorcio presentó una oferta indicativa el 17 de abril de 2026 y firmó un protocolo el 6 de junio. El precio pasó de 17.000 M€ en otoño de 2025 a 20.350 M€ de valor de empresa. El reparto sigue siendo del 42 % para Bouygues Telecom, el 31 % para Free-grupo Iliad y el 27 % para Orange, unos 5.500 M€ para este último. El contrato de cesión se firmó el 19 de diciembre, con 750 M€ desembolsados por adelantado, y un acuerdo social garantiza un empleo a los 8.000 empleados del perímetro. SFR cuenta con unos 25 millones de abonados.</p><p>El control de concentraciones corresponde a la Autoridad de la Competencia francesa (Autorité de la concurrence), a la que la Comisión Europea remitió el expediente el 15 de julio. Ha anunciado una instrucción de al menos 18 meses, es decir, ninguna decisión antes de finales de 2027. Su presidente, Benoît Cœuré, había opinado en junio que la operación «no es algo evidente», sin concluir de antemano que un mercado de tres operadores fuera anticompetitivo.</p>
+        
+        
+        
+      
+        
+        <h3>2. El precedente español: tres grandes y un cuarto que crece</h3>
+        <p>En España, la Comisión Europea autorizó el 20 de febrero de 2024 la unión de Orange y MásMóvil, que dio lugar a MasOrange. Orange tomó su control total el 8 de junio de 2026 al comprar, por 4.250 M€, el 50 % que tenía el vehículo de los fondos KKR, Cinven y Providence. MasOrange contaba entonces con 26 millones de clientes móviles. En julio de 2026, según la CNMC (el regulador español de mercados y competencia), Movistar, Vodafone y MasOrange concentraban el 85,4 % de las líneas móviles. Con Digi, operador de origen rumano, la cuota conjunta subía al 98,2 %.</p><p>La diferencia, de unos 12,8 puntos, corresponde a Digi. La portabilidad lo muestra: en julio, Movistar y Digi presentan un saldo neto positivo, mientras que Vodafone, MasOrange y el conjunto de los operadores móviles virtuales (OMV, que alquilan la red de otro operador) lo tienen negativo. Digi creció durante y después de la fusión apuntando a los clientes sensibles al precio. En la práctica, España tiene cuatro actores principales.</p>
+        
+<figure class="chart" aria-label="Cuota de líneas móviles en España en julio de 2026: tres grandes operadores 85,4 %, Digi 12,8 %, otros 1,8 %">
+  
+  <div class="bar-row"><span class="lbl">Movistar + Vodafone + MasOrange</span><span class="bar"><span class="fill w100 c-es"></span></span><span class="val">85,4 %</span></div><div class="bar-row"><span class="lbl">Digi (diferencia calculada)</span><span class="bar"><span class="fill w15 c-es"></span></span><span class="val">≈ 12,8 %</span></div><div class="bar-row"><span class="lbl">Otros, incluidos virtuales (diferencia calculada)</span><span class="bar"><span class="fill w2 c-es"></span></span><span class="val">≈ 1,8 %</span></div>
+  <figcaption>España, julio de 2026, cuota de líneas móviles. Fuente: CNMC (Digi y otros: diferencias calculadas a partir del 85,4 % y el 98,2 % publicados).</figcaption>
+</figure>
+
+        
+        
+      
+        
+        <h3>3. Los precios: dos lecturas contrapuestas</h3>
+        <p>Christel Heydemann, directora general de Orange, afirma que los modelos de los expertos preveían en España una subida del 10 % y que los precios han bajado en torno a un 10 %. La afirmación procede de una parte interesada y no hemos encontrado una medición independiente equivalente. En sentido contrario, el comparador Kelisto señalaba en 2024, en el momento de la fusión, que las ofertas de fibra y móvil más baratas de MasOrange costaban 48 € al mes, un 28,8 % por encima de la media, y que tres marcas del grupo habían subido sus tarifas hasta un 6,7 % a comienzos de año.</p><p>La comparación franco-española añade una pieza. En una cesta medida en septiembre de 2026 por un estudio de los operadores, un paquete de fibra con televisión y una tarifa móvil 5G de 100 GB cuestan 35 € al mes en Francia frente a 48 € en España, alrededor de una cuarta parte menos. El estudio es parcial: excluye las promociones y ajusta por poder adquisitivo, y la factura media de un paquete de internet fijo que recoge la Arcep (el regulador francés de telecomunicaciones) ronda los 45 €. El mercado más barato, el francés, es hoy el que cuenta con cuatro operadores, aunque de ahí no puede deducirse una relación de causa y efecto.</p>
+        
+<figure class="chart" aria-label="Precios mensuales de un paquete de fibra con televisión y de una tarifa móvil 5G de 100 GB en Francia y en España">
+  
+  <div class="bar-row"><span class="lbl">Fibra + TV, Francia</span><span class="bar"><span class="fill w73 c-es"></span></span><span class="val">27 €</span></div><div class="bar-row"><span class="lbl">Fibra + TV, España</span><span class="bar"><span class="fill w100 c-es"></span></span><span class="val">37 €</span></div><div class="bar-row"><span class="lbl">Móvil 5G 100 GB, Francia</span><span class="bar"><span class="fill w22 c-es"></span></span><span class="val">8 €</span></div><div class="bar-row"><span class="lbl">Móvil 5G 100 GB, España</span><span class="bar"><span class="fill w30 c-es"></span></span><span class="val">11 €</span></div>
+  <figcaption>Francia y España, septiembre de 2026, euros al mes, sin promociones, ajustado por poder adquisitivo. Fuente: estudio de los operadores difundido por JeChange.</figcaption>
+</figure>
+
+        
+        
+        <div class="debate"><h4>El debate</h4><p>Para los partidarios de la operación, un mercado de tres operadores, completado por operadores virtuales, puede seguir siendo competitivo, y la consolidación financia las inversiones en fibra y 5G. Los detractores replican que menos actores dan más poder de mercado a los que quedan, y que un ejemplo español en el que Digi ha hecho de cuarto operador aspirante no se traslada de forma mecánica. Ningún organismo ha cuantificado el efecto de la compra sobre los precios. Este otoño se encarecieron algunos paquetes de móvil e internet hasta 5 € al mes, según Génération NT, sin relación de causa establecida con la operación.</p></div>
+        
+      
+        
+        <h3>4. Lo que distingue a París de Madrid</h3>
+        <p>La Comisión Europea adoptó el 7 de diciembre nuevas directrices sobre concentraciones, que dan más peso a la inversión, la escala y la resiliencia junto a los efectos sobre los precios. Se aplican a las operaciones notificadas a Bruselas a partir del 1 de enero de 2027. El expediente SFR, remitido a París, queda fuera de ese marco, pero el espíritu de Bruselas pesará en la discusión. En España, Digi ejerció de cuarto actor tras la fusión. En Francia no se ha anunciado nada parecido: la Autoridad podría condicionar su autorización a remedios cuyo contenido se desconoce, y los OMV alojados en la red de SFR, como Prixtel o Syma, dependerán de lo que ocurra. La migración de los abonados tardaría unos 30 meses tras la ejecución de la operación.</p>
+        
+        
+        
+      
+        
+        <h3>5. Qué observar hasta la decisión</h3>
+        <p>Dos series de datos aclararán lo que viene: las tarifas minoristas francesas a partir de enero y las estadísticas mensuales de la CNMC sobre portabilidad en España. La Arcep emitirá también un dictamen a la Autoridad antes de su decisión.</p>
+        
+        
+        
+      
+    </div>
+    <aside class="lecture"><h4>Lectura Rilamax</h4><p>El caso español sirve a los dos bandos y no resuelve a favor de ninguno. España no ha tenido en la práctica un mercado de tres: cuenta con cuatro actores principales, entre ellos un aspirante que ha tomado cerca del 13 % de las líneas, y sus precios siguen por encima de los franceses según el estudio de los operadores. Un inversor o un proveedor español expuesto al sector debería valorar dos escenarios: luz verde sin remedios sustanciales, favorable a los márgenes de los tres compradores, o remedios que recreen un cuarto actor y reduzcan las sinergias. Orange cargaría con unos 5.500 M€ de la compra de SFR tras pagar 4.250 M€ por MasOrange en junio, de modo que su exposición a la disciplina tarifaria de los dos mercados se concentra. Conviene separar lo que el caso español permite afirmar de lo que no, como el efecto causal sobre los precios, que nadie ha medido. Los OMV alojados en SFR y los proveedores de infraestructuras deberían seguir la fase de remedios. No se espera decisión antes de finales de 2027, es decir, al menos doce meses de visibilidad limitada.</p></aside>
+    <div class="watch"><h4>Lo que vigilaremos</h4><p>Las tarifas francesas de enero y las estadísticas mensuales de la CNMC sobre Digi; después, el dictamen de la Arcep y la decisión de la Autoridad de la Competencia, esperada a finales de 2027 como pronto.</p></div>
+    <p class="src">Fuentes: <a href="https://natlawreview.com/press-releases/acquisition-sfr-bouygues-telecom-free-iliad-group-and-orange-sign-binding" target="_blank" rel="noopener">Natlawreview, comunicado conjunto del 19 de diciembre de 2026</a>, <a href="https://www.telesatellite.com/actu/70481-rachat-de-sfr-bouygues-telecom-free-et-orange-signent-un-accord.html" target="_blank" rel="noopener">Télésatellite, acuerdo vinculante y acuerdo social</a>, <a href="https://actualite-business.fr/article/sfr-rachat-bouygues-free-orange-20-milliards/" target="_blank" rel="noopener">Actualité Business, precio de la compra de SFR</a>, <a href="https://www.arcep.fr/mes-demarches-et-services/consommateurs/fiches-pratiques/rachat-de-sfr-quel-impact-sur-mon-abonnement-mobile-ou-internet-si-je-suis-client-de-sfr.html" target="_blank" rel="noopener">Arcep, ficha práctica sobre la compra de SFR</a>, <a href="https://www.lagazettefrance.fr/article/telecoms-a-quoi-ressemblerait-un-marche-a-trois-operateurs" target="_blank" rel="noopener">La Gazette France (AFP), mercado de tres operadores</a>, <a href="https://www.orange.com/en/press-release/orange-devient-actionnaire-a-100-de-masorange-loperateur-leader-en-espagne-476438-476438" target="_blank" rel="noopener">Orange, comunicado sobre MasOrange</a>, <a href="https://www.la-rem.eu/economie/telecoms-en-europe-la-concentration-agite-les-marches/" target="_blank" rel="noopener">La REM, concentración de telecomunicaciones en Europa</a>, <a href="https://www.cnmc.es/prensa/datos-telecos-julio-20260923" target="_blank" rel="noopener">CNMC, estadísticas de telecomunicaciones de julio de 2026</a>, <a href="https://economia3.com/2026/05/26/753569-digi-movistar-vodafone-y-masorange-quien-gana-y-quien-pierde-cuota-en-la-nueva-teleco-espanola/" target="_blank" rel="noopener">Economía3, Digi y cuota de mercado</a>, <a href="https://www.generation-nt.com/actualites/rachat-sfr-forfaits-augmentent-prix-2084061" target="_blank" rel="noopener">Génération NT, declaraciones de la directora de Orange y subidas de tarifas</a>, <a href="https://www.eleconomista.es/telecomunicaciones/noticias/12972150/09/24/masorange-pierde-mas-de-160000-clientes-de-moviles-en-apenas-cinco-meses-de-fusion.html" target="_blank" rel="noopener">El Economista, Kelisto y MasOrange</a>, <a href="https://www.jechange.fr/telecom/internet/news/box-forfait-mobile-35-euros-france-76-allemagne-138-etats-unis-etude-operateurs" target="_blank" rel="noopener">JeChange, estudio de los operadores sobre precios</a>, <a href="https://www.vernee.cc/prix-box-forfait-mobile-france-europe-etude-fft-2026/" target="_blank" rel="noopener">Vernee, límites de la comparativa</a>, <a href="https://france.representation.ec.europa.eu/informations-et-evenements/informations/la-commission-adopte-de-nouvelles-lignes-directrices-de-lue-sur-les-concentrations-2026-12-07_fr" target="_blank" rel="noopener">Representación de la Comisión Europea en Francia, nuevas directrices</a>, <a href="https://www.jechange.fr/telecom/mobile/news/rachat-sfr-fin-2027-30-mois-transition-migration-abonnes-2030" target="_blank" rel="noopener">JeChange, calendario de la compra de SFR</a>, <a href="https://comparateur.alloforfait.fr/" target="_blank" rel="noopener">Alloforfait, comparador de tarifas</a></p>
+  </section>
+
+  <section id="es-fr">
+    <div class="country-head fr"><span class="bar"></span><h2 style="margin:0">Francia</h2></div>
+    <article class="item">
+  <div>
+    <span class="tag fr">Fiscalidad</span>
+    <h3>Ley de finanzas 2027: donaciones familiares al 6 %, tope a las indemnizaciones por despido y el Consejo Constitucional como última instancia</h3>
+    <div class="ctx"><span class="ctx-l">Contexto</span><p>El proyecto de ley de finanzas para 2027 (los Presupuestos franceses) se presentó el 1 de octubre, la Asamblea Nacional lo rechazó el 4 de noviembre y el Senado lo aprobó el 9 de diciembre. La comisión mixta paritaria (reunión de diputados y senadores encargada de pactar un texto común) fracasó. El Gobierno comprometió entonces su responsabilidad en lectura definitiva y las mociones de censura fueron rechazadas el 18 de diciembre.</p></div>
+    <p class="sum">El 21 de diciembre se presentaron al menos seis recursos ante el Consejo Constitucional, entre ellos el del primer ministro, limitado al artículo 2. Ese artículo limita al tope anual de la Seguridad Social (PASS, 48.060 € en 2026) la exención fiscal de las indemnizaciones por ruptura del contrato, ya para las cantidades cobradas en 2026; hoy un despido puede dejar exentos hasta 288.360 €. Para 2027, la ley fija en el 6 % el tipo de las donaciones familiares de dinero hasta 150.000 € y eleva a 70.000 € la exención de la donación familiar, frente a 31.865 €. El pacto «Papin» sube a 1 M€ la reducción para el dirigente que cede su empresa a sus empleados. En España, la Comunidad de Madrid bonifica el 99 % del impuesto sobre donaciones en línea directa: unos 124 € a pagar por 100.000 € donados a un hijo, con escritura notarial (cálculos de despachos, 2026).</p>
+    <p class="src">Fuentes: <a href="https://www.legifiscal.fr/actualites-fiscales/4801-loi-finances-2027-6-saisines-conseil-constitutionnel-indemnites-rupture-premiere-ligne.html" target="_blank" rel="noopener">LégiFiscal, recursos ante el Consejo Constitucional</a>, <a href="https://advizexperts.fr/loi-de-finances-2027/" target="_blank" rel="noopener">Advizexperts, estado del texto</a>, <a href="https://jbbullet.notaires.fr/loi-de-finances-2027/" target="_blank" rel="noopener">Notarios, ley de finanzas 2027 y donaciones</a>, <a href="https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites" target="_blank" rel="noopener">NosParlementaires, recursos sobre las indemnizaciones</a>, <a href="https://taxdown.es/informacion-impuestos/impuesto-donaciones-madrid" target="_blank" rel="noopener">Taxdown, donaciones en Madrid</a>, <a href="https://calculadoraherencia.es/calculadora/donacion-padres-hijos-madrid" target="_blank" rel="noopener">Calculadora Herencia, donación de padres a hijos en Madrid</a></p>
+  </div>
+  <aside class="lecture"><h4>Lectura Rilamax</h4><p>Una familia hispano-francesa que prepare una transmisión debería comparar dos escenarios: la ventana francesa de 2027, limitada a ese año y a 150.000 €, y el régimen de la comunidad autónoma del beneficiario, que es el que se aplica en España. Las empresas españolas con directivos en Francia que prevean una salida con indemnización en 2026 deberían seguir la decisión del Consejo sobre el artículo 2, que afecta a la retroactividad.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag fr">Energía</span>
+    <h3>Solar: Francia rescinde 222.000 contratos de compra sin indemnización; España aún arrastra sus recortes de 2013</h3>
+    <div class="ctx"><span class="ctx-l">Contexto</span><p>Entre 2006 y 2010, el Estado francés firmó con productores fotovoltaicos contratos de obligación de compra (llamados S06 y S10) a tarifa garantizada durante veinte años, de entre 40 y 60 céntimos el kWh según Que Choisir (asociación francesa de consumidores). El Gobierno quería en un principio revisar las tarifas de las grandes instalaciones. El Senado retiró toda rescisión el 6 de diciembre por 341 votos contra cero, pero la enmienda n.º 1943 la restableció en el texto aprobado con el 49.3.</p></div>
+    <p class="sum">Los contratos se rescinden de pleno derecho a más tardar el 1 de febrero de 2027 para las instalaciones de 500 kWp (kilovatios pico) o más, el 1 de julio para las de 100 a 500 kWp y el 1 de noviembre para las más pequeñas. Estas últimas podrán firmar un nuevo contrato con un tope de 100 €/MWh. El ahorro previsto en 2027 es de 753 M€, y la rescisión no justifica recuperar las cantidades ya pagadas. Diputados socialistas y senadores impugnan el dispositivo ante el Consejo Constitucional. En España, la reforma retroactiva de 2013-2014 ha dado lugar a 52 reclamaciones ante el CIRDI (centro de arbitraje del Banco Mundial), con 29 laudos desfavorables al Estado, según un estudio difundido en agosto; la AIReF cifra las condenas en 1.371 M€ (abril de 2026).</p>
+    <p class="src">Fuentes: <a href="https://www.les-energies-renouvelables.eu/article/actualites/reglementations/contrats-s06-s10-amendement-1943-resiliation-2027-2954/" target="_blank" rel="noopener">Les Énergies renouvelables, enmienda n.º 1943</a>, <a href="https://tecsol-quotidien.fr/s06-s10-le-gouvernement-depose-son-amendement-au-senat-plus-de-222-000-contrats-photovoltaiques-concernes/" target="_blank" rel="noopener">Tecsol Quotidien, enmienda del Gobierno</a>, <a href="https://www.quechoisir.org/actualite-electricite-solaire-150-000-particuliers-menaces-de-perdre-leur-tarif-d-achat-garanti-par-l-etat-n179852/" target="_blank" rel="noopener">Que Choisir, contratos solares S6 y S10</a>, <a href="https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites" target="_blank" rel="noopener">NosParlementaires, contenido de los recursos</a>, <a href="https://www.eleconomista.es/energia/noticias/14034646/12/26/el-pp-exige-al-gobierno-conocer-la-factura-pendiente-de-los-laudos-por-el-recorte-a-las-renovables-que-aprobo-rajoy.html" target="_blank" rel="noopener">El Economista, factura pendiente de los laudos</a>, <a href="https://www.libertaddigital.com/libremercado/2026-08-07/la-inseguridad-juridica-por-los-impagos-de-las-renovables-ya-ha-costado-6-600-millones-al-tesoro-7446281/" target="_blank" rel="noopener">Libertad Digital, laudos de renovables</a></p>
+  </div>
+  <aside class="lecture"><h4>Lectura Rilamax</h4><p>Un inversor en renovables debería valorar dos escenarios: que el Consejo Constitucional valide la medida, lo que convertiría la rescisión sin indemnización en precedente, o que la censure. El ejemplo español, que el lector conoce bien, muestra que el coste jurídico de una modificación retroactiva se mide en años y en cientos de millones de euros, incluso cuando el Estado recurre los laudos.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag fr">Empresas e inversión</span>
+    <h3>Eiffage compra Suris en Cataluña, a la espera del visto bueno de las autoridades de competencia</h3>
+    <div class="ctx"><span class="ctx-l">Contexto</span><p>Eiffage Énergie Systèmes, filial del grupo francés de construcción Eiffage, ha levantado su negocio español a base de adquisiciones. Su filial española pasó de 24 M€ de facturación y 220 empleados a unos 1.400 M€ y más de 6.000 empleados, según su director general en octubre, con el objetivo de superar los 2.000 M€ y los 10.000 empleados en 2030. Ya había comprado M3i Controls, también en Cataluña, en 2025.</p></div>
+    <p class="sum">El 14 de diciembre, Eiffage anunció la compra del 100 % de Suris, instaladora y mantenedora barcelonesa fundada en 1918, con más de 300 empleados y 85,8 M€ de facturación en 2025 según Eiffage (la prensa española cita 79 M€). No se ha comunicado el precio y la operación sigue sujeta a la autorización de las autoridades europeas de competencia. La Cámara de Comercio de España en Francia ha concedido además su premio a la inversión francesa en España al grupo Le Duff y el de empresa francesa del año a Orange. En oficinas, la francesa Iroko ha invertido más de 50 M€ en Alcobendas y Sant Cugat, en un mercado español de inversión en oficinas que debería cerrar 2026 en 2.626 M€ (+8,3 %). Esta semana no se ha publicado ninguna cifra comparable sobre inversiones españolas en Francia.</p>
+    <p class="src">Fuentes: <a href="https://www.eleconomista.es/energia/noticias/14036341/12/26/eiffage-energia-compra-la-barcelonesa-suris-para-crecer-en-electrificacion-en-espana.html" target="_blank" rel="noopener">El Economista, Eiffage compra Suris</a>, <a href="https://www.finanzwire.com/press-release/eiffage-epa-fgr-eiffage-is-strengthening-its-presence-in-spain-with-the-acquisition-of-suris-DGf20uxA9EK" target="_blank" rel="noopener">Eiffage, comunicado del 14 de diciembre (Finanzwire)</a>, <a href="https://industrytalks.es/de-24-millones-a-mas-de-1-200-millones-la-historia-de-eiffage-energia-sistemas-el-grupo-que-crecio-comprando-empresas-espanolas/" target="_blank" rel="noopener">Industry Talks, historia de Eiffage Energía Sistemas</a>, <a href="https://www.laregion.es/lri/emigracion/camara-comercio-espana-francia-entrega_1_20261225-4542747.html" target="_blank" rel="noopener">La Región, premios de la Cámara de Comercio de España en Francia</a>, <a href="https://www.elcorreogallego.es/economia/2026/12/24/criteriacaixa-inversion-oficinas-137806176.html" target="_blank" rel="noopener">El Correo Gallego, inversión en oficinas en España</a></p>
+  </div>
+  <aside class="lecture"><h4>Lectura Rilamax</h4><p>La compra de pequeñas empresas técnicas catalanas alimenta una estrategia de red regional: Suris pesa poco frente a los 25.300 M€ de facturación del grupo, y ahí está precisamente la lógica. Un comprador, y también un vendedor, debería incluir en su calendario el plazo de autorización de competencia y la dependencia de los pedidos de edificios terciarios.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag fr">Política y sociedad</span>
+    <h3>Presupuestos 2027: dos leyes aprobadas con el 49.3, once recursos y un plazo que corre hasta el 31 de diciembre</h3>
+    <div class="ctx"><span class="ctx-l">Contexto</span><p>El Gobierno de Sébastien Lecornu comprometió su responsabilidad el 16 de diciembre sobre los dos textos en lectura definitiva. El Consejo de Estado (órgano consultivo jurídico del Gobierno francés) había preparado una ley especial, red de seguridad que permite seguir cobrando los impuestos existentes si no se vota ningún presupuesto antes del 31 de diciembre. La dirección general del Tesoro estimaba que el saneamiento de las cuentas públicas sería imposible con ese régimen.</p></div>
+    <p class="sum">A 25 de diciembre no se ha publicado ni la ley de finanzas ni la ley de financiación de la Seguridad Social (LFSS). El registro de asuntos pendientes cuenta siete recursos contra la primera y cuatro contra la segunda. En la LFSS, los recurrentes apuntan a la penalización por citas médicas no atendidas, el pago fijo hospitalario ambulatorio y la duración de residencia exigida para algunas prestaciones familiares. Si el Consejo censura un artículo, solo ese queda sin promulgar y el resto entra en vigor. Si se invoca la urgencia, el plazo es de ocho días, es decir, el 29 de diciembre como muy tarde. En España no se ha presentado presupuesto para 2027: se prorrogan automáticamente los de 2023.</p>
+    <p class="src">Fuentes: <a href="https://stephanelarue.com/budget-2027-au-25-decembre-aucune-des-deux-lois-n-est-encore-en-vigueur/" target="_blank" rel="noopener">Stéphane Larue, estado a 25 de diciembre</a>, <a href="https://kohenavocats.com/budget-2027-decision-du-conseil-constitutionnel-d-ici-jeudi-31-decembre-2026-licenciement-retraite-arret-maladie-droits/" target="_blank" rel="noopener">Kohen Avocats, asuntos pendientes</a>, <a href="https://www.publicsenat.fr/actualites/politique/budget-2027-49-3-ordonnances-loi-speciale-quelle-serait-loption-preferable-pour-sebastien-lecornu" target="_blank" rel="noopener">Public Sénat, ley especial</a>, <a href="https://www.politiquematin.fr/budget-securite-sociale-2027-trois-saisines-conseil-constitutionnel" target="_blank" rel="noopener">Politique Matin, recursos sobre la LFSS</a>, <a href="https://www.upside24.com/articles/budget-2027-mesures-risque-censure-conseil-constitutionnel" target="_blank" rel="noopener">Upside24, medidas expuestas a la censura</a>, <a href="https://www.boehoy.es/blog/presupuestos-generales-del-estado-2027" target="_blank" rel="noopener">BOE Hoy, prórroga presupuestaria</a></p>
+  </div>
+  <aside class="lecture"><h4>Lectura Rilamax</h4><p>El riesgo práctico es menor que el de un vacío presupuestario, pero persiste la incertidumbre sobre los artículos censurables: indemnizaciones por despido, contratos solares, finanzas de las entidades locales. Las empresas españolas con filiales en Francia, o cuyas previsiones se apoyan en las reglas de 2027, deberían manejar dos juegos de parámetros mientras no se publique la decisión.</p></aside>
+</article>
+  </section>
+
+  <section id="es-es">
+    <div class="country-head es"><span class="bar"></span><h2 style="margin:0">España</h2></div>
+    <article class="item">
+  <div>
+    <span class="tag es">Fiscalidad</span>
+    <h3>Impuesto a la banca: prorrogado para 2027 con los votos de Junts y el PNV, pero se cobrará en 2028</h3>
+    <div class="ctx"><span class="ctx-l">Contexto</span><p>Creado en 2022 como gravamen temporal y extraordinario de dos años sobre los márgenes de intereses y las comisiones de los bancos, pasó a ser un impuesto por la Ley 7/2024, de 20 de diciembre, con un nuevo método de cálculo. Según el ministro de Hacienda, lo recaudado asciende a 5.723 M€. El Real Decreto-ley 43/2026, de 24 de noviembre, prorroga su aplicación a 2027.</p></div>
+    <p class="sum">El 22 de diciembre, la Diputación Permanente (comisión reducida que sustituye al Congreso mientras está disuelto) convalidó el real decreto-ley por 36 votos contra 6 y una abstención. La recaudación, estimada en 1.400 M€, se destinará a políticas de vivienda de las comunidades autónomas. PNV y Junts votaron a favor; el PP no participó en la votación de este texto. El impuesto de 2027 se cobrará en 2028. Los bancos critican el recurso a un órgano que no refleja la mayoría salida de las urnas. En Francia, la sobretasa excepcional del impuesto sobre sociedades de los grandes grupos se prorroga en 2027, con una reducción del 30 % respecto a 2026 (Senado).</p>
+    <p class="src">Fuentes: <a href="https://www.eldebate.com/espana/20261222/diputacion-permanente-convalida-18-decretos-leyes-sanchez-40-dias-arreon-final_494353.html" target="_blank" rel="noopener">El Debate, convalidación de 18 decretos</a>, <a href="https://www.idealista.com/news/inmobiliario/vivienda/2026/12/22/930319-la-diputacion-permanente-aprueba-prorrogar-el-impuesto-a-la-banca-y-destinar-lo" target="_blank" rel="noopener">Idealista, prórroga del impuesto a la banca</a>, <a href="https://primeralecturaediciones.com/en-tramitacion/archivo/la-diputacion-permanente-convalida-cinco-real-decreto-leyes/" target="_blank" rel="noopener">Primera Lectura, resultado de la votación</a>, <a href="https://www.elnacional.cat/oneconomia/es/economia/junts-pnv-votaran-favor-prorroga-impuesto-banca_1743777_102.html" target="_blank" rel="noopener">ON Economia, Junts y PNV</a>, <a href="https://herqles.com/2026/12/22/pp-no-vota-prorroga-impuesto-banca/" target="_blank" rel="noopener">Herqles, posición del PP</a>, <a href="https://www.moncloa.com/2026/12/11/diputacion-permanente-decretos-22d-sanchez-3485154" target="_blank" rel="noopener">Moncloa.com, revisión anunciada por el PP</a>, <a href="https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html" target="_blank" rel="noopener">Senado francés, ley de finanzas para 2027</a></p>
+  </div>
+  <aside class="lecture"><h4>Lectura Rilamax</h4><p>La prórroga sale adelante, pero el nuevo Congreso, donde PP y Vox suman 186 escaños, puede cuestionarla mediante una ley. El PP había advertido de que revisaría estos decretos. Un inversor en el sector bancario español debería considerar dos escenarios: mantenimiento hasta finales de 2027 con cobro en 2028, o derogación anticipada. Para quien compare con Francia, ambos países mantienen en 2027 gravámenes extraordinarios sobre grandes empresas, con bases y calendarios distintos.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag es">Energía</span>
+    <h3>Carburantes: la rebaja fiscal se prorroga solo un mes y la decisión pasa al nuevo Gobierno</h3>
+    <div class="ctx"><span class="ctx-l">Contexto</span><p>Tras la crisis de Oriente Medio, España rebajó el impuesto sobre hidrocarburos mediante sucesivos decretos: el Real Decreto-ley 7/2026, de 20 de marzo, prorrogado el 29 de junio y de nuevo en otoño. Los impuestos especiales han recaudado un 10,7 % menos en once meses, 19.026 M€. Las medidas han restado 5.883 M€ a los ingresos, de los cuales unos 4.000 M€ corresponden a rebajas del IVA y de impuestos energéticos.</p></div>
+    <p class="sum">El Real Decreto-ley 49/2026, de 21 de diciembre, publicado el 22, mantiene en enero la rebaja de 20 céntimos por litro en el gasóleo y la reduce de 20 a 15 céntimos en la gasolina, con 5 céntimos de ayuda a los transportistas profesionales. El bono social eléctrico se mantiene en el 42,5 % y el 57,5 % de descuento. Según el geoportal de hidrocarburos, la gasolina 95 cuesta 1,43 €/l y el gasóleo 1,61 €/l. El texto debe ser convalidado por el nuevo Congreso, que decidirá lo que sigue; PP y Vox defienden más bien rebajas de impuestos (IRPF, IVA de la energía). En Francia, la inflación de la energía alcanzó el +19,2 % interanual en noviembre (Insee, estimación provisional).</p>
+    <p class="src">Fuentes: <a href="https://civio.es/el-boe-nuestro-de-cada-dia/2026/12/22/prorrogas-escudo-y-medidas-economicas/" target="_blank" rel="noopener">Civio, BOE del 22 de diciembre</a>, <a href="https://www.interempresas.net/Estaciones-servicio/673493-El-Gobierno-prorroga-las-rebajas-sobre-el-Impuesto-de-Hidrocarburos-durante-enero-de-2027.html" target="_blank" rel="noopener">Interempresas, rebajas de enero</a>, <a href="https://www.lexology.com/library/detail.aspx?g=c26f55b3-52c5-4b9e-b3cc-50343cc7fe2a" target="_blank" rel="noopener">Lexology, Real Decreto-ley 49/2026</a>, <a href="https://www.shango.media/el-confidencial-el-gobierno-prorroga-un-mes-los-descuentos-a-los-carburantes-y-renueva-el-escudo-antiopas-12169013" target="_blank" rel="noopener">El Confidencial vía Shango, precios en surtidor</a>, <a href="https://herqles.com/2026/12/23/hacienda-record-recaudacion-supera-2025/" target="_blank" rel="noopener">Herqles, recaudación e impuestos especiales</a>, <a href="https://www.economiafinanzas.com/hacienda-recauda-332-032-millones-hasta-noviembre-y-supera-ya-todo-lo-ingresado-en-2025/" target="_blank" rel="noopener">Economía Finanzas, coste de las medidas</a>, <a href="https://news.soliclima.com/noticias/ahorro-energetico/el-gobierno-prorroga-el-escudo-social-hasta-el-31-de-enero-que-se-ha-aprobado-y-que-tendran-que-decidir-pp-y-vox" target="_blank" rel="noopener">Soliclima, posiciones de PP y Vox</a>, <a href="https://eco3min.fr/inflation-france-en-direct/" target="_blank" rel="noopener">Eco3min, inflación de la energía (Insee)</a></p>
+  </div>
+  <aside class="lecture"><h4>Lectura Rilamax</h4><p>Para las empresas con costes de transporte o combustible en España, la rebaja vuelve a ser una variable política el 1 de febrero. Las direcciones financieras deberían construir 2027 con y sin ella, sobre todo porque el mecanismo depende de un umbral de inflación energética del 15 % interanual.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag es">Política y sociedad</span>
+    <h3>Cortes constituidas: el PP preside el Congreso con Vox, sin presupuesto 2027 a la vista</h3>
+    <div class="ctx"><span class="ctx-l">Contexto</span><p>Las elecciones generales del 29 de noviembre dieron al PP, Vox y UPN 186 escaños de 350, por encima de los 176 necesarios para investir a un presidente del Gobierno. Pedro Sánchez sigue en funciones. En 40 días, la Diputación Permanente ha convalidado 18 de los 19 decretos-leyes aprobados por su Gobierno hasta la semana anterior.</p></div>
+    <p class="sum">El 23 de diciembre, Cayetana Álvarez de Toledo (PP) fue elegida presidenta del Congreso con 186 votos: 133 del PP, 52 de Vox y uno de UPN; Vox obtiene la vicepresidencia primera. Pedro Rollán (PP) vuelve a presidir el Senado, con 156 votos. El rey debe consultar a los partidos; el debate de investidura de Alberto Núñez Feijóo se espera en la segunda quincena de enero, sin fecha oficial. No se ha presentado ningún proyecto de presupuestos para 2027; se prorrogan automáticamente los de 2023, lo que no modifica los impuestos. En Francia, la ley de finanzas se adoptó definitivamente el 18 de diciembre, pero aún no está promulgada.</p>
+    <p class="src">Fuentes: <a href="https://theobjective.com/espana/politica/2026-12-23/constitucion-nuevas-cortes-pp-vox/directo/" target="_blank" rel="noopener">The Objective, constitución de las Cortes</a>, <a href="https://www.infobae.com/espana/2026/12/23/constitucion-del-congreso-y-el-senado-en-directo-ultima-hora-sobre-los-nuevos-diputados-la-mayoria-pp-vox-y-cayetana-alvarez-de-toledo/" target="_blank" rel="noopener">Infobae, constitución del Congreso y del Senado</a>, <a href="https://www.libertaddigital.com/espana/politica/2026-12-23/constitucion-cortes-en-directo-7508649/" target="_blank" rel="noopener">Libertad Digital, elección en el Senado</a>, <a href="https://fuentesinformadas.com/del-23-d-a-la-investidura-el-calendario-de-feijoo-y-la-ronda-de-consultas-del-rey" target="_blank" rel="noopener">Fuentes Informadas, calendario de la investidura</a>, <a href="https://www.eldebate.com/espana/20261222/diputacion-permanente-convalida-18-decretos-leyes-sanchez-40-dias-arreon-final_494353.html" target="_blank" rel="noopener">El Debate, decretos convalidados</a>, <a href="https://www.boehoy.es/blog/presupuestos-generales-del-estado-2027" target="_blank" rel="noopener">BOE Hoy, prórroga presupuestaria</a></p>
+  </div>
+  <aside class="lecture"><h4>Lectura Rilamax</h4><p>Un presupuesto prorrogado congela las partidas, pero nada dice de las prioridades fiscales del futuro Gobierno. Las empresas con negocio en ambos países deberían seguir en primer lugar los decretos sobre vivienda y energía, ahora sometidos a una mayoría distinta de la que los aprobó. Francia y España arrancan 2027 con incertidumbre presupuestaria, por vías diferentes.</p></aside>
+</article><article class="item">
+  <div>
+    <span class="tag es">Economía</span>
+    <h3>PIB español: +0,7 % en el tercer trimestre, revisado una décima al alza y sostenido por la demanda interna</h3>
+    <div class="ctx"><span class="ctx-l">Contexto</span><p>La economía española encadena 25 trimestres consecutivos de crecimiento. La primera estimación del tercer trimestre, publicada en octubre, daba un 0,6 %. El INE publica el 23 de diciembre la contabilidad nacional detallada, que precisa el origen de ese crecimiento.</p></div>
+    <p class="sum">El INE confirma un +0,7 % trimestral, igual que en el segundo trimestre, y un +2,7 % interanual. La demanda interna aporta 2,7 puntos al crecimiento anual, su nivel más bajo desde el primer trimestre de 2024, y el comercio exterior, cero. El consumo de los hogares crece un 0,8 % en el trimestre y la inversión empresarial un 0,7 %. El PIB en valor alcanza los 449.396 M€. En Francia, el PIB retrocedió un 0,2 % en el tercer trimestre (Insee, 27 de noviembre) y el Insee prevé un crecimiento del 0,2 % en 2026 (nota de coyuntura del 16 de diciembre).</p>
+    <p class="src">Fuentes: <a href="https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&amp;cid=1254736164439&amp;menu=ultiDatos&amp;idp=1254735576581" target="_blank" rel="noopener">INE, Contabilidad Nacional Trimestral, 3T 2026</a>, <a href="https://rtvc.es/la-economia-espanola-crecio-un-07-en-el-tercer-trimestre-23-diciembre-2026/" target="_blank" rel="noopener">RTVC, PIB del tercer trimestre</a>, <a href="https://www.elconciso.es/coyuntura/economia-pib-ine_0_2008805173.html" target="_blank" rel="noopener">El Conciso, demanda nacional</a>, <a href="https://www.daf-mag.fr/reglementation-1243/conjoncture-l-insee-prevoit-une-croissance-de-0-2-en-2026-28745" target="_blank" rel="noopener">DAF-Mag, previsiones del Insee</a></p>
+  </div>
+  <aside class="lecture"><h4>Lectura Rilamax</h4><p>La brecha de crecimiento entre los dos países se acerca al punto de PIB en el trimestre. Para una empresa española que proyecte ventas en Francia, el punto de partida es un mercado que retrocede, mientras que el español se apoya en una demanda interna cuya aportación se modera. Conviene distinguir entre crecimiento total y consumo que lo sostiene.</p></aside>
+</article>
+  </section>
+
+  <section id="es-agenda">
+    <h2>A vigilar en las próximas semanas</h2>
+    <ul class="agenda"><li><span class="when">Antes del 31 de diciembre de 2026</span><span class="what">Francia: decisión del Consejo Constitucional sobre la ley de finanzas (2026-919 DC) y la LFSS (2026-918 DC), y posterior publicación en el Journal officiel (diario oficial francés).</span></li><li><span class="when">1 de enero de 2027</span><span class="what">Unión Europea: las nuevas directrices sobre concentraciones se aplican a las operaciones notificadas a la Comisión.</span></li><li><span class="when">5 de enero de 2027</span><span class="what">Francia: estimación provisional de la inflación de diciembre por el Insee (8.45 h); el Insee anticipa en torno a un 3,0 %.</span></li><li><span class="when">Segunda quincena de enero de 2027</span><span class="what">España: se espera el debate de investidura de Alberto Núñez Feijóo, sin fecha oficial.</span></li><li><span class="when">31 de enero de 2027</span><span class="what">España: fin de la prórroga de un mes de las rebajas en los carburantes y del bono social reforzado, salvo nueva decisión.</span></li></ul>
+  </section>
+
+  
+  <section id="es-glosario">
+    <h2>Las siglas de esta edición</h2>
+    <dl class="glossary"><div><dt>49.3</dt><dd>Artículo de la Constitución francesa que permite al Gobierno hacer aprobar un texto sin votación, salvo que prospere una moción de censura por mayoría absoluta de los diputados (288 votos). Es el mecanismo con el que se han adoptado los presupuestos de 2027.</dd></div><div><dt>Arcep</dt><dd>Autorité de régulation des communications électroniques et des postes: regulador francés de telecomunicaciones y correos, con funciones comparables a las de la CNMC en telecomunicaciones. Emite un dictamen a la Autoridad de la Competencia sobre la compra de SFR.</dd></div><div><dt>CNMC</dt><dd>Comisión Nacional de los Mercados y la Competencia: regulador español de la competencia y de los mercados, que publica cada mes las cuotas de los operadores de telecomunicaciones.</dd></div><div><dt>Consejo Constitucional</dt><dd>Conseil constitutionnel: órgano francés que controla la conformidad de las leyes con la Constitución antes de su promulgación. Si censura un artículo, solo ese queda sin promulgar y el resto entra en vigor.</dd></div><div><dt>Diputación Permanente</dt><dd>Comisión reducida del Congreso español que ejerce sus funciones mientras las Cortes están disueltas, en particular la convalidación de los decretos-leyes.</dd></div><div><dt>IRPF</dt><dd>Impuesto sobre la Renta de las Personas Físicas, citado en el debate sobre posibles bajadas de impuestos.</dd></div><div><dt>LFSS</dt><dd>Loi de financement de la Sécurité sociale: ley anual francesa que fija los ingresos y los objetivos de gasto de los regímenes de la Seguridad Social.</dd></div><div><dt>OMV</dt><dd>Operador móvil virtual: comercializa tarifas utilizando la red de otro operador, como Prixtel o Syma sobre la red de SFR.</dd></div><div><dt>PASS</dt><dd>Plafond annuel de la Sécurité sociale: tope anual de la Seguridad Social francesa, de 48.060 € en 2026 y 48.900 € en 2027, que sirve de umbral para cotizaciones y exenciones.</dd></div><div><dt>S06 / S10</dt><dd>Contratos de obligación de compra de electricidad fotovoltaica firmados en Francia al amparo de las órdenes tarifarias de 2006 y 2010, con tarifa garantizada durante veinte años.</dd></div></dl>
+  </section>
+  
+
+  <section class="cta">
+    <p>El Boletín Rilamax se publica cada sábado: lo esencial de la economía, las finanzas y la política entre Francia y España, con nuestra lectura.</p>
+    <a class="btn" href="https://www.linkedin.com/newsletters/7512089067354890240/" target="_blank" rel="noopener">Suscribirse en LinkedIn</a>
+  </section>
+
+  
+  <section id="es-archivo" class="archive">
+    <h2>Ediciones anteriores</h2>
+    <ul><li><a href="/ediciones/2026-12-05/">N° 10 — Madrid gira a la derecha: qué cambiaría el programa PP-Vox y cómo se compara con Francia</a><span>2026-12-05</span></li><li><a href="/ediciones/2026-11-28/">N° 9 — «Solo por un año»: los impuestos de urgencia que París y Madrid ya no saben quitar</a><span>2026-11-28</span></li><li><a href="/ediciones/2026-11-21/">N° 8 — Transparencia salarial: España decreta, Francia espera al Senado</a><span>2026-11-21</span></li><li><a href="/ediciones/2026-11-14/">N° 7 — Salario mínimo: Francia subvenciona las cotizaciones, España deja la subida al empleador</a><span>2026-11-14</span></li><li><a href="/ediciones/2026-11-07/">N° 6 — Regularización en España: medio millón de afiliados, un efecto macroeconómico limitado</a><span>2026-11-07</span></li><li><a href="/ediciones/2026-10-31/">N° 5 — Ganar unas elecciones no es una licencia de piloto</a><span>2026-10-31</span></li><li><a href="/ediciones/2026-10-24/">N° 4 — Disturbios e inundaciones: dos modelos para pagar un riesgo que se desboca</a><span>2026-10-24</span></li><li><a href="/ediciones/2026-10-17/">N° 3 — Inflación: España crece más deprisa que Francia, pero se encarece más deprisa</a><span>2026-10-17</span></li><li><a href="/ediciones/2026-10-10/">N° 2 — Energía: lo que Francia saca de sus campos y España deja escapar</a><span>2026-10-10</span></li><li><a href="/ediciones/2026-10-03/">N° 1 — Vivienda en España: un déficit de oferta que los decretos no abordaban y unas zonas tensionadas puestas a prueba por los datos</a><span>2026-10-03</span></li></ul>
+  </section>
+  
+</main>
+
+<footer class="wrap"><p>El Boletín Rilamax lo publica RILAMAX 2025 SL. Los resúmenes son de elaboración propia a partir de las fuentes citadas. Las lecturas Rilamax son análisis generales y no constituyen asesoramiento de inversión personalizado. Seguimiento y redacción asistidos por IA. Selección, verificación y análisis: Jean Marc Pavia.</p></footer>
+</div>
+
+
+<script>
+(function(){
+  var titles={fr:"Le Bulletin Rilamax \u2014 N\u00b0 11",es:"El Bolet\u00edn Rilamax \u2014 N.\u00ba 11"};
+  function setLang(l){
+    document.querySelectorAll('.edition').forEach(function(e){e.hidden=e.dataset.lang!==l});
+    document.querySelectorAll('.langs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});
+    document.documentElement.lang=l; document.title=titles[l];
+    try{localStorage.setItem('rilamax-lang',l)}catch(e){}
+  }
+  document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.set);window.scrollTo(0,0)})});
+  var p=new URLSearchParams(location.search).get('lang'); var saved=null;
+  try{saved=localStorage.getItem('rilamax-lang')}catch(e){}
+  var l=(p==='es'||p==='fr')?p:saved; if(l==='es'||l==='fr') setLang(l);
+  // Detalle del gráfico de mix al pasar el ratón, tocar o enfocar un segmento
+  document.querySelectorAll('figure.mix').forEach(function(fig){
+    var info=fig.querySelector('.mix-info'); if(!info) return;
+    fig.querySelectorAll('.seg').forEach(function(sg){
+      function show(){fig.querySelectorAll('.seg').forEach(function(x){x.classList.remove('on')});sg.classList.add('on');info.textContent=sg.getAttribute('data-tip');info.classList.add('act')}
+      sg.addEventListener('mouseenter',show);sg.addEventListener('focus',show);sg.addEventListener('click',show);
+    });
+    fig.addEventListener('mouseleave',function(){fig.querySelectorAll('.seg').forEach(function(x){x.classList.remove('on')});info.textContent=info.getAttribute('data-default');info.classList.remove('act')});
+  });
+  // Animación de los gráficos al aparecer en pantalla
+  try{
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(!reduce&&'IntersectionObserver' in window){
+      var charts=document.querySelectorAll('figure.chart');
+      charts.forEach(function(c){c.classList.add('pre')});
+      var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}})},{threshold:.35});
+      charts.forEach(function(c){io.observe(c)});
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

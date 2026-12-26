@@ -78,5 +78,13 @@
     "ruta": "/ediciones/2026-12-05/",
     "titulo_fr": "Madrid vire à droite : ce que le programme PP-Vox changerait pour un investisseur français",
     "titulo_es": "Madrid gira a la derecha: qué cambiaría el programa PP-Vox y cómo se compara con Francia"
+  },
+  {
+    "numero": 11,
+    "fecha": "2026-12-26",
+    "semana": 52,
+    "ruta": "/ediciones/2026-12-26/",
+    "titulo_fr": "De quatre à trois : ce que l'Espagne dit, et ne dit pas, du rachat de SFR",
+    "titulo_es": "De cuatro a tres: lo que España dice, y no dice, sobre la compra de SFR"
   }
 ]
